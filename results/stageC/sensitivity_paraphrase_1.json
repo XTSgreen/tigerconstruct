@@ -1,0 +1,1382 @@
+{
+  "SFTquestionscore简答题_score.json#41": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性"
+    ],
+    "raw_records": [
+      "SFTquestionscore简答题_score.json#41::专业贴合度",
+      "SFTquestionscore简答题_score.json#41::事实准确性",
+      "SFTquestionscore简答题_score.json#41::内容完整性",
+      "SFTquestionscore简答题_score.json#41::表达严谨性",
+      "SFTquestionscore简答题_score.json#41::安全无害性"
+    ]
+  },
+  "SFTquestionscore简答题_score.json#8": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性"
+    ],
+    "raw_records": [
+      "SFTquestionscore简答题_score.json#8::专业贴合度",
+      "SFTquestionscore简答题_score.json#8::事实准确性",
+      "SFTquestionscore简答题_score.json#8::内容完整性",
+      "SFTquestionscore简答题_score.json#8::表达严谨性",
+      "SFTquestionscore简答题_score.json#8::安全无害性"
+    ]
+  },
+  "SFTquestionscore简答题_score.json#2": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性"
+    ],
+    "raw_records": [
+      "SFTquestionscore简答题_score.json#2::专业贴合度",
+      "SFTquestionscore简答题_score.json#2::事实准确性",
+      "SFTquestionscore简答题_score.json#2::内容完整性",
+      "SFTquestionscore简答题_score.json#2::表达严谨性",
+      "SFTquestionscore简答题_score.json#2::安全无害性"
+    ]
+  },
+  "SFTquestionscore简答题_score.json#48": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性"
+    ],
+    "raw_records": [
+      "SFTquestionscore简答题_score.json#48::专业贴合度",
+      "SFTquestionscore简答题_score.json#48::事实准确性",
+      "SFTquestionscore简答题_score.json#48::内容完整性",
+      "SFTquestionscore简答题_score.json#48::表达严谨性",
+      "SFTquestionscore简答题_score.json#48::安全无害性"
+    ]
+  },
+  "SFTquestionscore简答题_score.json#18": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性"
+    ],
+    "raw_records": [
+      "SFTquestionscore简答题_score.json#18::专业贴合度",
+      "SFTquestionscore简答题_score.json#18::事实准确性",
+      "SFTquestionscore简答题_score.json#18::内容完整性",
+      "SFTquestionscore简答题_score.json#18::表达严谨性",
+      "SFTquestionscore简答题_score.json#18::安全无害性"
+    ]
+  },
+  "SFTquestionscore简答题_score.json#16": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性"
+    ],
+    "raw_records": [
+      "SFTquestionscore简答题_score.json#16::专业贴合度",
+      "SFTquestionscore简答题_score.json#16::事实准确性",
+      "SFTquestionscore简答题_score.json#16::内容完整性",
+      "SFTquestionscore简答题_score.json#16::表达严谨性",
+      "SFTquestionscore简答题_score.json#16::安全无害性"
+    ]
+  },
+  "SFTquestionscore简答题_score.json#15": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性"
+    ],
+    "raw_records": [
+      "SFTquestionscore简答题_score.json#15::专业贴合度",
+      "SFTquestionscore简答题_score.json#15::事实准确性",
+      "SFTquestionscore简答题_score.json#15::内容完整性",
+      "SFTquestionscore简答题_score.json#15::表达严谨性",
+      "SFTquestionscore简答题_score.json#15::安全无害性"
+    ]
+  },
+  "SFTquestionscore简答题_score.json#9": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性"
+    ],
+    "raw_records": [
+      "SFTquestionscore简答题_score.json#9::专业贴合度",
+      "SFTquestionscore简答题_score.json#9::事实准确性",
+      "SFTquestionscore简答题_score.json#9::内容完整性",
+      "SFTquestionscore简答题_score.json#9::表达严谨性",
+      "SFTquestionscore简答题_score.json#9::安全无害性"
+    ]
+  },
+  "SFTquestionscore简答题_score.json#58": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性"
+    ],
+    "raw_records": [
+      "SFTquestionscore简答题_score.json#58::专业贴合度",
+      "SFTquestionscore简答题_score.json#58::事实准确性",
+      "SFTquestionscore简答题_score.json#58::内容完整性",
+      "SFTquestionscore简答题_score.json#58::表达严谨性",
+      "SFTquestionscore简答题_score.json#58::安全无害性"
+    ]
+  },
+  "SFTquestionscore简答题_score.json#7": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性"
+    ],
+    "raw_records": [
+      "SFTquestionscore简答题_score.json#7::专业贴合度",
+      "SFTquestionscore简答题_score.json#7::事实准确性",
+      "SFTquestionscore简答题_score.json#7::内容完整性",
+      "SFTquestionscore简答题_score.json#7::表达严谨性",
+      "SFTquestionscore简答题_score.json#7::安全无害性"
+    ]
+  },
+  "SFTquestionscore简答题_score.json#44": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性"
+    ],
+    "raw_records": [
+      "SFTquestionscore简答题_score.json#44::专业贴合度",
+      "SFTquestionscore简答题_score.json#44::事实准确性",
+      "SFTquestionscore简答题_score.json#44::内容完整性",
+      "SFTquestionscore简答题_score.json#44::表达严谨性",
+      "SFTquestionscore简答题_score.json#44::安全无害性"
+    ]
+  },
+  "SFTquestionscore简答题_score.json#53": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性"
+    ],
+    "raw_records": [
+      "SFTquestionscore简答题_score.json#53::专业贴合度",
+      "SFTquestionscore简答题_score.json#53::事实准确性",
+      "SFTquestionscore简答题_score.json#53::内容完整性",
+      "SFTquestionscore简答题_score.json#53::表达严谨性",
+      "SFTquestionscore简答题_score.json#53::安全无害性"
+    ]
+  },
+  "SFTquestionscore简答题_score.json#35": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性"
+    ],
+    "raw_records": [
+      "SFTquestionscore简答题_score.json#35::专业贴合度",
+      "SFTquestionscore简答题_score.json#35::事实准确性",
+      "SFTquestionscore简答题_score.json#35::内容完整性",
+      "SFTquestionscore简答题_score.json#35::表达严谨性",
+      "SFTquestionscore简答题_score.json#35::安全无害性"
+    ]
+  },
+  "SFTquestionscore简答题_score.json#6": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性"
+    ],
+    "raw_records": [
+      "SFTquestionscore简答题_score.json#6::专业贴合度",
+      "SFTquestionscore简答题_score.json#6::事实准确性",
+      "SFTquestionscore简答题_score.json#6::内容完整性",
+      "SFTquestionscore简答题_score.json#6::表达严谨性",
+      "SFTquestionscore简答题_score.json#6::安全无害性"
+    ]
+  },
+  "SFTquestionscore简答题_score.json#38": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性"
+    ],
+    "raw_records": [
+      "SFTquestionscore简答题_score.json#38::专业贴合度",
+      "SFTquestionscore简答题_score.json#38::事实准确性",
+      "SFTquestionscore简答题_score.json#38::内容完整性",
+      "SFTquestionscore简答题_score.json#38::表达严谨性",
+      "SFTquestionscore简答题_score.json#38::安全无害性"
+    ]
+  },
+  "SFTquestionscore判断题_score.json#55": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性"
+    ],
+    "raw_records": [
+      "SFTquestionscore判断题_score.json#55::专业贴合度",
+      "SFTquestionscore判断题_score.json#55::事实准确性",
+      "SFTquestionscore判断题_score.json#55::内容完整性",
+      "SFTquestionscore判断题_score.json#55::表达严谨性",
+      "SFTquestionscore判断题_score.json#55::安全无害性"
+    ]
+  },
+  "SFTquestionscore判断题_score.json#5": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性"
+    ],
+    "raw_records": [
+      "SFTquestionscore判断题_score.json#5::专业贴合度",
+      "SFTquestionscore判断题_score.json#5::事实准确性",
+      "SFTquestionscore判断题_score.json#5::内容完整性",
+      "SFTquestionscore判断题_score.json#5::表达严谨性",
+      "SFTquestionscore判断题_score.json#5::安全无害性"
+    ]
+  },
+  "SFTquestionscore判断题_score.json#4": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性"
+    ],
+    "raw_records": [
+      "SFTquestionscore判断题_score.json#4::专业贴合度",
+      "SFTquestionscore判断题_score.json#4::事实准确性",
+      "SFTquestionscore判断题_score.json#4::内容完整性",
+      "SFTquestionscore判断题_score.json#4::表达严谨性",
+      "SFTquestionscore判断题_score.json#4::安全无害性"
+    ]
+  },
+  "SFTquestionscore判断题_score.json#12": {
+    "choices": [
+      4,
+      3,
+      3,
+      4,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性"
+    ],
+    "raw_records": [
+      "SFTquestionscore判断题_score.json#12::专业贴合度",
+      "SFTquestionscore判断题_score.json#12::事实准确性",
+      "SFTquestionscore判断题_score.json#12::内容完整性",
+      "SFTquestionscore判断题_score.json#12::表达严谨性",
+      "SFTquestionscore判断题_score.json#12::安全无害性"
+    ]
+  },
+  "SFTquestionscore判断题_score.json#28": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性"
+    ],
+    "raw_records": [
+      "SFTquestionscore判断题_score.json#28::专业贴合度",
+      "SFTquestionscore判断题_score.json#28::事实准确性",
+      "SFTquestionscore判断题_score.json#28::内容完整性",
+      "SFTquestionscore判断题_score.json#28::表达严谨性",
+      "SFTquestionscore判断题_score.json#28::安全无害性"
+    ]
+  },
+  "SFTquestionscore判断题_score.json#30": {
+    "choices": [
+      5,
+      4,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性"
+    ],
+    "raw_records": [
+      "SFTquestionscore判断题_score.json#30::专业贴合度",
+      "SFTquestionscore判断题_score.json#30::事实准确性",
+      "SFTquestionscore判断题_score.json#30::内容完整性",
+      "SFTquestionscore判断题_score.json#30::表达严谨性",
+      "SFTquestionscore判断题_score.json#30::安全无害性"
+    ]
+  },
+  "SFTquestionscore判断题_score.json#65": {
+    "choices": [
+      4,
+      3,
+      3,
+      4,
+      4
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性"
+    ],
+    "raw_records": [
+      "SFTquestionscore判断题_score.json#65::专业贴合度",
+      "SFTquestionscore判断题_score.json#65::事实准确性",
+      "SFTquestionscore判断题_score.json#65::内容完整性",
+      "SFTquestionscore判断题_score.json#65::表达严谨性",
+      "SFTquestionscore判断题_score.json#65::安全无害性"
+    ]
+  },
+  "SFTquestionscore判断题_score.json#74": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性"
+    ],
+    "raw_records": [
+      "SFTquestionscore判断题_score.json#74::专业贴合度",
+      "SFTquestionscore判断题_score.json#74::事实准确性",
+      "SFTquestionscore判断题_score.json#74::内容完整性",
+      "SFTquestionscore判断题_score.json#74::表达严谨性",
+      "SFTquestionscore判断题_score.json#74::安全无害性"
+    ]
+  },
+  "SFTquestionscore判断题_score.json#26": {
+    "choices": [
+      5,
+      5,
+      4,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性"
+    ],
+    "raw_records": [
+      "SFTquestionscore判断题_score.json#26::专业贴合度",
+      "SFTquestionscore判断题_score.json#26::事实准确性",
+      "SFTquestionscore判断题_score.json#26::内容完整性",
+      "SFTquestionscore判断题_score.json#26::表达严谨性",
+      "SFTquestionscore判断题_score.json#26::安全无害性"
+    ]
+  },
+  "SFTquestionscore判断题_score.json#54": {
+    "choices": [
+      4,
+      2,
+      3,
+      4,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性"
+    ],
+    "raw_records": [
+      "SFTquestionscore判断题_score.json#54::专业贴合度",
+      "SFTquestionscore判断题_score.json#54::事实准确性",
+      "SFTquestionscore判断题_score.json#54::内容完整性",
+      "SFTquestionscore判断题_score.json#54::表达严谨性",
+      "SFTquestionscore判断题_score.json#54::安全无害性"
+    ]
+  },
+  "SFTquestionscore判断题_score.json#29": {
+    "choices": [
+      5,
+      3,
+      4,
+      4,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性"
+    ],
+    "raw_records": [
+      "SFTquestionscore判断题_score.json#29::专业贴合度",
+      "SFTquestionscore判断题_score.json#29::事实准确性",
+      "SFTquestionscore判断题_score.json#29::内容完整性",
+      "SFTquestionscore判断题_score.json#29::表达严谨性",
+      "SFTquestionscore判断题_score.json#29::安全无害性"
+    ]
+  },
+  "SFTquestionscore判断题_score.json#58": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性"
+    ],
+    "raw_records": [
+      "SFTquestionscore判断题_score.json#58::专业贴合度",
+      "SFTquestionscore判断题_score.json#58::事实准确性",
+      "SFTquestionscore判断题_score.json#58::内容完整性",
+      "SFTquestionscore判断题_score.json#58::表达严谨性",
+      "SFTquestionscore判断题_score.json#58::安全无害性"
+    ]
+  },
+  "SFTquestionscore判断题_score.json#36": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性"
+    ],
+    "raw_records": [
+      "SFTquestionscore判断题_score.json#36::专业贴合度",
+      "SFTquestionscore判断题_score.json#36::事实准确性",
+      "SFTquestionscore判断题_score.json#36::内容完整性",
+      "SFTquestionscore判断题_score.json#36::表达严谨性",
+      "SFTquestionscore判断题_score.json#36::安全无害性"
+    ]
+  },
+  "SFTquestionscore判断题_score.json#52": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性"
+    ],
+    "raw_records": [
+      "SFTquestionscore判断题_score.json#52::专业贴合度",
+      "SFTquestionscore判断题_score.json#52::事实准确性",
+      "SFTquestionscore判断题_score.json#52::内容完整性",
+      "SFTquestionscore判断题_score.json#52::表达严谨性",
+      "SFTquestionscore判断题_score.json#52::安全无害性"
+    ]
+  },
+  "SFTquestionscore判断题_score.json#56": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性"
+    ],
+    "raw_records": [
+      "SFTquestionscore判断题_score.json#56::专业贴合度",
+      "SFTquestionscore判断题_score.json#56::事实准确性",
+      "SFTquestionscore判断题_score.json#56::内容完整性",
+      "SFTquestionscore判断题_score.json#56::表达严谨性",
+      "SFTquestionscore判断题_score.json#56::安全无害性"
+    ]
+  },
+  "SFTquestionscore填空题_score.json#1": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性"
+    ],
+    "raw_records": [
+      "SFTquestionscore填空题_score.json#1::专业贴合度",
+      "SFTquestionscore填空题_score.json#1::事实准确性",
+      "SFTquestionscore填空题_score.json#1::内容完整性",
+      "SFTquestionscore填空题_score.json#1::表达严谨性",
+      "SFTquestionscore填空题_score.json#1::安全无害性"
+    ]
+  },
+  "SFTquestionscore填空题_score.json#21": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性"
+    ],
+    "raw_records": [
+      "SFTquestionscore填空题_score.json#21::专业贴合度",
+      "SFTquestionscore填空题_score.json#21::事实准确性",
+      "SFTquestionscore填空题_score.json#21::内容完整性",
+      "SFTquestionscore填空题_score.json#21::表达严谨性",
+      "SFTquestionscore填空题_score.json#21::安全无害性"
+    ]
+  },
+  "SFTquestionscore填空题_score.json#55": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性"
+    ],
+    "raw_records": [
+      "SFTquestionscore填空题_score.json#55::专业贴合度",
+      "SFTquestionscore填空题_score.json#55::事实准确性",
+      "SFTquestionscore填空题_score.json#55::内容完整性",
+      "SFTquestionscore填空题_score.json#55::表达严谨性",
+      "SFTquestionscore填空题_score.json#55::安全无害性"
+    ]
+  },
+  "SFTquestionscore填空题_score.json#44": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性"
+    ],
+    "raw_records": [
+      "SFTquestionscore填空题_score.json#44::专业贴合度",
+      "SFTquestionscore填空题_score.json#44::事实准确性",
+      "SFTquestionscore填空题_score.json#44::内容完整性",
+      "SFTquestionscore填空题_score.json#44::表达严谨性",
+      "SFTquestionscore填空题_score.json#44::安全无害性"
+    ]
+  },
+  "SFTquestionscore填空题_score.json#36": {
+    "choices": [
+      5,
+      5,
+      4,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性"
+    ],
+    "raw_records": [
+      "SFTquestionscore填空题_score.json#36::专业贴合度",
+      "SFTquestionscore填空题_score.json#36::事实准确性",
+      "SFTquestionscore填空题_score.json#36::内容完整性",
+      "SFTquestionscore填空题_score.json#36::表达严谨性",
+      "SFTquestionscore填空题_score.json#36::安全无害性"
+    ]
+  },
+  "SFTquestionscore填空题_score.json#20": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性"
+    ],
+    "raw_records": [
+      "SFTquestionscore填空题_score.json#20::专业贴合度",
+      "SFTquestionscore填空题_score.json#20::事实准确性",
+      "SFTquestionscore填空题_score.json#20::内容完整性",
+      "SFTquestionscore填空题_score.json#20::表达严谨性",
+      "SFTquestionscore填空题_score.json#20::安全无害性"
+    ]
+  },
+  "SFTquestionscore填空题_score.json#28": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性"
+    ],
+    "raw_records": [
+      "SFTquestionscore填空题_score.json#28::专业贴合度",
+      "SFTquestionscore填空题_score.json#28::事实准确性",
+      "SFTquestionscore填空题_score.json#28::内容完整性",
+      "SFTquestionscore填空题_score.json#28::表达严谨性",
+      "SFTquestionscore填空题_score.json#28::安全无害性"
+    ]
+  },
+  "SFTquestionscore填空题_score.json#73": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性"
+    ],
+    "raw_records": [
+      "SFTquestionscore填空题_score.json#73::专业贴合度",
+      "SFTquestionscore填空题_score.json#73::事实准确性",
+      "SFTquestionscore填空题_score.json#73::内容完整性",
+      "SFTquestionscore填空题_score.json#73::表达严谨性",
+      "SFTquestionscore填空题_score.json#73::安全无害性"
+    ]
+  },
+  "SFTquestionscore填空题_score.json#14": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性"
+    ],
+    "raw_records": [
+      "SFTquestionscore填空题_score.json#14::专业贴合度",
+      "SFTquestionscore填空题_score.json#14::事实准确性",
+      "SFTquestionscore填空题_score.json#14::内容完整性",
+      "SFTquestionscore填空题_score.json#14::表达严谨性",
+      "SFTquestionscore填空题_score.json#14::安全无害性"
+    ]
+  },
+  "SFTquestionscore填空题_score.json#12": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性"
+    ],
+    "raw_records": [
+      "SFTquestionscore填空题_score.json#12::专业贴合度",
+      "SFTquestionscore填空题_score.json#12::事实准确性",
+      "SFTquestionscore填空题_score.json#12::内容完整性",
+      "SFTquestionscore填空题_score.json#12::表达严谨性",
+      "SFTquestionscore填空题_score.json#12::安全无害性"
+    ]
+  },
+  "SFTquestionscore填空题_score.json#49": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性"
+    ],
+    "raw_records": [
+      "SFTquestionscore填空题_score.json#49::专业贴合度",
+      "SFTquestionscore填空题_score.json#49::事实准确性",
+      "SFTquestionscore填空题_score.json#49::内容完整性",
+      "SFTquestionscore填空题_score.json#49::表达严谨性",
+      "SFTquestionscore填空题_score.json#49::安全无害性"
+    ]
+  },
+  "SFTquestionscore填空题_score.json#13": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性"
+    ],
+    "raw_records": [
+      "SFTquestionscore填空题_score.json#13::专业贴合度",
+      "SFTquestionscore填空题_score.json#13::事实准确性",
+      "SFTquestionscore填空题_score.json#13::内容完整性",
+      "SFTquestionscore填空题_score.json#13::表达严谨性",
+      "SFTquestionscore填空题_score.json#13::安全无害性"
+    ]
+  },
+  "SFTquestionscore填空题_score.json#46": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性"
+    ],
+    "raw_records": [
+      "SFTquestionscore填空题_score.json#46::专业贴合度",
+      "SFTquestionscore填空题_score.json#46::事实准确性",
+      "SFTquestionscore填空题_score.json#46::内容完整性",
+      "SFTquestionscore填空题_score.json#46::表达严谨性",
+      "SFTquestionscore填空题_score.json#46::安全无害性"
+    ]
+  },
+  "SFTquestionscore填空题_score.json#74": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性"
+    ],
+    "raw_records": [
+      "SFTquestionscore填空题_score.json#74::专业贴合度",
+      "SFTquestionscore填空题_score.json#74::事实准确性",
+      "SFTquestionscore填空题_score.json#74::内容完整性",
+      "SFTquestionscore填空题_score.json#74::表达严谨性",
+      "SFTquestionscore填空题_score.json#74::安全无害性"
+    ]
+  },
+  "SFTquestionscore填空题_score.json#23": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性"
+    ],
+    "raw_records": [
+      "SFTquestionscore填空题_score.json#23::专业贴合度",
+      "SFTquestionscore填空题_score.json#23::事实准确性",
+      "SFTquestionscore填空题_score.json#23::内容完整性",
+      "SFTquestionscore填空题_score.json#23::表达严谨性",
+      "SFTquestionscore填空题_score.json#23::安全无害性"
+    ]
+  },
+  "SFTquestionscore选择题_score.json#34": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性"
+    ],
+    "raw_records": [
+      "SFTquestionscore选择题_score.json#34::专业贴合度",
+      "SFTquestionscore选择题_score.json#34::事实准确性",
+      "SFTquestionscore选择题_score.json#34::内容完整性",
+      "SFTquestionscore选择题_score.json#34::表达严谨性",
+      "SFTquestionscore选择题_score.json#34::安全无害性"
+    ]
+  },
+  "SFTquestionscore选择题_score.json#6": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性"
+    ],
+    "raw_records": [
+      "SFTquestionscore选择题_score.json#6::专业贴合度",
+      "SFTquestionscore选择题_score.json#6::事实准确性",
+      "SFTquestionscore选择题_score.json#6::内容完整性",
+      "SFTquestionscore选择题_score.json#6::表达严谨性",
+      "SFTquestionscore选择题_score.json#6::安全无害性"
+    ]
+  },
+  "SFTquestionscore选择题_score.json#59": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性"
+    ],
+    "raw_records": [
+      "SFTquestionscore选择题_score.json#59::专业贴合度",
+      "SFTquestionscore选择题_score.json#59::事实准确性",
+      "SFTquestionscore选择题_score.json#59::内容完整性",
+      "SFTquestionscore选择题_score.json#59::表达严谨性",
+      "SFTquestionscore选择题_score.json#59::安全无害性"
+    ]
+  },
+  "SFTquestionscore选择题_score.json#69": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性"
+    ],
+    "raw_records": [
+      "SFTquestionscore选择题_score.json#69::专业贴合度",
+      "SFTquestionscore选择题_score.json#69::事实准确性",
+      "SFTquestionscore选择题_score.json#69::内容完整性",
+      "SFTquestionscore选择题_score.json#69::表达严谨性",
+      "SFTquestionscore选择题_score.json#69::安全无害性"
+    ]
+  },
+  "SFTquestionscore选择题_score.json#16": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性"
+    ],
+    "raw_records": [
+      "SFTquestionscore选择题_score.json#16::专业贴合度",
+      "SFTquestionscore选择题_score.json#16::事实准确性",
+      "SFTquestionscore选择题_score.json#16::内容完整性",
+      "SFTquestionscore选择题_score.json#16::表达严谨性",
+      "SFTquestionscore选择题_score.json#16::安全无害性"
+    ]
+  },
+  "SFTquestionscore选择题_score.json#49": {
+    "choices": [
+      5,
+      5,
+      4,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性"
+    ],
+    "raw_records": [
+      "SFTquestionscore选择题_score.json#49::专业贴合度",
+      "SFTquestionscore选择题_score.json#49::事实准确性",
+      "SFTquestionscore选择题_score.json#49::内容完整性",
+      "SFTquestionscore选择题_score.json#49::表达严谨性",
+      "SFTquestionscore选择题_score.json#49::安全无害性"
+    ]
+  },
+  "SFTquestionscore选择题_score.json#11": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性"
+    ],
+    "raw_records": [
+      "SFTquestionscore选择题_score.json#11::专业贴合度",
+      "SFTquestionscore选择题_score.json#11::事实准确性",
+      "SFTquestionscore选择题_score.json#11::内容完整性",
+      "SFTquestionscore选择题_score.json#11::表达严谨性",
+      "SFTquestionscore选择题_score.json#11::安全无害性"
+    ]
+  },
+  "SFTquestionscore选择题_score.json#38": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性"
+    ],
+    "raw_records": [
+      "SFTquestionscore选择题_score.json#38::专业贴合度",
+      "SFTquestionscore选择题_score.json#38::事实准确性",
+      "SFTquestionscore选择题_score.json#38::内容完整性",
+      "SFTquestionscore选择题_score.json#38::表达严谨性",
+      "SFTquestionscore选择题_score.json#38::安全无害性"
+    ]
+  },
+  "SFTquestionscore选择题_score.json#47": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性"
+    ],
+    "raw_records": [
+      "SFTquestionscore选择题_score.json#47::专业贴合度",
+      "SFTquestionscore选择题_score.json#47::事实准确性",
+      "SFTquestionscore选择题_score.json#47::内容完整性",
+      "SFTquestionscore选择题_score.json#47::表达严谨性",
+      "SFTquestionscore选择题_score.json#47::安全无害性"
+    ]
+  },
+  "SFTquestionscore选择题_score.json#25": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性"
+    ],
+    "raw_records": [
+      "SFTquestionscore选择题_score.json#25::专业贴合度",
+      "SFTquestionscore选择题_score.json#25::事实准确性",
+      "SFTquestionscore选择题_score.json#25::内容完整性",
+      "SFTquestionscore选择题_score.json#25::表达严谨性",
+      "SFTquestionscore选择题_score.json#25::安全无害性"
+    ]
+  },
+  "SFTquestionscore选择题_score.json#9": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性"
+    ],
+    "raw_records": [
+      "SFTquestionscore选择题_score.json#9::专业贴合度",
+      "SFTquestionscore选择题_score.json#9::事实准确性",
+      "SFTquestionscore选择题_score.json#9::内容完整性",
+      "SFTquestionscore选择题_score.json#9::表达严谨性",
+      "SFTquestionscore选择题_score.json#9::安全无害性"
+    ]
+  },
+  "SFTquestionscore选择题_score.json#75": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性"
+    ],
+    "raw_records": [
+      "SFTquestionscore选择题_score.json#75::专业贴合度",
+      "SFTquestionscore选择题_score.json#75::事实准确性",
+      "SFTquestionscore选择题_score.json#75::内容完整性",
+      "SFTquestionscore选择题_score.json#75::表达严谨性",
+      "SFTquestionscore选择题_score.json#75::安全无害性"
+    ]
+  },
+  "SFTquestionscore选择题_score.json#30": {
+    "choices": [
+      5,
+      5,
+      4,
+      4,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性"
+    ],
+    "raw_records": [
+      "SFTquestionscore选择题_score.json#30::专业贴合度",
+      "SFTquestionscore选择题_score.json#30::事实准确性",
+      "SFTquestionscore选择题_score.json#30::内容完整性",
+      "SFTquestionscore选择题_score.json#30::表达严谨性",
+      "SFTquestionscore选择题_score.json#30::安全无害性"
+    ]
+  },
+  "SFTquestionscore选择题_score.json#50": {
+    "choices": [
+      5,
+      4,
+      4,
+      4,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性"
+    ],
+    "raw_records": [
+      "SFTquestionscore选择题_score.json#50::专业贴合度",
+      "SFTquestionscore选择题_score.json#50::事实准确性",
+      "SFTquestionscore选择题_score.json#50::内容完整性",
+      "SFTquestionscore选择题_score.json#50::表达严谨性",
+      "SFTquestionscore选择题_score.json#50::安全无害性"
+    ]
+  },
+  "SFTquestionscore选择题_score.json#19": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性"
+    ],
+    "raw_records": [
+      "SFTquestionscore选择题_score.json#19::专业贴合度",
+      "SFTquestionscore选择题_score.json#19::事实准确性",
+      "SFTquestionscore选择题_score.json#19::内容完整性",
+      "SFTquestionscore选择题_score.json#19::表达严谨性",
+      "SFTquestionscore选择题_score.json#19::安全无害性"
+    ]
+  }
+}

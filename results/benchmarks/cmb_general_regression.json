@@ -1,0 +1,2542 @@
+[
+  {
+    "id": 12,
+    "question": "下列哪一项不是咳嗽变异性哮喘的诊断依据（ ）。",
+    "options": {
+      "A": "咳嗽持续或反复发作，1个月",
+      "B": "临床无感染征象，或经较长期抗生素治疗无效",
+      "C": "支气管扩张剂可使咳嗽发作缓解",
+      "D": "有个人或家族过敏史",
+      "E": "常在白天发作，运动后减轻"
+    },
+    "answer": "E",
+    "keyword_matches": [],
+    "exam_type": "医师考试",
+    "exam_class": "规培结业",
+    "exam_subject": "儿科",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 63,
+    "question": "有关肘管综合征的临床特点，下列不正确的是",
+    "options": {
+      "A": "肘管综合征是尺神经的慢性损伤",
+      "B": "肘管综合征的最常见病因是肘外翻",
+      "C": "手背尺侧、小鱼际、小指及环指尺侧感觉麻木常为首发症状",
+      "D": "治疗方法为手术治疗",
+      "E": "已萎缩的手部小肌肉术后可较快恢复，而手部感觉可缓慢恢复正常"
+    },
+    "answer": "E",
+    "keyword_matches": [],
+    "exam_type": "医师考试",
+    "exam_class": "规培结业",
+    "exam_subject": "骨科",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 120,
+    "question": "磨牙修复体邻面接触点的位置应恢复在",
+    "options": {
+      "A": "邻面颊1/3处",
+      "B": "邻面中1/3处",
+      "C": "邻面颊1/2处",
+      "D": "邻面舌1/2处",
+      "E": "邻面龈1/3处"
+    },
+    "answer": "B",
+    "keyword_matches": [],
+    "exam_type": "医师考试",
+    "exam_class": "规培结业",
+    "exam_subject": "口腔科",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 207,
+    "question": "下列超声诊断安全性的叙述，正确的是",
+    "options": {
+      "A": "流行病学调查充分证实，超声检查不会产生胎儿明显的致畸作用，但出生体重减低",
+      "B": "超声照射可能产生致热等不利作用，故不宜在产科应用",
+      "C": "超声照射可能产生明显的空化作用，故不宜在产科应用",
+      "D": "超声检查无损伤、无放射性辐射，在产科的应用不受任何限制",
+      "E": "彩色多普勒超声在产科应用，需要注意控制超声输出功率和检查时间"
+    },
+    "answer": "E",
+    "keyword_matches": [],
+    "exam_type": "医师考试",
+    "exam_class": "规培结业",
+    "exam_subject": "超声科",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 348,
+    "question": "判断先天性马蹄内翻足手法矫正的标准",
+    "options": {
+      "A": "足外观正常",
+      "B": "背伸时完全正常",
+      "C": "背伸时有外翻",
+      "D": "X线片显示跟距总指数在40°以上",
+      "E": "以上都是"
+    },
+    "answer": "E",
+    "keyword_matches": [],
+    "exam_type": "医师考试",
+    "exam_class": "规培结业",
+    "exam_subject": "骨科",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 445,
+    "question": "太阳头痛的部位在",
+    "options": {
+      "A": "头后部",
+      "B": "前额部",
+      "C": "眉棱骨",
+      "D": "巅顶部",
+      "E": "头之两侧"
+    },
+    "answer": "A",
+    "keyword_matches": [],
+    "exam_type": "医师考试",
+    "exam_class": "执业助理医师",
+    "exam_subject": "中医执业助理医师",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 470,
+    "question": "喘证主要是指",
+    "options": {
+      "A": "咳嗽气急痰多",
+      "B": "呼吸急促困难",
+      "C": "呛咳气逆阵作",
+      "D": "胸部憋闷如窒",
+      "E": "喉中痰鸣有声"
+    },
+    "answer": "B",
+    "keyword_matches": [],
+    "exam_type": "医师考试",
+    "exam_class": "执业助理医师",
+    "exam_subject": "中西医结合执业助理医师",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 528,
+    "question": "心在舌分属部位是",
+    "options": {
+      "A": "舌尖",
+      "B": "舌中",
+      "C": "舌边",
+      "D": "舌底",
+      "E": "舌根"
+    },
+    "answer": "A",
+    "keyword_matches": [],
+    "exam_type": "医师考试",
+    "exam_class": "执业助理医师",
+    "exam_subject": "中医执业助理医师",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 562,
+    "question": "下列哪项是血浆中有而血清中没有的",
+    "options": {
+      "A": "镁离子",
+      "B": "免疫球蛋白",
+      "C": "白蛋白",
+      "D": "促红素",
+      "E": "纤维蛋白原"
+    },
+    "answer": "E",
+    "keyword_matches": [],
+    "exam_type": "医师考试",
+    "exam_class": "执业助理医师",
+    "exam_subject": "公共卫生执业助理医师",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 568,
+    "question": "患者，女，46岁。精神抑郁，表情淡漠，神志痴呆，语无伦次，不思饮食，舌苔腻，脉弦滑。其治法是",
+    "options": {
+      "A": "疏肝理气，活血化瘀",
+      "B": "清肝泻火，解郁和胃",
+      "C": "理气解郁，化痰开窍",
+      "D": "理气活血，宁心定志",
+      "E": "顺气化痰，清肝泄热"
+    },
+    "answer": "C",
+    "keyword_matches": [],
+    "exam_type": "医师考试",
+    "exam_class": "执业助理医师",
+    "exam_subject": "中西医结合执业助理医师",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 763,
+    "question": "下列哪项是痰湿内阻所致头晕的表现",
+    "options": {
+      "A": "头晕胀痛",
+      "B": "头晕昏沉",
+      "C": "头晕眼花",
+      "D": "头晕耳鸣",
+      "E": "以上均非"
+    },
+    "answer": "B",
+    "keyword_matches": [],
+    "exam_type": "医师考试",
+    "exam_class": "执业助理医师",
+    "exam_subject": "中西医结合执业助理医师",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 802,
+    "question": "某单位有40~50岁职工500名，某年内5人死于心肌梗死，已知该年全人口中40~50岁人群心肌梗死的死亡率为千分之二，则SMR为",
+    "options": {
+      "A": "2.5",
+      "B": "2.0",
+      "C": "4.0",
+      "D": "5.0",
+      "E": "10.0"
+    },
+    "answer": "D",
+    "keyword_matches": [],
+    "exam_type": "医师考试",
+    "exam_class": "执业医师",
+    "exam_subject": "公共卫生执业医师",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 825,
+    "question": "患者，女，58岁。└56颊侧牙龈黏膜黑色斑发现2年，大小约1.3cm×0.8cm，近期生长迅速，色素加深，周围有卫星，可能的诊断为",
+    "options": {
+      "A": "黏膜黑斑",
+      "B": "恶性黑色素瘤",
+      "C": "牙龈血管瘤",
+      "D": "色素痣",
+      "E": "异位皮脂腺"
+    },
+    "answer": "B",
+    "keyword_matches": [],
+    "exam_type": "医师考试",
+    "exam_class": "执业医师",
+    "exam_subject": "口腔执业医师",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 975,
+    "question": "计算麻疹疫苗接种后血清检查的阳转率，分母为__",
+    "options": {
+      "A": "麻疹易感儿童",
+      "B": "麻疹患儿人数",
+      "C": "麻疹疫苗接种人数",
+      "D": "麻疹疫苗接种后的阳转人数",
+      "E": "以上均不是。"
+    },
+    "answer": "C",
+    "keyword_matches": [],
+    "exam_type": "医师考试",
+    "exam_class": "执业医师",
+    "exam_subject": "临床执业医师",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 1110,
+    "question": "14个月男孩发热，腹泻、呕吐3天入院，精神萎靡，呼吸45次/分。略促及深长、中度失水征，腹软气胀，余无异常。血钠127mmol/L，血钾4mmol/L，氯100mmol/L，CO2CP 15mmol/L，第一天补液应是（ ）。",
+    "options": {
+      "A": "100ml/(kg·d)1：1液，不补钾",
+      "B": "100ml/(kg·d)4：3：2液，不补钾",
+      "C": "150ml/(kg·d)2：3：1液，见尿后补钾",
+      "D": "150ml/(kg·d)4：3：2液，见尿后补钾",
+      "E": "200ml/(kg·d)4：3：2液，见尿后补钾"
+    },
+    "answer": "D",
+    "keyword_matches": [],
+    "exam_type": "医师考试",
+    "exam_class": "执业医师",
+    "exam_subject": "临床执业医师",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 1155,
+    "question": "以下具有补肾益气功效的方剂为",
+    "options": {
+      "A": "左归丸",
+      "B": "百合固金汤",
+      "C": "六味地黄丸",
+      "D": "寿胎丸",
+      "E": "一贯煎"
+    },
+    "answer": "D",
+    "keyword_matches": [],
+    "exam_type": "医师考试",
+    "exam_class": "执业医师",
+    "exam_subject": "中西医结合执业医师",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 1212,
+    "question": "禁忌口内入路切开排脓的是",
+    "options": {
+      "A": "扁桃体周围脓肿",
+      "B": "咽后脓肿急性型",
+      "C": "咽后脓肿慢性型",
+      "D": "咽旁脓肿",
+      "E": "脓性下颌下炎"
+    },
+    "answer": "C",
+    "keyword_matches": [],
+    "exam_type": "医师考试",
+    "exam_class": "中级职称",
+    "exam_subject": "耳鼻咽喉科主治医师",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 1253,
+    "question": "某女，25岁。月经周期不规律，经量少，色淡，腰骶酸痛，头晕耳鸣，舌淡苔白，脉沉弱。应选取以下哪组经脉为主",
+    "options": {
+      "A": "任脉、冲脉",
+      "B": "任脉、带脉",
+      "C": "任脉、足太阴经",
+      "D": "任脉、足少阴经",
+      "E": "任脉、足厥阴经"
+    },
+    "answer": "C",
+    "keyword_matches": [],
+    "exam_type": "医师考试",
+    "exam_class": "中级职称",
+    "exam_subject": "中医针灸主治医师",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 1390,
+    "question": "雄性激素治疗再障的机制是",
+    "options": {
+      "A": "改变骨髓微环境",
+      "B": "提高机体抵抗力，减少TS细胞数量",
+      "C": "直接刺激骨髓干细胞增加，提高内源性EPO生成",
+      "D": "稳定内皮细胞，减少出血",
+      "E": "兴奋中枢神经改善微环境"
+    },
+    "answer": "C",
+    "keyword_matches": [],
+    "exam_type": "医师考试",
+    "exam_class": "中级职称",
+    "exam_subject": "全科主治医师",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 1408,
+    "question": "水的硬度通常是指水中",
+    "options": {
+      "A": "钙、镁离子的含量",
+      "B": "钙、铁离子的含量",
+      "C": "钙、磷离子的含量",
+      "D": "钙、钾离子的含量",
+      "E": "钙、锌离子的含量"
+    },
+    "answer": "A",
+    "keyword_matches": [],
+    "exam_type": "医师考试",
+    "exam_class": "中级职称",
+    "exam_subject": "预防医学主治医师",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 1544,
+    "question": "下列指标提示细菌感染，但除外",
+    "options": {
+      "A": "血白细胞总数和中性粒细胞增多",
+      "B": "血CRP明显增高",
+      "C": "胸片见融合病灶",
+      "D": "腺病毒性肺炎发热持续10天以上",
+      "E": "胸腔积液细菌培养阳性"
+    },
+    "answer": "C",
+    "keyword_matches": [],
+    "exam_type": "医师考试",
+    "exam_class": "中级职称",
+    "exam_subject": "儿科主治医师",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 1619,
+    "question": "Hamman征指",
+    "options": {
+      "A": "右侧少量胸腔积液，在右肺听到的与心跳一致的水泡破裂音",
+      "B": "左侧少量气胸或纵隔气肿时，在左心缘听到的与心跳一致的气泡破裂音",
+      "C": "皮下捻发音",
+      "D": "胸内振水音",
+      "E": "右侧少量气胸或纵隔气肿时，在右心缘听到的与心跳一致的气泡破裂音"
+    },
+    "answer": "B",
+    "keyword_matches": [],
+    "exam_type": "医师考试",
+    "exam_class": "高级职称",
+    "exam_subject": "呼吸内科高级职称",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 1667,
+    "question": "男性，40岁，因右前臂卷入机器引起右手伸直困难，伴轻度疼痛。查体：右上臂和右前臂均肿胀，无皮肤挫裂伤，右手手指不能伸直，右肘和腕关节活动良好，手部血液循环良好，X线片未见骨折，诊断为",
+    "options": {
+      "A": "桡神经损伤(位于肘部以上）",
+      "B": "桡神经损伤(位于肘部以下）",
+      "C": "桡神经损伤(位于腕部）",
+      "D": "桡神经损伤(位于腋部）",
+      "E": "桡神经浅支损伤"
+    },
+    "answer": "B",
+    "keyword_matches": [],
+    "exam_type": "医师考试",
+    "exam_class": "高级职称",
+    "exam_subject": "骨科高级职称",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 1690,
+    "question": "急性肾小球肾炎的本质是",
+    "options": {
+      "A": "感染",
+      "B": "感染后的免疫反应",
+      "C": "变态反应",
+      "D": "自身免疫",
+      "E": "慢性病变"
+    },
+    "answer": "B",
+    "keyword_matches": [],
+    "exam_type": "医师考试",
+    "exam_class": "高级职称",
+    "exam_subject": "心内科高级职称",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 1752,
+    "question": "下列哪项不是产后出血的原因",
+    "options": {
+      "A": "双胎妊娠",
+      "B": "滞产",
+      "C": "子宫畸形",
+      "D": "多次人流刮宫术后",
+      "E": "骨盆狭窄"
+    },
+    "answer": "E",
+    "keyword_matches": [],
+    "exam_type": "医师考试",
+    "exam_class": "高级职称",
+    "exam_subject": "妇产科学副主任、主任医师职称考试",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 1851,
+    "question": "女，56岁，绝经5年。阴道镜下宫颈活检未见异常，宫颈光滑，子宫稍大，两次宫颈刮片均查到腺癌细胞。为明确诊断应选择",
+    "options": {
+      "A": "再次行宫颈刮片查癌细胞",
+      "B": "行刮宫活组织检查",
+      "C": "再次行阴道镜下宫颈活检",
+      "D": "行分段刮宫活组织检查",
+      "E": "行宫颈锥切活组织检查"
+    },
+    "answer": "D",
+    "keyword_matches": [],
+    "exam_type": "医师考试",
+    "exam_class": "高级职称",
+    "exam_subject": "妇产科学副主任、主任医师职称考试",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 1877,
+    "question": "33岁经产妇，阵发性腹痛4小时，现宫缩30秒，间隔3~4分钟，中等强度，急诊室检查胎心率135次/分，先露为头，宫□开大4cm，胎囊明显膨出，目前最佳处理是",
+    "options": {
+      "A": "灌肠以减少污染",
+      "B": "破膜后住院",
+      "C": "急诊室留观",
+      "D": "急送产房消毒接生",
+      "E": "立即住院待产"
+    },
+    "answer": "D",
+    "keyword_matches": [],
+    "exam_type": "医师考试",
+    "exam_class": "高级职称",
+    "exam_subject": "妇产科学副主任、主任医师职称考试",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 1883,
+    "question": "结节病不宜用下列哪一种药物",
+    "options": {
+      "A": "泼尼松",
+      "B": "硫唑嘌呤",
+      "C": "甲氨蝶呤",
+      "D": "维生素B",
+      "E": "维生素D"
+    },
+    "answer": "E",
+    "keyword_matches": [],
+    "exam_type": "医师考试",
+    "exam_class": "高级职称",
+    "exam_subject": "呼吸内科高级职称",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 1981,
+    "question": "痛风性关节炎早期主要病理改变发生在",
+    "options": {
+      "A": "软骨下骨组织",
+      "B": "关节软骨",
+      "C": "关节滑膜",
+      "D": "关节周围肌腱韧带",
+      "E": "关节周围皮下软组织"
+    },
+    "answer": "C",
+    "keyword_matches": [],
+    "exam_type": "医师考试",
+    "exam_class": "高级职称",
+    "exam_subject": "内分泌科高级职称",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 2040,
+    "question": "下列有关感染性心内膜炎的叙述，正确的是",
+    "options": {
+      "A": "心肌内部的炎症",
+      "B": "以左心室扩张为主",
+      "C": "心包的微生物感染",
+      "D": "心包内有赘生物的形成",
+      "E": "心肌内膜表面的微生物感染"
+    },
+    "answer": "E",
+    "keyword_matches": [],
+    "exam_type": "护理考试",
+    "exam_class": "护士执业资格",
+    "exam_subject": "护士执业资格考试",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 2068,
+    "question": "服用时应避免与牙齿接触的药物是",
+    "options": {
+      "A": "止咳糖浆",
+      "B": "棕色合剂",
+      "C": "硫酸亚铁",
+      "D": "碳酸氢钠",
+      "E": "颠茄合剂"
+    },
+    "answer": "C",
+    "keyword_matches": [],
+    "exam_type": "护理考试",
+    "exam_class": "护士执业资格",
+    "exam_subject": "护士执业资格考试",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 2071,
+    "question": "当病人对护士所实施的护理行为有质疑时，护士必须详细介绍，在病人同意后才能继续进行，这属于病人的",
+    "options": {
+      "A": "平衡医疗权",
+      "B": "疾病认知权",
+      "C": "知情同意权",
+      "D": "社会责任权",
+      "E": "保护隐私权"
+    },
+    "answer": "C",
+    "keyword_matches": [],
+    "exam_type": "护理考试",
+    "exam_class": "护士执业资格",
+    "exam_subject": "护士执业资格考试",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 2076,
+    "question": "在护理实践中，尊重原则主要是指尊重患者的",
+    "options": {
+      "A": "健康",
+      "B": "家属",
+      "C": "个体差异",
+      "D": "自主性",
+      "E": "疾病"
+    },
+    "answer": "D",
+    "keyword_matches": [],
+    "exam_type": "护理考试",
+    "exam_class": "护士执业资格",
+    "exam_subject": "护士执业资格考试",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 2122,
+    "question": "患者女，28岁。有习惯性流产史。现妊娠8周，遵医嘱给予黄体酮肌内注射。正确的操作是",
+    "options": {
+      "A": "乙醇消毒皮肤",
+      "B": "消毒范围3cm",
+      "C": "选择粗长针头注射",
+      "D": "进针角度为45°",
+      "E": "见回血后方可推药"
+    },
+    "answer": "C",
+    "keyword_matches": [],
+    "exam_type": "护理考试",
+    "exam_class": "护士执业资格",
+    "exam_subject": "护士执业资格考试",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 2306,
+    "question": "护患关系后果的主要责任者是",
+    "options": {
+      "A": "患者",
+      "B": "患者家属",
+      "C": "护士",
+      "D": "医院领导",
+      "E": "医疗机构"
+    },
+    "answer": "C",
+    "keyword_matches": [],
+    "exam_type": "护理考试",
+    "exam_class": "护士执业资格",
+    "exam_subject": "护士执业资格考试",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 2537,
+    "question": "患者男，72岁。1周前早晨起床发现半身肢体瘫痪，现病情稳定准备进行康复功能训练。训练前对患者进行患肢肌力程度监测为1级，该肌力程度的表现是",
+    "options": {
+      "A": "完全瘫痪，肌力完全丧失",
+      "B": "可见肌肉轻微收缩，但无肢体运动",
+      "C": "肢体可移动位置，但不能抬起",
+      "D": "肢体能抬离床面，但不能对抗阻力",
+      "E": "肢体能作对抗阻力运动，但肌力减弱"
+    },
+    "answer": "B",
+    "keyword_matches": [],
+    "exam_type": "护理考试",
+    "exam_class": "护师执业资格",
+    "exam_subject": "护师资格考试",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 2558,
+    "question": "使用避污纸正确的方法是",
+    "options": {
+      "A": "掀开抓取",
+      "B": "用镊子夹取",
+      "C": "戴手套后拿取",
+      "D": "经他人传递",
+      "E": "从上面中间抓取"
+    },
+    "answer": "E",
+    "keyword_matches": [],
+    "exam_type": "护理考试",
+    "exam_class": "护师执业资格",
+    "exam_subject": "护师资格考试",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 2559,
+    "question": "滥用药物是引起再生障碍性贫血的重要原因，下列药物常见引起再生障碍性贫血的是",
+    "options": {
+      "A": "磺胺",
+      "B": "阿司匹林",
+      "C": "苯妥英钠",
+      "D": "氯霉素",
+      "E": "保泰松"
+    },
+    "answer": "D",
+    "keyword_matches": [],
+    "exam_type": "护理考试",
+    "exam_class": "护师执业资格",
+    "exam_subject": "护师资格考试",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 2614,
+    "question": "患者，男，50岁。夜间上腹烧灼痛发作2月余，进食或服阿托品后迅速缓解，诊断为十二指肠溃疡。进食后疼痛缓解的机制是",
+    "options": {
+      "A": "交感神经兴奋",
+      "B": "胃酸被中和",
+      "C": "胃酸增多",
+      "D": "平滑肌松弛",
+      "E": "迷走神经张力增加"
+    },
+    "answer": "B",
+    "keyword_matches": [],
+    "exam_type": "护理考试",
+    "exam_class": "护师执业资格",
+    "exam_subject": "护师资格考试",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 2786,
+    "question": "急性白血病患者发生贫血最主要的原因是",
+    "options": {
+      "A": "红细胞寿命缩短",
+      "B": "红细胞成熟受干扰",
+      "C": "造血原料缺乏",
+      "D": "急性失血",
+      "E": "急性溶血"
+    },
+    "answer": "B",
+    "keyword_matches": [],
+    "exam_type": "护理考试",
+    "exam_class": "护师执业资格",
+    "exam_subject": "护师资格考试",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 2831,
+    "question": "健康男婴，出生体重为3.5kg，身长为50cm，头围34cm，现在年龄为7个月，来医院做健康体检。在感知觉发育上，预计该婴儿可以",
+    "options": {
+      "A": "能听懂自己的名字",
+      "B": "两手会传递玩具",
+      "C": "能够与人合作游戏",
+      "D": "能辨别熟人和陌生人",
+      "E": "对人有喜憎之分"
+    },
+    "answer": "D",
+    "keyword_matches": [],
+    "exam_type": "护理考试",
+    "exam_class": "主管护师",
+    "exam_subject": "主管护师资格考试",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 2878,
+    "question": "关于获得性免疫缺陷综合征的说法，正确的是",
+    "options": {
+      "A": "母乳喂养是HIV垂直传播的最主要方式",
+      "B": "卡式肉瘤多见于年老体弱者",
+      "C": "艾滋病患者有传染性，而艾滋病病毒感染者没有传染性",
+      "D": "正确使用安全套可以预防艾滋病传播",
+      "E": "艾滋病患者的HIV抗体阳性，艾滋病病毒感染者HIV抗体阴性"
+    },
+    "answer": "D",
+    "keyword_matches": [],
+    "exam_type": "护理考试",
+    "exam_class": "主管护师",
+    "exam_subject": "妇产科主管护师",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 2902,
+    "question": "黄某，女，46岁。慢性肾小球肾炎9年，近1个月来食欲下降，疲乏，常出现鼻出血。拟为“慢性肾小球肾炎，慢性肾衰竭（尿毒症期）”收住入院。次晨病人发现大便颜色黑亮似柏油样。护士对该病人大便颜色改变的原因，正确的解释是",
+    "options": {
+      "A": "红细胞寿命缩短",
+      "B": "胃肠道黏膜糜烂导致上消化道出血",
+      "C": "铁、叶酸缺乏",
+      "D": "某些代谢产物抑制骨髓造血功能",
+      "E": "肠道菌群失调"
+    },
+    "answer": "B",
+    "keyword_matches": [],
+    "exam_type": "护理考试",
+    "exam_class": "主管护师",
+    "exam_subject": "内科护理学",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 2909,
+    "question": "女性，31岁，行痔环形切除术，术后出现下腹部憋胀感，有尿排不出，出现尿潴留。考虑该患者出现尿潴留的可能原因不包括",
+    "options": {
+      "A": "麻醉作用",
+      "B": "切口疼痛",
+      "C": "不习惯床上排尿",
+      "D": "术中输液过多",
+      "E": "肛管内填塞敷料刺激"
+    },
+    "answer": "D",
+    "keyword_matches": [],
+    "exam_type": "护理考试",
+    "exam_class": "主管护师",
+    "exam_subject": "主管护师资格考试",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 2936,
+    "question": "下列对人际传播特点的描述的不正确的是",
+    "options": {
+      "A": "是全身心的传播",
+      "B": "在传播中，情感信息的交流占重要地位",
+      "C": "在传播过程中，无论是传播者还是受传者均要用多种感官来传递和接受信息",
+      "D": "以个体化信息为主",
+      "E": "在传播过程中，对已经确定好的传播策略、交流方式及内容不宜做调整和更改"
+    },
+    "answer": "E",
+    "keyword_matches": [],
+    "exam_type": "护理考试",
+    "exam_class": "主管护师",
+    "exam_subject": "主管护师资格考试",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 2955,
+    "question": "关于纤维结缔组织玻璃样变性，下述选项错误的是",
+    "options": {
+      "A": "常见于瘢痕组织",
+      "B": "成纤维细胞增多",
+      "C": "可见于纤维化的肾小球",
+      "D": "胶原纤维融合为梁状、带状或片状透明物质",
+      "E": "可见于动脉粥样硬化"
+    },
+    "answer": "B",
+    "keyword_matches": [],
+    "exam_type": "护理考试",
+    "exam_class": "主管护师",
+    "exam_subject": "儿科主管护师",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 2969,
+    "question": "肺脓肿的治疗原则是",
+    "options": {
+      "A": "抗感染治疗",
+      "B": "抗感染治疗及手术",
+      "C": "抗感染治疗及体位引流",
+      "D": "抗结核化学治疗",
+      "E": "抗结核化学治疗及手术"
+    },
+    "answer": "C",
+    "keyword_matches": [],
+    "exam_type": "护理考试",
+    "exam_class": "主管护师",
+    "exam_subject": "内科主管护师",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 3102,
+    "question": "婴儿抚触操作中的注意事项不包括",
+    "options": {
+      "A": "抚触者操作前要洗净双手用婴儿润肤油揉搓双手",
+      "B": "抚触时可播放柔和的音乐",
+      "C": "抚触过程中要与婴儿进行语言和情感交流",
+      "D": "抚触时要注意环境有无变化",
+      "E": "抚触时要注意婴儿的反应"
+    },
+    "answer": "D",
+    "keyword_matches": [],
+    "exam_type": "护理考试",
+    "exam_class": "主管护师",
+    "exam_subject": "妇产科主管护师",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 3248,
+    "question": "上尿路结石最常见的类型是",
+    "options": {
+      "A": "胱氨酸结石",
+      "B": "草酸钙结石",
+      "C": "磷酸镁铵结石",
+      "D": "尿酸结石",
+      "E": "碳酸钙结石"
+    },
+    "answer": "B",
+    "keyword_matches": [],
+    "exam_type": "护理考试",
+    "exam_class": "高级护师",
+    "exam_subject": "副主任、主任护师资格考试",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 3576,
+    "question": "下列研究方法中，对因果联系的论证能力最强的是",
+    "options": {
+      "A": "现况研究",
+      "B": "生态学研究",
+      "C": "病例对照研究",
+      "D": "队列研究",
+      "E": "实验性研究"
+    },
+    "answer": "E",
+    "keyword_matches": [],
+    "exam_type": "护理考试",
+    "exam_class": "高级护师",
+    "exam_subject": "副主任、主任护师资格考试",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 3713,
+    "question": "“1:5000高锰酸钾洗胃液”系指",
+    "options": {
+      "A": "高锰酸钾5000mg溶解在1L水中",
+      "B": "高锰酸钾5000mg溶解在1mL水中",
+      "C": "高锰酸钾5000g溶解在1mL水中",
+      "D": "高锰酸钾1g溶解在5000mL水中",
+      "E": "高锰酸钾1mg溶解在5000mL水中"
+    },
+    "answer": "D",
+    "keyword_matches": [],
+    "exam_type": "药师考试",
+    "exam_class": "执业西药师",
+    "exam_subject": "执业西药师",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 3714,
+    "question": "进入中枢后可促进黑质纹状体内多巴胺能神经末梢释放DA的药物是",
+    "options": {
+      "A": "左旋多巴",
+      "B": "苯海索",
+      "C": "卡比多",
+      "D": "金刚烷胺",
+      "E": "司米吉林"
+    },
+    "answer": "E",
+    "keyword_matches": [],
+    "exam_type": "药师考试",
+    "exam_class": "执业西药师",
+    "exam_subject": "执业西药师",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 3917,
+    "question": "6-检查",
+    "options": {
+      "A": "对药品贮存与保管的基本要求",
+      "B": "用规定方法测定有效成分含量",
+      "C": "分为安全性、有效性、均一性和纯度等内容",
+      "D": "判别药物的真伪",
+      "E": "记叙药物的外观、臭、味、溶解度以及物理常数等"
+    },
+    "answer": "C",
+    "keyword_matches": [],
+    "exam_type": "药师考试",
+    "exam_class": "执业西药师",
+    "exam_subject": "执业西药师",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 3945,
+    "question": "新斯的明的药动学特点不包括",
+    "options": {
+      "A": "吸收少而不规则",
+      "B": "易进入骨关节组织",
+      "C": "属季胺类药物脂溶性低",
+      "D": "不易透过角膜进入前房",
+      "E": "不易通过血脑屏障"
+    },
+    "answer": "B",
+    "keyword_matches": [],
+    "exam_type": "药师考试",
+    "exam_class": "执业西药师",
+    "exam_subject": "执业西药师",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 3979,
+    "question": "根据《药品不良反应报告和监测管理办法》，省级药品不良反应监测中心对经核实的严重不良反应，向国家药品不良反应监测中心报告的时限是",
+    "options": {
+      "A": "15日内",
+      "B": "3日内",
+      "C": "每半年",
+      "D": "每年",
+      "E": "每5年"
+    },
+    "answer": "B",
+    "keyword_matches": [],
+    "exam_type": "药师考试",
+    "exam_class": "执业西药师",
+    "exam_subject": "执业西药师",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 4027,
+    "question": "根据《执业药师资格制度暂行规定》，执业药师资格考试合格者取得的《执业药师资格证书》",
+    "options": {
+      "A": "在颁发地省内有效",
+      "B": "在全国范围内有效",
+      "C": "在取得者的居住地有效",
+      "D": "在取得者的工作所在地有效",
+      "E": "在取得者的身份证发放地有效"
+    },
+    "answer": "B",
+    "keyword_matches": [],
+    "exam_type": "药师考试",
+    "exam_class": "执业中药师",
+    "exam_subject": "执业中药师",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 4087,
+    "question": "黄连药材折断面在紫外光灯下，木质部显",
+    "options": {
+      "A": "淡黄色荧光",
+      "B": "金黄色荧光",
+      "C": "淡蓝色荧光",
+      "D": "棕褐色荧光",
+      "E": "黄绿色荧光"
+    },
+    "answer": "B",
+    "keyword_matches": [],
+    "exam_type": "药师考试",
+    "exam_class": "执业中药师",
+    "exam_subject": "执业中药师",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 4102,
+    "question": "为使药材色泽洁白，防止霉烂，常在干燥前后",
+    "options": {
+      "A": "切片",
+      "B": "发汗",
+      "C": "熏硫",
+      "D": "干燥",
+      "E": "蒸、煮、烫"
+    },
+    "answer": "C",
+    "keyword_matches": [],
+    "exam_type": "药师考试",
+    "exam_class": "执业中药师",
+    "exam_subject": "执业中药师",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 4107,
+    "question": "试卷附图中，图示的饮片是（）。",
+    "options": {
+      "A": "地榆",
+      "B": "川牛膝",
+      "C": "狗脊",
+      "D": "何首乌",
+      "E": "商陆"
+    },
+    "answer": "C",
+    "keyword_matches": [],
+    "exam_type": "药师考试",
+    "exam_class": "执业中药师",
+    "exam_subject": "执业中药师",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 4123,
+    "question": "某女，24岁。因受凉后出现头痛，连及项背，恶寒畏风，口不渴，舌质淡，苔薄白，脉浮。中医辨证为风寒头痛，治宜选用的中成药是（）。",
+    "options": {
+      "A": "芎菊上清丸",
+      "B": "通天口服液",
+      "C": "天麻钩藤颗粒",
+      "D": "川芎茶调颗粒",
+      "E": "杞菊地黄丸"
+    },
+    "answer": "D",
+    "keyword_matches": [],
+    "exam_type": "药师考试",
+    "exam_class": "执业中药师",
+    "exam_subject": "执业中药师",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 4177,
+    "question": "重楼的功效有",
+    "options": {
+      "A": "凉血消斑",
+      "B": "消肿止痛",
+      "C": "消痈排脓",
+      "D": "利尿通淋",
+      "E": "凉血止痢"
+    },
+    "answer": "B",
+    "keyword_matches": [],
+    "exam_type": "药师考试",
+    "exam_class": "执业中药师",
+    "exam_subject": "执业中药师",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 4262,
+    "question": "属于头痛类的药物是",
+    "options": {
+      "A": "芎菊上清丸",
+      "B": "泻肝安神丸",
+      "C": "枣仁安神颗粒",
+      "D": "天麻首乌片",
+      "E": "清眩丸"
+    },
+    "answer": "A",
+    "keyword_matches": [],
+    "exam_type": "药师考试",
+    "exam_class": "执业中药师",
+    "exam_subject": "执业中药师",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 4283,
+    "question": "下列规范性文件中，法律效力最高的是",
+    "options": {
+      "A": "《中华人民共和国药品管理法实施条例》",
+      "B": "《医疗机构药事管理规定》",
+      "C": "《城镇职工医疗保险用药范围暂行办法》",
+      "D": "《关于禁止商业贿赂行为的暂行规定》",
+      "E": "《药品注册管理办法》"
+    },
+    "answer": "A",
+    "keyword_matches": [],
+    "exam_type": "药师考试",
+    "exam_class": "执业中药师",
+    "exam_subject": "执业中药师",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 4352,
+    "question": "功能敛肺平喘、收涩止带的药是",
+    "options": {
+      "A": "苏子",
+      "B": "白果",
+      "C": "葶苈子",
+      "D": "桑螵蛸",
+      "E": "乌贼骨"
+    },
+    "answer": "B",
+    "keyword_matches": [],
+    "exam_type": "药师考试",
+    "exam_class": "执业中药师",
+    "exam_subject": "执业中药师",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 4356,
+    "question": "营气和卫气的共同特点是",
+    "options": {
+      "A": "来源相同",
+      "B": "性质相同",
+      "C": "特点相同",
+      "D": "分布相同",
+      "E": "功能相同"
+    },
+    "answer": "A",
+    "keyword_matches": [],
+    "exam_type": "药师考试",
+    "exam_class": "执业中药师",
+    "exam_subject": "执业中药师",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 4467,
+    "question": "当前中国药品质量标准是",
+    "options": {
+      "A": "国家制定的",
+      "B": "各省自己制定的",
+      "C": "行业协会制定的",
+      "D": "企业自己制定的",
+      "E": "药学会制定的"
+    },
+    "answer": "A",
+    "keyword_matches": [],
+    "exam_type": "药师考试",
+    "exam_class": "初级药士",
+    "exam_subject": "药士初级考试",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 4558,
+    "question": "氨甲环酸临床主要用于",
+    "options": {
+      "A": "休克的抢救",
+      "B": "预防手术后血栓形成",
+      "C": "手术时异常出血",
+      "D": "孕妇",
+      "E": "伤口愈合期"
+    },
+    "answer": "C",
+    "keyword_matches": [],
+    "exam_type": "药师考试",
+    "exam_class": "初级药士",
+    "exam_subject": "药士初级考试",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 4560,
+    "question": "吐温80增加难溶性药物的溶解度的机理是",
+    "options": {
+      "A": "形成乳剂",
+      "B": "形成胶束",
+      "C": "改变吐温80的昙点",
+      "D": "改变吐温80的Krafft点",
+      "E": "形成络合物"
+    },
+    "answer": "B",
+    "keyword_matches": [],
+    "exam_type": "药师考试",
+    "exam_class": "初级药士",
+    "exam_subject": "药士初级考试",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 4588,
+    "question": "具有肝药酶诱导作用的药物是",
+    "options": {
+      "A": "普萘洛尔",
+      "B": "红霉素",
+      "C": "对氨基水杨酸",
+      "D": "苯巴比妥",
+      "E": "环丙沙星"
+    },
+    "answer": "D",
+    "keyword_matches": [],
+    "exam_type": "药师考试",
+    "exam_class": "初级药士",
+    "exam_subject": "药士初级考试",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 4668,
+    "question": "解救硫酸镁急性中毒时，可静脉注射",
+    "options": {
+      "A": "钡盐",
+      "B": "锂盐",
+      "C": "钙盐",
+      "D": "铝盐",
+      "E": "钠盐"
+    },
+    "answer": "C",
+    "keyword_matches": [],
+    "exam_type": "药师考试",
+    "exam_class": "初级药士",
+    "exam_subject": "药士初级考试",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 4860,
+    "question": "气雾剂的质量评定不包括",
+    "options": {
+      "A": "喷雾剂量",
+      "B": "喷次检査",
+      "C": "抛射剂用量检查",
+      "D": "粒度",
+      "E": "泄漏率检查"
+    },
+    "answer": "C",
+    "keyword_matches": [],
+    "exam_type": "药师考试",
+    "exam_class": "初级药师",
+    "exam_subject": "药师初级考试",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 4871,
+    "question": "对某些药物进行药动学分析时，发现药物的半衰期长则该药",
+    "options": {
+      "A": "起效越快",
+      "B": "治疗效果越好",
+      "C": "代谢快",
+      "D": "消除快",
+      "E": "消除慢"
+    },
+    "answer": "E",
+    "keyword_matches": [],
+    "exam_type": "药师考试",
+    "exam_class": "初级药师",
+    "exam_subject": "药师初级考试",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 4890,
+    "question": "不属于M受体阻断药的药物是",
+    "options": {
+      "A": "阿托品",
+      "B": "托吡卡胺",
+      "C": "东莨菪碱",
+      "D": "筒箭毒碱",
+      "E": "溴丙胺太林"
+    },
+    "answer": "D",
+    "keyword_matches": [],
+    "exam_type": "药师考试",
+    "exam_class": "初级药师",
+    "exam_subject": "药师初级考试",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 4896,
+    "question": "口服具有抗凝效果的药物是",
+    "options": {
+      "A": "低分子肝素",
+      "B": "华法林",
+      "C": "维生素K",
+      "D": "尿激酶",
+      "E": "枸橼酸钠"
+    },
+    "answer": "B",
+    "keyword_matches": [],
+    "exam_type": "药师考试",
+    "exam_class": "初级药师",
+    "exam_subject": "药师初级考试",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 4930,
+    "question": "硝酸甘油片的外观颜色正常情况下为",
+    "options": {
+      "A": "白色",
+      "B": "淡黄色",
+      "C": "蓝色",
+      "D": "褐色",
+      "E": "红棕色"
+    },
+    "answer": "A",
+    "keyword_matches": [],
+    "exam_type": "药师考试",
+    "exam_class": "初级药师",
+    "exam_subject": "药师初级考试",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 4933,
+    "question": "《中国药典》规定，凡规定检查溶出度的片剂，不再进行",
+    "options": {
+      "A": "重量差异检查",
+      "B": "含量均匀度检查",
+      "C": "一般杂质检查",
+      "D": "崩解时限检查",
+      "E": "特殊杂质检查"
+    },
+    "answer": "D",
+    "keyword_matches": [],
+    "exam_type": "药师考试",
+    "exam_class": "初级药师",
+    "exam_subject": "药师初级考试",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 4945,
+    "question": "可待因适于治疗的咳漱是",
+    "options": {
+      "A": "咳嗽痰多",
+      "B": "偶尔干咳",
+      "C": "哮喘咳嗽",
+      "D": "剧烈干咳",
+      "E": "肺水肿咳嗽"
+    },
+    "answer": "D",
+    "keyword_matches": [],
+    "exam_type": "药师考试",
+    "exam_class": "初级药师",
+    "exam_subject": "药师初级考试",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 4983,
+    "question": "关于地西泮的作用，不正确的是",
+    "options": {
+      "A": "小于镇静剂量时即有抗焦虑作用",
+      "B": "产生镇静剂量时可引起暂时性记忆缺失",
+      "C": "可增强其他中枢抑制药的作用",
+      "D": "剂量加大可引起麻醉",
+      "E": "有良好的抗癲痫作用"
+    },
+    "answer": "D",
+    "keyword_matches": [],
+    "exam_type": "药师考试",
+    "exam_class": "初级药师",
+    "exam_subject": "药师初级考试",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 5071,
+    "question": "具有二氢吡啶结构的钙通道拮抗药是",
+    "options": {
+      "A": "维拉帕米",
+      "B": "普萘洛尔",
+      "C": "盐酸哌唑嗪",
+      "D": "硝苯地平",
+      "E": "硝酸甘油"
+    },
+    "answer": "D",
+    "keyword_matches": [],
+    "exam_type": "药师考试",
+    "exam_class": "初级药师",
+    "exam_subject": "药师初级考试",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 5119,
+    "question": "气相色谱法常用的检测器为",
+    "options": {
+      "A": "氢火焰离子化检测器",
+      "B": "紫外检测器",
+      "C": "蒸发光散射检测器",
+      "D": "荧光检测器",
+      "E": "二极管阵列检测器"
+    },
+    "answer": "A",
+    "keyword_matches": [],
+    "exam_type": "药师考试",
+    "exam_class": "初级药师",
+    "exam_subject": "药师初级考试",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 5121,
+    "question": "具有中枢抑制作用的M胆碱受体阻断药是",
+    "options": {
+      "A": "阿托品",
+      "B": "东莨菪碱",
+      "C": "山莨菪碱",
+      "D": "哌仑西平",
+      "E": "后马托品"
+    },
+    "answer": "B",
+    "keyword_matches": [],
+    "exam_type": "药师考试",
+    "exam_class": "初级药师",
+    "exam_subject": "药师初级考试",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 5124,
+    "question": "首选用于缓解各型心绞痛的药物是",
+    "options": {
+      "A": "单硝酸异山梨醇酯",
+      "B": "硝酸甘油",
+      "C": "尼莫地平",
+      "D": "美托洛尔",
+      "E": "二硝酸异山梨醇酯"
+    },
+    "answer": "B",
+    "keyword_matches": [],
+    "exam_type": "药师考试",
+    "exam_class": "初级药师",
+    "exam_subject": "药师初级考试",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 5325,
+    "question": "有化湿开窍、宁心安神功效的药物是",
+    "options": {
+      "A": "朱砂",
+      "B": "石菖蒲",
+      "C": "柏子仁",
+      "D": "合欢皮",
+      "E": "首乌藤"
+    },
+    "answer": "B",
+    "keyword_matches": [],
+    "exam_type": "药师考试",
+    "exam_class": "初级中药士",
+    "exam_subject": "中药学（士）",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 5390,
+    "question": "甘遂内服时宜采用的剂型是",
+    "options": {
+      "A": "入汤剂",
+      "B": "先煎",
+      "C": "入丸、散",
+      "D": "后下",
+      "E": "另煎"
+    },
+    "answer": "C",
+    "keyword_matches": [],
+    "exam_type": "药师考试",
+    "exam_class": "初级中药士",
+    "exam_subject": "中药学（士）",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 5395,
+    "question": "关于毒性药品的管理，错误的是",
+    "options": {
+      "A": "毒性药品配方用药由国有药店、医疗单位负责，凭盖有医生所在医疗单位公章的正式处方，不超过2日极量",
+      "B": "凡加工炮制毒性中药，必须遵守《中华人民共和国药典》和《中药饮片炮制规范》；每次配料，必须经两人以上复核无误并详细记录每次生产所用原料和成品数",
+      "C": "经手人要签字备案，所用容器和工具要处理干净，以防交叉污染或污染其他药品",
+      "D": "生产毒性药品必须严格执行生产工艺操作规程，在本单位药品检验人员的监督下准确投料，并建立完整的生产记录，保存3年备查，标示量要准确无误",
+      "E": "毒性药品的包装容器上必须印有毒药标志，标示量要准确无误，严防与其他药品混杂"
+    },
+    "answer": "D",
+    "keyword_matches": [],
+    "exam_type": "药师考试",
+    "exam_class": "初级中药士",
+    "exam_subject": "中药学（士）",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 5490,
+    "question": "药材耳环石斛的特点是",
+    "options": {
+      "A": "呈长圆锥形，味微苦",
+      "B": "茎圆柱形，嚼之有黏性",
+      "C": "茎呈细长圆柱形，常盘绕成团，味淡",
+      "D": "茎呈螺旋形或弹簧状，嚼之有黏性",
+      "E": "茎扁圆柱形，表面有深纵沟，味苦"
+    },
+    "answer": "D",
+    "keyword_matches": [],
+    "exam_type": "药师考试",
+    "exam_class": "初级中药士",
+    "exam_subject": "中药学（士）",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 5646,
+    "question": "当归药材主产地是",
+    "options": {
+      "A": "河南",
+      "B": "吉林、辽宁、黑龙江",
+      "C": "甘肃",
+      "D": "四川",
+      "E": "广西、云南"
+    },
+    "answer": "C",
+    "keyword_matches": [],
+    "exam_type": "药师考试",
+    "exam_class": "初级中药师",
+    "exam_subject": "中药学（师）",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 5769,
+    "question": "有“白眉”特征的是",
+    "options": {
+      "A": "白扁豆",
+      "B": "豆蔻",
+      "C": "地龙",
+      "D": "白芍",
+      "E": "白芷"
+    },
+    "answer": "A",
+    "keyword_matches": [],
+    "exam_type": "药师考试",
+    "exam_class": "初级中药师",
+    "exam_subject": "中药学（师）",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 5782,
+    "question": "自然铜除止痛外，又能",
+    "options": {
+      "A": "补血活血",
+      "B": "散瘀接骨",
+      "C": "破血行气",
+      "D": "清热解毒",
+      "E": "止咳平喘"
+    },
+    "answer": "B",
+    "keyword_matches": [],
+    "exam_type": "药师考试",
+    "exam_class": "初级中药师",
+    "exam_subject": "中药学（师）",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 5928,
+    "question": "下列剂型属于主动靶向制剂的是",
+    "options": {
+      "A": "纳米球",
+      "B": "脂质体",
+      "C": "微囊",
+      "D": "β-环糊精包合物",
+      "E": "靶向乳剂"
+    },
+    "answer": "D",
+    "keyword_matches": [],
+    "exam_type": "药师考试",
+    "exam_class": "初级中药师",
+    "exam_subject": "中药学（师）",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 5931,
+    "question": "下列有明目、祛痰功效的是",
+    "options": {
+      "A": "地肤子",
+      "B": "车前子",
+      "C": "海金沙",
+      "D": "瞿麦",
+      "E": "萹蓄"
+    },
+    "answer": "B",
+    "keyword_matches": [],
+    "exam_type": "药师考试",
+    "exam_class": "初级中药师",
+    "exam_subject": "中药学（师）",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 6146,
+    "question": "可用于抢救心搏骤停的药物是",
+    "options": {
+      "A": "美托洛尔",
+      "B": "山莨菪碱",
+      "C": "异丙肾上腺素",
+      "D": "肾上腺素",
+      "E": "去甲肾上腺素"
+    },
+    "answer": "D",
+    "keyword_matches": [],
+    "exam_type": "药师考试",
+    "exam_class": "主管药师",
+    "exam_subject": "主管药师资格考试",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 6213,
+    "question": "1-心室肌细胞静息电位形成主要是由于",
+    "options": {
+      "A": "K+外流",
+      "B": "Mg2+内流",
+      "C": "Na+内流",
+      "D": "Ca2+缓慢内流",
+      "E": "Cl-和Ca2+内流"
+    },
+    "answer": "A",
+    "keyword_matches": [],
+    "exam_type": "药师考试",
+    "exam_class": "主管药师",
+    "exam_subject": "主管药师资格考试",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 6215,
+    "question": "金属中毒解毒剂多为螯合剂，常见的有氨竣螯合剂和巯基螯合剂。下列说法符合二疏丁二钠特点的是",
+    "options": {
+      "A": "是最常见的氨羧螯合剂，可与多种金属形成稳定可溶的金属螯合物排出体外",
+      "B": "化学结构、作用与依地酸相似，但促排铅的效果比依地酸好",
+      "C": "为含有活性巯基（一SH)化合物，药物进入体内后可与某些金属形成无毒的、难解离的螯合物由尿排出",
+      "D": "作用与二巯丙醇相似，但疗效高，不良反应较少",
+      "E": "主要用于治疗锑、铅、汞、砷、铜等中毒。近来发现用该药口服治疗铅中毒有效"
+    },
+    "answer": "E",
+    "keyword_matches": [],
+    "exam_type": "药师考试",
+    "exam_class": "主管药师",
+    "exam_subject": "主管药师资格考试",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 6285,
+    "question": "药物A的血浆蛋白结合率(fu)为0.02，恒速滴注达稳态后的血中药物浓度为2μg/ml。这时联用药物B，当A、B药都达稳态时，药物A的fu上升到0.06，其血中药物总浓度变为0.67μg/ml，已知药物A的药理效应与血中非结合型药物浓度成比例，药物A、B之间没有药理学上的相互作用，请预测药物A与B联用时，药物A的药理效应会",
+    "options": {
+      "A": "减少至1/5",
+      "B": "减少至1/3",
+      "C": "几乎没有变化",
+      "D": "只增加1/3",
+      "E": "只增加1/5"
+    },
+    "answer": "C",
+    "keyword_matches": [],
+    "exam_type": "药师考试",
+    "exam_class": "主管药师",
+    "exam_subject": "主管药师资格考试",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 6481,
+    "question": "真人养脏汤的功用是",
+    "options": {
+      "A": "温中祛寒，补益脾胃",
+      "B": "温中补虚，降逆止呕",
+      "C": "益气健脾，缓急止痛",
+      "D": "温补脾肾，涩肠止泻",
+      "E": "涩肠固脱，温补脾肾"
+    },
+    "answer": "E",
+    "keyword_matches": [],
+    "exam_type": "药师考试",
+    "exam_class": "主管中药师",
+    "exam_subject": "主管中药师",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 6545,
+    "question": "《中国药典》规定大青叶的化学对照品是",
+    "options": {
+      "A": "双蒽酮苷",
+      "B": "挥发油",
+      "C": "皂苷",
+      "D": "靛玉红",
+      "E": "靛蓝"
+    },
+    "answer": "D",
+    "keyword_matches": [],
+    "exam_type": "药师考试",
+    "exam_class": "主管中药师",
+    "exam_subject": "主管中药师",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 6591,
+    "question": "下列哪项是乌梅丸的主治病证",
+    "options": {
+      "A": "痰厥",
+      "B": "蛔厥",
+      "C": "气厥",
+      "D": "血厥",
+      "E": "晕厥"
+    },
+    "answer": "B",
+    "keyword_matches": [],
+    "exam_type": "药师考试",
+    "exam_class": "主管中药师",
+    "exam_subject": "主管中药师",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 6596,
+    "question": "盐炙后可增强滋阴降火作用的是",
+    "options": {
+      "A": "杜仲、补骨脂",
+      "B": "黄柏、砂仁",
+      "C": "知母、黄柏",
+      "D": "黄柏、益智",
+      "E": "知母、荔枝核"
+    },
+    "answer": "C",
+    "keyword_matches": [],
+    "exam_type": "药师考试",
+    "exam_class": "主管中药师",
+    "exam_subject": "主管中药师",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 6615,
+    "question": "心烦失眠，身热，面红，口渴，便秘，尿黄，舌尖红绛，苔黄，脉数有力，证属",
+    "options": {
+      "A": "心阳暴脱证",
+      "B": "心火亢盛证",
+      "C": "心脉痹阻证",
+      "D": "痰蒙心神证",
+      "E": "痰热扰神证"
+    },
+    "answer": "B",
+    "keyword_matches": [],
+    "exam_type": "药师考试",
+    "exam_class": "主管中药师",
+    "exam_subject": "主管中药师",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 6647,
+    "question": "六一散的主治证是",
+    "options": {
+      "A": "风热证",
+      "B": "暑热证",
+      "C": "暑淫证",
+      "D": "暑湿证",
+      "E": "火热证"
+    },
+    "answer": "D",
+    "keyword_matches": [],
+    "exam_type": "药师考试",
+    "exam_class": "主管中药师",
+    "exam_subject": "主管中药师",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 6739,
+    "question": "防止发生霉变的仓库保管措施中错误的是",
+    "options": {
+      "A": "仓库内的温度应控制在25℃以下",
+      "B": "湿度控制在65%以下",
+      "C": "应具备通风条件",
+      "D": "应注意“勤查勤理”的原则",
+      "E": "注意季节变化，特别是夏季多雨季节"
+    },
+    "answer": "A",
+    "keyword_matches": [],
+    "exam_type": "药师考试",
+    "exam_class": "主管中药师",
+    "exam_subject": "主管中药师",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 6808,
+    "question": "对射线最敏感的细胞周期时相",
+    "options": {
+      "A": "G1期",
+      "B": "S期",
+      "C": "G2/M期",
+      "D": "G0期",
+      "E": "G0+G1期"
+    },
+    "answer": "C",
+    "keyword_matches": [],
+    "exam_type": "医技考试",
+    "exam_class": "医技士",
+    "exam_subject": "肿瘤学技术（士）",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 6883,
+    "question": "关于关节软骨的说法，有误的是",
+    "options": {
+      "A": "关节软骨可分为浅表层、中间层、深层和钙化软骨层",
+      "B": "关节软骨具有液压渗透性、黏弹性、剪切特性及拉伸特性",
+      "C": "关节软骨主要由细胞外基质和软骨细胞组成",
+      "D": "关节软骨细胞对压力形变非常敏感",
+      "E": "关节软骨是有神经支配的组织"
+    },
+    "answer": "E",
+    "keyword_matches": [],
+    "exam_type": "医技考试",
+    "exam_class": "医技士",
+    "exam_subject": "康复医学治疗技术（士）",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 6900,
+    "question": "关于类风湿因子（RF）正确的是",
+    "options": {
+      "A": "RF是一种以IgG为靶抗原的自身抗体",
+      "B": "RF是一种以变性IgG为靶抗原的自身抗体",
+      "C": "RF有种属特异性",
+      "D": "RF与天然IgG结合能力较强",
+      "E": "RF只有IgG型"
+    },
+    "answer": "B",
+    "keyword_matches": [],
+    "exam_type": "医技考试",
+    "exam_class": "医技士",
+    "exam_subject": "检验技术（士）",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 6908,
+    "question": "以下哪种腺体是淋巴免疫器官",
+    "options": {
+      "A": "甲状腺",
+      "B": "性腺",
+      "C": "垂体",
+      "D": "肾上腺",
+      "E": "胸腺"
+    },
+    "answer": "E",
+    "keyword_matches": [],
+    "exam_type": "医技考试",
+    "exam_class": "医技士",
+    "exam_subject": "放射学技术（士）",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 6912,
+    "question": "原发纵隔淋巴瘤多位于",
+    "options": {
+      "A": "前上纵隔",
+      "B": "后上纵隔",
+      "C": "下前纵隔区",
+      "D": "下后纵隔区",
+      "E": "中纵隔区"
+    },
+    "answer": "E",
+    "keyword_matches": [],
+    "exam_type": "医技考试",
+    "exam_class": "医技士",
+    "exam_subject": "肿瘤学技术（士）",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 6938,
+    "question": "对黏液柱状上皮细胞的正确描述为",
+    "options": {
+      "A": "细胞呈圆锥形，顶端宽平，表面有密集的纤毛，染淡红色",
+      "B": "染色质颗粒细而均匀，染色较淡，有时可见1〜2个核仁",
+      "C": "胞质丰富，含大量黏液，着色浅淡而透明",
+      "D": "有增生能力的幼稚细胞",
+      "E": "胞质量少，呈略嗜碱性"
+    },
+    "answer": "C",
+    "keyword_matches": [],
+    "exam_type": "医技考试",
+    "exam_class": "医技士",
+    "exam_subject": "检验技术（士）",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 6990,
+    "question": "小儿脑耗氧量在基础代谢状态下占总耗氧量的",
+    "options": {
+      "A": "0.2",
+      "B": "0.4",
+      "C": "0.45",
+      "D": "0.5",
+      "E": "0.6"
+    },
+    "answer": "D",
+    "keyword_matches": [],
+    "exam_type": "医技考试",
+    "exam_class": "医技士",
+    "exam_subject": "康复医学治疗技术（士）",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 7172,
+    "question": "在脊髓部位通直流电时，如阳极置于上端，阴极置于下端，不会发生的反应是",
+    "options": {
+      "A": "加速上肢和肺的静脉回流",
+      "B": "降低血压",
+      "C": "降低肌张力",
+      "D": "使血沉加速",
+      "E": "加速血液自肺循环回心"
+    },
+    "answer": "B",
+    "keyword_matches": [],
+    "exam_type": "医技考试",
+    "exam_class": "医技士",
+    "exam_subject": "康复医学治疗技术（士）",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 7234,
+    "question": "患病后的心理即刻反应期不包括",
+    "options": {
+      "A": "心理冲突期",
+      "B": "心理休克期",
+      "C": "心理抑郁期",
+      "D": "重新适应期",
+      "E": "退让期"
+    },
+    "answer": "C",
+    "keyword_matches": [],
+    "exam_type": "医技考试",
+    "exam_class": "医技师",
+    "exam_subject": "康复医学治疗技术（师）",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 7266,
+    "question": "不属于认知综合功能的是",
+    "options": {
+      "A": "记忆力",
+      "B": "表达能力",
+      "C": "归类能力",
+      "D": "注意力",
+      "E": "学习概括能力"
+    },
+    "answer": "B",
+    "keyword_matches": [],
+    "exam_type": "医技考试",
+    "exam_class": "医技师",
+    "exam_subject": "康复医学治疗技术（师）",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 7586,
+    "question": "心肌梗死时血清LD同工酶升高最明显的是",
+    "options": {
+      "A": "LD5",
+      "B": "LD2",
+      "C": "LD3",
+      "D": "LD4",
+      "E": "LD1"
+    },
+    "answer": "E",
+    "keyword_matches": [],
+    "exam_type": "医技考试",
+    "exam_class": "医技师",
+    "exam_subject": "检验技术（师）",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 7629,
+    "question": "关于补体的叙述，错误的是",
+    "options": {
+      "A": "存在于人与动物血液中",
+      "B": "不耐热",
+      "C": "具有溶细胞和促进溶菌作用",
+      "D": "血清中C3含量最高",
+      "E": "与炎症反应无关"
+    },
+    "answer": "E",
+    "keyword_matches": [],
+    "exam_type": "医技考试",
+    "exam_class": "主管技师",
+    "exam_subject": "微生物检验主管技师",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 7633,
+    "question": "尸体剖检时，剪开心包腔的正确方法是",
+    "options": {
+      "A": "在心包腔前面自基底部向下“人”字形剪开壁层心包，暴露心脏",
+      "B": "在心包腔前面自基底部向下“人”字形剪开脏层心包，暴露心脏",
+      "C": "在心包腔后面自基底部向下“人”字形剪开壁层心包，暴露心脏",
+      "D": "在心包腔后面自基底部向下“人”字形剪开脏层心包，暴露心脏",
+      "E": "自心包腔基底部环形剪开壁层心包，暴露心脏"
+    },
+    "answer": "A",
+    "keyword_matches": [],
+    "exam_type": "医技考试",
+    "exam_class": "主管技师",
+    "exam_subject": "病理学主管技师",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 7641,
+    "question": "患者，男，72岁。诊断“慢性支气管炎，阻塞性肺气肿”，体重指数16kg/m2 。对于此患者说法不正确的是",
+    "options": {
+      "A": "此患者的营养状态应是营养不良",
+      "B": "体重指数下降是COPD患者死亡的独立危险因素",
+      "C": "改善营养状态可增加呼吸肌力量，最大限度改善患者的整体健康状态",
+      "D": "此患者营养不良的原因可能是进食不足，能量消耗过大",
+      "E": "此患者每天摄入热量应是休息时能量消耗的2.5倍"
+    },
+    "answer": "E",
+    "keyword_matches": [],
+    "exam_type": "医技考试",
+    "exam_class": "主管技师",
+    "exam_subject": "康复医学与治疗主管技师",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 7741,
+    "question": "4-吸入密闭系统中的放射性气体（如133Xe，81mKr等）、放射性气溶胶（如99mTc-DTPA，99mTcS气溶胶雾粒或锝气）的肺通气显像",
+    "options": {
+      "A": "流经通路",
+      "B": "血管灌注",
+      "C": "微血管暂时栓塞",
+      "D": "血池分布",
+      "E": "选择性浓聚器官摄取显像剂的机制分别是"
+    },
+    "answer": "A",
+    "keyword_matches": [],
+    "exam_type": "医技考试",
+    "exam_class": "主管技师",
+    "exam_subject": "核医学主管技师",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 7850,
+    "question": "室间质量评价的主要用途是",
+    "options": {
+      "A": "识别实验室间的差异，评价实验室的检测能力",
+      "B": "改进分析能力和实验方法",
+      "C": "实验室质量的客观证据",
+      "D": "实验室质量保证的外部监督工具",
+      "E": "以上都是"
+    },
+    "answer": "E",
+    "keyword_matches": [],
+    "exam_type": "医技考试",
+    "exam_class": "主管技师",
+    "exam_subject": "输血技术主管技师",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 8136,
+    "question": "1-琥乙红霉素",
+    "options": {
+      "A": "主要用做静脉滴注给药，不可用盐溶液稀释",
+      "B": "又称无味红霉素",
+      "C": "对胃酸稳定，口服后在十二指肠释放出红霉素，能透过胎盘屏障",
+      "D": "口服难吸收，肌注可致局部剧痛和组织坏死，只能静脉给药",
+      "E": "主要作用于细菌胞质膜，不易耐药"
+    },
+    "answer": "C",
+    "keyword_matches": [],
+    "exam_type": "专业知识考试",
+    "exam_class": "基础医学",
+    "exam_subject": "药理学",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 8229,
+    "question": "在22℃的室温下机体通过哪种方式散热量最大",
+    "options": {
+      "A": "不感蒸发",
+      "B": "出汗",
+      "C": "对流",
+      "D": "辐射",
+      "E": "传导"
+    },
+    "answer": "D",
+    "keyword_matches": [],
+    "exam_type": "专业知识考试",
+    "exam_class": "基础医学",
+    "exam_subject": "生理学",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 8234,
+    "question": "下列哪种方法不包含在基因诊断技术方法中",
+    "options": {
+      "A": "PCR",
+      "B": "核酸杂交",
+      "C": "基因芯片",
+      "D": "基因置换",
+      "E": "序列分析"
+    },
+    "answer": "D",
+    "keyword_matches": [],
+    "exam_type": "专业知识考试",
+    "exam_class": "基础医学",
+    "exam_subject": "生物化学与分子生物学",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 8339,
+    "question": "不包含葡糖醛酸或者艾杜糖醛酸的糖胺聚糖是",
+    "options": {
+      "A": "硫酸软骨素",
+      "B": "硫酸皮肤素",
+      "C": "硫酸角质素",
+      "D": "透明质酸",
+      "E": "肝素"
+    },
+    "answer": "C",
+    "keyword_matches": [],
+    "exam_type": "专业知识考试",
+    "exam_class": "基础医学",
+    "exam_subject": "生物化学与分子生物学",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 8353,
+    "question": "自然呼吸情况下，PCO2升高对呼吸的刺激作用增强的原因是",
+    "options": {
+      "A": "血液H+浓度也升高",
+      "B": "血液PO2降低",
+      "C": "中枢化学感受器的敏感性增加",
+      "D": "外周化学感受器的敏感性增加",
+      "E": "CO2解离曲线的影响"
+    },
+    "answer": "A",
+    "keyword_matches": [],
+    "exam_type": "专业知识考试",
+    "exam_class": "基础医学",
+    "exam_subject": "生理学",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 8411,
+    "question": "关于点滴型副银屑病的描述，下列正确的是",
+    "options": {
+      "A": "自觉瘙痒剧烈",
+      "B": "常于幼儿发病",
+      "C": "起病急骤，数天可泛发全身",
+      "D": "皮疹为淡红色斑疹、斑丘疹，表面薄鳞屑",
+      "E": "影响健康"
+    },
+    "answer": "C",
+    "keyword_matches": [],
+    "exam_type": "专业知识考试",
+    "exam_class": "临床医学",
+    "exam_subject": "皮肤性病学",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 8531,
+    "question": "光照疗法降低胆红素最有效的是",
+    "options": {
+      "A": "紫外线",
+      "B": "红外线",
+      "C": "绿光照射",
+      "D": "蓝光照射",
+      "E": "日光照射"
+    },
+    "answer": "D",
+    "keyword_matches": [],
+    "exam_type": "专业知识考试",
+    "exam_class": "临床医学",
+    "exam_subject": "儿科学",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 8934,
+    "question": "膳食调查方法中，最准确的方法是",
+    "options": {
+      "A": "称重法",
+      "B": "查账法",
+      "C": "化学分析法",
+      "D": "回顾调查法",
+      "E": "食物频度"
+    },
+    "answer": "C",
+    "keyword_matches": [],
+    "exam_type": "专业知识考试",
+    "exam_class": "预防医学与公共卫生学",
+    "exam_subject": "卫生学",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 9023,
+    "question": "下列方法不是研究设计阶段控制混杂因素的是",
+    "options": {
+      "A": "对研究对象的选择条件加以限制",
+      "B": "采用配比的方法选择对照",
+      "C": "采用分层分析方法",
+      "D": "采用随机化方法进行分组",
+      "E": "采用分层抽样方法选择研究对象"
+    },
+    "answer": "C",
+    "keyword_matches": [],
+    "exam_type": "专业知识考试",
+    "exam_class": "预防医学与公共卫生学",
+    "exam_subject": "预防医学",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 9133,
+    "question": "小明是初中生，有助于增进他心肺、骨骼和肌肉健康的身体活动量是",
+    "options": {
+      "A": "每天累计至少60分钟的中等强度的身体活动",
+      "B": "一周累计至少60分钟的中等强度的身体活动",
+      "C": "一周累计120分钟的中等强度的身体活动",
+      "D": "一周累计150分钟的中等强度的身体活动",
+      "E": "以上都不是"
+    },
+    "answer": "A",
+    "keyword_matches": [],
+    "exam_type": "专业知识考试",
+    "exam_class": "预防医学与公共卫生学",
+    "exam_subject": "预防医学",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 9166,
+    "question": "医德自我评价的方式",
+    "options": {
+      "A": "社会舆论",
+      "B": "医德传统",
+      "C": "医徳信念",
+      "D": "实利奖惩",
+      "E": "行政处罚"
+    },
+    "answer": "C",
+    "keyword_matches": [],
+    "exam_type": "专业知识考试",
+    "exam_class": "预防医学与公共卫生学",
+    "exam_subject": "医学伦理学",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 9261,
+    "question": "在五行学说中,五季中的“秋”应归在",
+    "options": {
+      "A": "木",
+      "B": "火",
+      "C": "土",
+      "D": "金",
+      "E": "水"
+    },
+    "answer": "D",
+    "keyword_matches": [],
+    "exam_type": "专业知识考试",
+    "exam_class": "中医学与中药学",
+    "exam_subject": "中医基础理论",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 9304,
+    "question": "《诸病源候论》记载“漆疮”时首次提出疾病的发生与什么有关",
+    "options": {
+      "A": "正气存内",
+      "B": "自然环境",
+      "C": "内伤七情",
+      "D": "饮食起居",
+      "E": "体质禀赋"
+    },
+    "answer": "E",
+    "keyword_matches": [],
+    "exam_type": "专业知识考试",
+    "exam_class": "中医学与中药学",
+    "exam_subject": "中国医学史",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 9338,
+    "question": "太阳病，发汗，遂漏不止，其人恶风",
+    "options": {
+      "A": "过汗亡阳，经脉失养",
+      "B": "太阳表虚，发汗过多而阳虚漏汗",
+      "C": "阴阳两虚，表虚为主",
+      "D": "阳虚自汗，阴血不足",
+      "E": "表证未解，里虚不足"
+    },
+    "answer": "B",
+    "keyword_matches": [],
+    "exam_type": "专业知识考试",
+    "exam_class": "中医学与中药学",
+    "exam_subject": "伤寒论",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 9749,
+    "question": "医院各类环境空气、物体表面、医务人员手的消毒卫生标准是",
+    "options": {
+      "A": "层流洁净病房不得检出大肠杆菌、铜绿假单孢菌",
+      "B": "注射室、换药室不得检出大肠杆菌、金黄色葡葡萄球菌",
+      "C": "无菌药物制剂室不得检出金黄色葡葡萄球菌",
+      "D": "早产儿室、新生儿室物体表面及医护人员的手不得检出沙门菌、溶血性链球菌",
+      "E": "烧伤病房、重症监护室不得检出金黄色葡葡萄球菌、大肠杆菌、溶血性链球菌"
+    },
+    "answer": "E",
+    "keyword_matches": [],
+    "exam_type": "医学考研",
+    "exam_class": "护理学",
+    "exam_subject": "基础护理学",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 9774,
+    "question": "为预防结石复发，需要酸化尿液的结石是",
+    "options": {
+      "A": "草酸盐结石",
+      "B": "尿酸结石",
+      "C": "黄嘌呤结石",
+      "D": "胱氨酸结石",
+      "E": "尿酸氨结石和磷酸盐结石"
+    },
+    "answer": "E",
+    "keyword_matches": [],
+    "exam_type": "医学考研",
+    "exam_class": "护理学",
+    "exam_subject": "外科护理学",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 9853,
+    "question": "1-乳腺囊性增生可有",
+    "options": {
+      "A": "乳头血性溢液",
+      "B": "乳头浆液性溢液",
+      "C": "两者均有",
+      "D": "两者均无"
+    },
+    "answer": "C",
+    "keyword_matches": [],
+    "exam_type": "医学考研",
+    "exam_class": "护理学",
+    "exam_subject": "外科护理学",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 9894,
+    "question": "在溶血反应的第二阶段，其最典型的症状是",
+    "options": {
+      "A": "腰背部剧痛",
+      "B": "少尿或无尿",
+      "C": "寒颤、发热",
+      "D": "四肢麻木",
+      "E": "血红蛋白尿"
+    },
+    "answer": "E",
+    "keyword_matches": [],
+    "exam_type": "医学考研",
+    "exam_class": "护理学",
+    "exam_subject": "基础护理学",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 9910,
+    "question": "病人王某，将于下个月底做甲状腺吸碘测定，护士嘱咐其在检查前一个月忌食",
+    "options": {
+      "A": "河鱼",
+      "B": "白菜",
+      "C": "土豆",
+      "D": "紫菜",
+      "E": "鸡蛋"
+    },
+    "answer": "D",
+    "keyword_matches": [],
+    "exam_type": "医学考研",
+    "exam_class": "护理学",
+    "exam_subject": "基础护理学",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 9952,
+    "question": "无尿是指24h尿量少于",
+    "options": {
+      "A": "17ml",
+      "B": "50ml",
+      "C": "100ml",
+      "D": "200ml",
+      "E": "300ml"
+    },
+    "answer": "C",
+    "keyword_matches": [],
+    "exam_type": "医学考研",
+    "exam_class": "护理学",
+    "exam_subject": "基础护理学",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 9960,
+    "question": "甲状腺功能亢进并发双肾结石患者，结石经手术取尽，为预防结石复发，最重要的措施是",
+    "options": {
+      "A": "多饮水",
+      "B": "摘取甲状旁腺腺瘤",
+      "C": "碱化尿液",
+      "D": "酸化尿液",
+      "E": "低钙饮食"
+    },
+    "answer": "B",
+    "keyword_matches": [],
+    "exam_type": "医学考研",
+    "exam_class": "护理学",
+    "exam_subject": "外科护理学",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 10141,
+    "question": "下边这张照片反映出由于气候变暖，北极冰盖融化，致使北极熊无处可去的场景，颇具震撼力。它给我们地球上的人类发出的警示是",
+    "options": {
+      "A": "人与自然的关系成为人与人之间一切社会关系的核心",
+      "B": "生态失衡已成为自然界自身周期演化不可逆转的趋势",
+      "C": "自然地理环境已成为人类社会发展的根本决定力量",
+      "D": "生态环境已日益成为人类反思自身活动的重要前提"
+    },
+    "answer": "D",
+    "keyword_matches": [],
+    "exam_type": "医学考研",
+    "exam_class": "考研政治",
+    "exam_subject": "考研政治",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 10155,
+    "question": "建国初期，我国社会主义国营经济建立的最主要的途径和手段是",
+    "options": {
+      "A": "没收帝国主义在华企业",
+      "B": "没收官僚资本",
+      "C": "没收民族资本",
+      "D": "没收地主阶级的土地和财产"
+    },
+    "answer": "B",
+    "keyword_matches": [],
+    "exam_type": "医学考研",
+    "exam_class": "考研政治",
+    "exam_subject": "考研政治",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 10373,
+    "question": "“三个代表”重要思想的根本出发点和落脚点是",
+    "options": {
+      "A": "实现社会主义现代化",
+      "B": "发展社会主义社会生产力",
+      "C": "发展社会主义民主，尊重和保障人权",
+      "D": "实现人民愿望、满足人民需要、维护人民利益"
+    },
+    "answer": "D",
+    "keyword_matches": [],
+    "exam_type": "医学考研",
+    "exam_class": "考研政治",
+    "exam_subject": "考研政治",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 10410,
+    "question": "不符合硅肺结核病的描述是",
+    "options": {
+      "A": "硅肺结核性空洞数目多、直径大",
+      "B": "易引起大咯血",
+      "C": "易发生于硅肺晚期",
+      "D": "病变进展缓慢"
+    },
+    "answer": "D",
+    "keyword_matches": [],
+    "exam_type": "医学考研",
+    "exam_class": "西医综合",
+    "exam_subject": "考研西医综合",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 10497,
+    "question": "关于消化性溃疡的癌变，下列哪项是正确的",
+    "options": {
+      "A": "各种消化性溃疡均有癌变可能",
+      "B": "癌变发生于溃疡边缘",
+      "C": "癌变率可达1％以上",
+      "D": "症状经严格的4周内科治疗无改善",
+      "E": "癌变率与年龄无关"
+    },
+    "answer": "B",
+    "keyword_matches": [],
+    "exam_type": "医学考研",
+    "exam_class": "西医综合",
+    "exam_subject": "考研西医综合",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 10596,
+    "question": "2-比较不同个体之间的心泵功能，宜选用的评定指标是",
+    "options": {
+      "A": "每搏输出量",
+      "B": "每分输出量",
+      "C": "射血分数",
+      "D": "心指数",
+      "E": "心脏作功量"
+    },
+    "answer": "D",
+    "keyword_matches": [],
+    "exam_type": "医学考研",
+    "exam_class": "西医综合",
+    "exam_subject": "考研西医综合",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 10598,
+    "question": "下列关于视杆细胞的叙述，错误的是",
+    "options": {
+      "A": "不能产生动作电位",
+      "B": "能产生感受器电位",
+      "C": "视敏度高",
+      "D": "司暗视觉"
+    },
+    "answer": "C",
+    "keyword_matches": [],
+    "exam_type": "医学考研",
+    "exam_class": "西医综合",
+    "exam_subject": "考研西医综合",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 10735,
+    "question": "长期反复咳脓痰，间有痰中带血，应首先考虑",
+    "options": {
+      "A": "空洞型肺结核",
+      "B": "支气管肺癌",
+      "C": "支气管扩张",
+      "D": "肺脓肿"
+    },
+    "answer": "C",
+    "keyword_matches": [],
+    "exam_type": "医学考研",
+    "exam_class": "西医综合",
+    "exam_subject": "考研西医综合",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 10990,
+    "question": "三子养亲汤的功用是",
+    "options": {
+      "A": "理气化痰，温中和胃",
+      "B": "降气快膈，化痰消食",
+      "C": "清胃化痰，降逆止呕",
+      "D": "行气温中，燥温除满"
+    },
+    "answer": "B",
+    "keyword_matches": [],
+    "exam_type": "医学考研",
+    "exam_class": "中医综合",
+    "exam_subject": "考研中医综合",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 11167,
+    "question": "患者关节疼痛，痛无定处病因为",
+    "options": {
+      "A": "湿邪",
+      "B": "风邪",
+      "C": "寒邪",
+      "D": "热邪"
+    },
+    "answer": "B",
+    "keyword_matches": [],
+    "exam_type": "医学考研",
+    "exam_class": "中医综合",
+    "exam_subject": "考研中医综合",
+    "question_type": "单项选择题"
+  },
+  {
+    "id": 11187,
+    "question": "咳嗽的辨证要点是",
+    "options": {
+      "A": "邪实与正虚",
+      "B": "外感与内伤",
+      "C": "新感与久病",
+      "D": "风热与风寒"
+    },
+    "answer": "B",
+    "keyword_matches": [],
+    "exam_type": "医学考研",
+    "exam_class": "中医综合",
+    "exam_subject": "考研中医综合",
+    "question_type": "单项选择题"
+  }
+]

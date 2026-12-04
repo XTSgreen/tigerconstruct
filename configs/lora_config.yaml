@@ -1,0 +1,52 @@
+model:
+  id: Qwen/Qwen3-4B-Instruct-2507
+  revision: cdbee75f17c01a7cc42f958dc650907174af0554
+  fallback_id: Qwen/Qwen3-4B
+  enable_thinking: false
+  attn_implementation: sdpa
+  load_in_4bit: true
+  bnb_4bit_quant_type: nf4
+  bnb_4bit_compute_dtype: bfloat16
+  bnb_4bit_use_double_quant: true
+
+data:
+  source_root: data/guideline_real
+  pre_dir: 校正前
+  post_dir: 校正后
+  chunks_file: 分块记录/chunksmerge.json
+  naive_count: 204
+  window_chars: 2000
+  naive_generation_batch_size: 6
+  naive_max_new_tokens: 96
+
+benchmark:
+  dataset_id: FreedomIntelligence/CMB
+  revision: 935fbc09edf1303d89872b21265ff597f426ac0d
+  questions_file: CMB-Exam/CMB-test/CMB-test-choice-question-merge.json
+  answers_url: https://raw.githubusercontent.com/FreedomIntelligence/CMB/6c8ece46097dae736c6805dd3b831e1a38c08971/data/CMB-test-choice-answer.json
+  hepatobiliary_count: 150
+  general_count: 150
+  seed: 42
+  batch_size: 12
+  bootstrap_replicates: 10000
+  bootstrap_seed: 642
+  keywords: [肝胆, 肝脏, 肝细胞, 肝炎, 肝硬化, 肝癌, 肝肿, 肝损, 肝病, 肝衰, 肝功能, 肝血, 肝动脉, 肝静脉, 肝段, 肝叶, 肝切, 肝移植, 脂肪肝, 肝囊肿, 肝曲, 肝脓肿, 胆囊, 胆管, 胆道, 胆总管, 胆结石, 胆石, 胆汁, 胆系, 胆源性, 肝门, 胆胰, hepatobiliary, liver, gallbladder, bile duct, cholelithiasis]
+
+training:
+  seeds: [42, 43, 44]
+  r: 16
+  lora_alpha: 32
+  lora_dropout: 0.05
+  target_modules: [q_proj, k_proj, v_proj, o_proj, gate_proj, up_proj, down_proj]
+  lr: 0.0002
+  epochs: 3
+  warmup_ratio: 0.05
+  weight_decay: 0.01
+  batch_size: 1
+  grad_accum: 8
+  max_seq_len: 512
+  max_grad_norm: 1.0
+  bf16: true
+  gradient_checkpointing: true
+  optimizer: AdamW
+  scheduler: linear

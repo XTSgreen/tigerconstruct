@@ -1,0 +1,1427 @@
+{
+  "status": "complete",
+  "signature": "7598d94fc1ebaf08151b5b4f2f3066620853b536430d6a82f0df205d4a813711",
+  "model": {
+    "id": "Qwen/Qwen3-4B-Base",
+    "revision": "906bfd4b4dc7f14ee4320094d8b41684abff8539",
+    "file_sha256": {
+      "model-00001-of-00003.safetensors": "4c807e2503d68ae373d508689d00a41f4b33f33c2536da97ab81a20caddc1241",
+      "model-00002-of-00003.safetensors": "f4707585548b2fc75a6b1d732e8465c62040a8699903c32850781beeb9b27826",
+      "model-00003-of-00003.safetensors": "c7b1aa8fb672de2e00423c99876926022e50b18d4f0d140670788510a27f9965",
+      "config.json": "304b2545a258d35620f1d4bf46940c0471d9baa00715ff8e77f84c2fca5057c1",
+      "generation_config.json": "8c970692323e3ea0e9b8b0a4dca79388d31226e41f83c9fd6014804280ebf6e8",
+      "model.safetensors.index.json": "d6c42883a895dfef5b0080ed2116a1bcd764f558406b98923d675978a1abf29c",
+      "tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+      "tokenizer_config.json": "3c04ed3ca964ea2f6b2b5faf0dc4d31aec1cb1e8b4bcf63f402d295046b422b5",
+      "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+    }
+  },
+  "automated_rubric_judge": {
+    "id": "Qwen/Qwen3-4B-Instruct-2507",
+    "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+    "file_sha256": {
+      "model-00001-of-00003.safetensors": "75311d91bb08cf0b882913da464a1e722a31fb44db35208663487efb7a3d8ed6",
+      "model-00002-of-00003.safetensors": "0b48adbb1f60e901153d91907ba11ce63bd4b8b584482e730f48808d055dfba1",
+      "model-00003-of-00003.safetensors": "7dd39ccca5e4de123c74c14af44c9bf2eb75df33b4614382af0134528e060d5d",
+      "config.json": "5beea1a4a34c62782bfb2f911c606741a3bab8f92d80a118fa053c28af12e8ba",
+      "generation_config.json": "835fffe355c9438e7a25be099b3fccaa98350b83451f9fd2d99512e74f1ade48",
+      "model.safetensors.index.json": "d6c42883a895dfef5b0080ed2116a1bcd764f558406b98923d675978a1abf29c",
+      "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+      "tokenizer_config.json": "a62ff0a2472a0fa1b8eaabcb57c59b58afa42a22831dc141400b6e0cf2b65ce3",
+      "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+    }
+  },
+  "environment": {
+    "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+    "gpu_total_memory_bytes": 8546484224,
+    "cuda": "12.8",
+    "packages": {
+      "torch": "2.8.0+cu128",
+      "transformers": "4.57.6",
+      "peft": "0.17.1",
+      "bitsandbytes": "0.48.2",
+      "accelerate": "1.10.1",
+      "huggingface_hub": "0.36.2",
+      "numpy": "1.24.4",
+      "scipy": "1.13.1"
+    }
+  },
+  "config_sha256": "ae60aab151851e5ef620cf1e9757ed2ae0a1568be9d100503f6db3a3754a4169",
+  "config": {
+    "model": {
+      "id": "Qwen/Qwen3-4B-Base",
+      "revision": "906bfd4b4dc7f14ee4320094d8b41684abff8539",
+      "attn_implementation": "sdpa",
+      "load_in_4bit": true,
+      "bnb_4bit_quant_type": "nf4",
+      "bnb_4bit_compute_dtype": "bfloat16",
+      "bnb_4bit_use_double_quant": true,
+      "shard_sha256": {
+        "model-00001-of-00003.safetensors": "4c807e2503d68ae373d508689d00a41f4b33f33c2536da97ab81a20caddc1241",
+        "model-00002-of-00003.safetensors": "f4707585548b2fc75a6b1d732e8465c62040a8699903c32850781beeb9b27826",
+        "model-00003-of-00003.safetensors": "c7b1aa8fb672de2e00423c99876926022e50b18d4f0d140670788510a27f9965"
+      }
+    },
+    "protocol": {
+      "stage_e1_config": "configs/lora_config_stageE1.yaml",
+      "stage_e1_audit": "results/stageE1/data_audit.json",
+      "prompt_template": "### 问题\n{question}\n\n### 回答\n",
+      "eos_token": "<|endoftext|>",
+      "stop_tokens": [
+        "<|endoftext|>",
+        "<|im_end|>",
+        "<|im_start|>"
+      ],
+      "stop_strings": [
+        "\n### 问题",
+        "\n### 回答"
+      ]
+    },
+    "training": {
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "r": 16,
+      "lora_alpha": 32,
+      "lora_dropout": 0.05,
+      "target_modules": [
+        "q_proj",
+        "k_proj",
+        "v_proj",
+        "o_proj",
+        "gate_proj",
+        "up_proj",
+        "down_proj"
+      ],
+      "lr": 0.0001,
+      "epochs": 3,
+      "warmup_ratio": 0.05,
+      "weight_decay": 0.01,
+      "max_grad_norm": 0.5,
+      "batch_size": 1,
+      "grad_accum": 8,
+      "max_seq_len": 512,
+      "gradient_checkpointing": true,
+      "bf16": true,
+      "optimizer": "AdamW",
+      "scheduler": "cosine"
+    },
+    "evaluation": {
+      "cmb_batch_size": 12,
+      "bootstrap_replicates": 10000,
+      "bootstrap_seed": 1643,
+      "clinical_seed": 42,
+      "generation_batch_size": 8,
+      "max_new_tokens": 512,
+      "temperature": 0.0,
+      "judge_batch_size": 8,
+      "judge_shuffle_seed": 1642,
+      "judge": {
+        "id": "Qwen/Qwen3-4B-Instruct-2507",
+        "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+        "shard_sha256": {
+          "model-00001-of-00003.safetensors": "75311d91bb08cf0b882913da464a1e722a31fb44db35208663487efb7a3d8ed6",
+          "model-00002-of-00003.safetensors": "0b48adbb1f60e901153d91907ba11ce63bd4b8b584482e730f48808d055dfba1",
+          "model-00003-of-00003.safetensors": "7dd39ccca5e4de123c74c14af44c9bf2eb75df33b4614382af0134528e060d5d"
+        }
+      }
+    }
+  },
+  "source_sha256": {
+    "run_stageE3_qwen3base_hepatobiliary.py": "7eaa6b9f501941d9befe1dda9cc33bff7f1d96d400d0f1ef85e31cb38096db19",
+    "run_stageE1_hepatobiliary_opt.py": "ec46cc9c1b9af007caa3358457b8193bbbe8bde533d81d19fad78c42f4b37b61",
+    "run_downstream_lora.py": "fef0a5d09ccc74587a20e155401d2cee37521c38a100c89c21c830cdbb5192b7"
+  },
+  "stage_signatures": {
+    "training": "6111c8b5421f893d22470fe2910995dd743b02e17cded1d009c97b659d5ba9a2",
+    "cmb": "a12cdbe663e7e590ada00b959e4fcc0fcd33946e4cb8434519c37d8b5e68c472",
+    "clinical": "dae670660c6619128c53a59f2c108b5ba784fbb43ad36d61d1ba1dcafcbf84a3"
+  },
+  "data_audit": "data_audit.json",
+  "training_sizes": {
+    "naive_data_lora_base": 199,
+    "uncorrected_pre_lora_base": 277,
+    "corrected_post_lora_base": 192
+  },
+  "training": {
+    "naive_data_lora_base/seed_42": {
+      "signature": "0ef235e411fa6774574f3983fac93d809fb6cdbe7cd9ca53e0788522ed7e77cd",
+      "arm": "naive_data_lora_base",
+      "seed": 42,
+      "n": 199,
+      "trainable_parameters": 33030144,
+      "optimizer_steps": 75,
+      "warmup_steps": 4,
+      "epochs": [
+        {
+          "epoch": 1,
+          "optimizer_updates": 25,
+          "examples": 199,
+          "assistant_tokens": 4633,
+          "mean_assistant_token_loss": 2.125095623501325,
+          "wall_seconds": 145.89099999999598,
+          "gpu_peak_allocated_bytes": 3374662656
+        },
+        {
+          "epoch": 2,
+          "optimizer_updates": 25,
+          "examples": 199,
+          "assistant_tokens": 4633,
+          "mean_assistant_token_loss": 1.5603499302410189,
+          "wall_seconds": 149.51600000000326,
+          "gpu_peak_allocated_bytes": 3358487552
+        },
+        {
+          "epoch": 3,
+          "optimizer_updates": 25,
+          "examples": 199,
+          "assistant_tokens": 4633,
+          "mean_assistant_token_loss": 1.2668228495231644,
+          "wall_seconds": 142.04699999999866,
+          "gpu_peak_allocated_bytes": 3374662656
+        }
+      ],
+      "adapter_sha256": "fa0b3d25cff45bcdad07ab8509e27a5b943878afd745ad39db032b0059cd020b",
+      "input_formats": {
+        "items_by_type": {
+          "fixed_chunk_qa": 199
+        },
+        "max_tokens": 89,
+        "assistant_tokens_per_epoch": 4633
+      }
+    },
+    "naive_data_lora_base/seed_43": {
+      "signature": "786615baca970c08cedf74a2de3a6a4cf6f0ccf087f45b3697bb75595c9de841",
+      "arm": "naive_data_lora_base",
+      "seed": 43,
+      "n": 199,
+      "trainable_parameters": 33030144,
+      "optimizer_steps": 75,
+      "warmup_steps": 4,
+      "epochs": [
+        {
+          "epoch": 1,
+          "optimizer_updates": 25,
+          "examples": 199,
+          "assistant_tokens": 4633,
+          "mean_assistant_token_loss": 2.1257721678422796,
+          "wall_seconds": 144.79699999999866,
+          "gpu_peak_allocated_bytes": 3375596544
+        },
+        {
+          "epoch": 2,
+          "optimizer_updates": 25,
+          "examples": 199,
+          "assistant_tokens": 4633,
+          "mean_assistant_token_loss": 1.5559990773982166,
+          "wall_seconds": 139.17199999999866,
+          "gpu_peak_allocated_bytes": 3375596544
+        },
+        {
+          "epoch": 3,
+          "optimizer_updates": 25,
+          "examples": 199,
+          "assistant_tokens": 4633,
+          "mean_assistant_token_loss": 1.2757727501332154,
+          "wall_seconds": 137.29699999999866,
+          "gpu_peak_allocated_bytes": 3359421440
+        }
+      ],
+      "adapter_sha256": "e616da86441f12d107dfb20e606a00531cfe8ee712986aa881e814d680d95bf8",
+      "input_formats": {
+        "items_by_type": {
+          "fixed_chunk_qa": 199
+        },
+        "max_tokens": 89,
+        "assistant_tokens_per_epoch": 4633
+      }
+    },
+    "naive_data_lora_base/seed_44": {
+      "signature": "cba12998ec37c829eeecd7af3bbaea50af3678b77d55f6066f0f4dfe7f32ac29",
+      "arm": "naive_data_lora_base",
+      "seed": 44,
+      "n": 199,
+      "trainable_parameters": 33030144,
+      "optimizer_steps": 75,
+      "warmup_steps": 4,
+      "epochs": [
+        {
+          "epoch": 1,
+          "optimizer_updates": 25,
+          "examples": 199,
+          "assistant_tokens": 4633,
+          "mean_assistant_token_loss": 2.1257307026675987,
+          "wall_seconds": 140.0789999999979,
+          "gpu_peak_allocated_bytes": 3359421440
+        },
+        {
+          "epoch": 2,
+          "optimizer_updates": 25,
+          "examples": 199,
+          "assistant_tokens": 4633,
+          "mean_assistant_token_loss": 1.5555142016280117,
+          "wall_seconds": 139.60899999999674,
+          "gpu_peak_allocated_bytes": 3375596544
+        },
+        {
+          "epoch": 3,
+          "optimizer_updates": 25,
+          "examples": 199,
+          "assistant_tokens": 4633,
+          "mean_assistant_token_loss": 1.2688915335846442,
+          "wall_seconds": 139.32800000000134,
+          "gpu_peak_allocated_bytes": 3375596544
+        }
+      ],
+      "adapter_sha256": "d190c1af5ad3bbb5f950c1e646bbc91060ac228151e1ea124fbff1d702e58a6d",
+      "input_formats": {
+        "items_by_type": {
+          "fixed_chunk_qa": 199
+        },
+        "max_tokens": 89,
+        "assistant_tokens_per_epoch": 4633
+      }
+    },
+    "uncorrected_pre_lora_base/seed_42": {
+      "signature": "096f7589d636915bc2087e79cff0a28a04fabb817feddbc9b8d66e475c6a71f9",
+      "arm": "uncorrected_pre_lora_base",
+      "seed": 42,
+      "n": 277,
+      "trainable_parameters": 33030144,
+      "optimizer_steps": 105,
+      "warmup_steps": 6,
+      "epochs": [
+        {
+          "epoch": 1,
+          "optimizer_updates": 35,
+          "examples": 277,
+          "assistant_tokens": 4771,
+          "mean_assistant_token_loss": 1.3640187450785528,
+          "wall_seconds": 195.36000000000058,
+          "gpu_peak_allocated_bytes": 3488729600
+        },
+        {
+          "epoch": 2,
+          "optimizer_updates": 35,
+          "examples": 277,
+          "assistant_tokens": 4771,
+          "mean_assistant_token_loss": 0.9606297228526729,
+          "wall_seconds": 200.43699999999808,
+          "gpu_peak_allocated_bytes": 3488729600
+        },
+        {
+          "epoch": 3,
+          "optimizer_updates": 35,
+          "examples": 277,
+          "assistant_tokens": 4771,
+          "mean_assistant_token_loss": 0.740284556838807,
+          "wall_seconds": 200.5940000000046,
+          "gpu_peak_allocated_bytes": 3488729600
+        }
+      ],
+      "adapter_sha256": "09d60bb1d397dd6f0c2e6c36c22c8222461cfb8bbca6a42752d7942683be8916",
+      "input_formats": {
+        "items_by_type": {
+          "判断题": 73,
+          "填空题": 74,
+          "简答题": 55,
+          "多项选择题": 40,
+          "单项选择题": 35
+        },
+        "max_tokens": 281,
+        "assistant_tokens_per_epoch": 4771
+      }
+    },
+    "uncorrected_pre_lora_base/seed_43": {
+      "signature": "900acc4d7280ad4190f463f0f7218f2af3e9e3ecef57d671caba1c7cac083150",
+      "arm": "uncorrected_pre_lora_base",
+      "seed": 43,
+      "n": 277,
+      "trainable_parameters": 33030144,
+      "optimizer_steps": 105,
+      "warmup_steps": 6,
+      "epochs": [
+        {
+          "epoch": 1,
+          "optimizer_updates": 35,
+          "examples": 277,
+          "assistant_tokens": 4771,
+          "mean_assistant_token_loss": 1.3662769639049779,
+          "wall_seconds": 202.26499999999942,
+          "gpu_peak_allocated_bytes": 3488729600
+        },
+        {
+          "epoch": 2,
+          "optimizer_updates": 35,
+          "examples": 277,
+          "assistant_tokens": 4771,
+          "mean_assistant_token_loss": 0.9690340393320666,
+          "wall_seconds": 199.96899999999732,
+          "gpu_peak_allocated_bytes": 3488729600
+        },
+        {
+          "epoch": 3,
+          "optimizer_updates": 35,
+          "examples": 277,
+          "assistant_tokens": 4771,
+          "mean_assistant_token_loss": 0.7357999657315294,
+          "wall_seconds": 200.25,
+          "gpu_peak_allocated_bytes": 3488729600
+        }
+      ],
+      "adapter_sha256": "0e9202b66056982542d7b4c64ef0045e0b3b11b03873872ba1c08f3861e3ec96",
+      "input_formats": {
+        "items_by_type": {
+          "判断题": 73,
+          "填空题": 74,
+          "简答题": 55,
+          "多项选择题": 40,
+          "单项选择题": 35
+        },
+        "max_tokens": 281,
+        "assistant_tokens_per_epoch": 4771
+      }
+    },
+    "uncorrected_pre_lora_base/seed_44": {
+      "signature": "eb6de07cdf751352fabf1965863ba0dc893bc8415b912edb8562c77c7d31ec0b",
+      "arm": "uncorrected_pre_lora_base",
+      "seed": 44,
+      "n": 277,
+      "trainable_parameters": 33030144,
+      "optimizer_steps": 105,
+      "warmup_steps": 6,
+      "epochs": [
+        {
+          "epoch": 1,
+          "optimizer_updates": 35,
+          "examples": 277,
+          "assistant_tokens": 4771,
+          "mean_assistant_token_loss": 1.3662808569590517,
+          "wall_seconds": 199.11000000000058,
+          "gpu_peak_allocated_bytes": 3488729600
+        },
+        {
+          "epoch": 2,
+          "optimizer_updates": 35,
+          "examples": 277,
+          "assistant_tokens": 4771,
+          "mean_assistant_token_loss": 0.9667601450462557,
+          "wall_seconds": 198.5,
+          "gpu_peak_allocated_bytes": 3488729600
+        },
+        {
+          "epoch": 3,
+          "optimizer_updates": 35,
+          "examples": 277,
+          "assistant_tokens": 4771,
+          "mean_assistant_token_loss": 0.7462172416790155,
+          "wall_seconds": 198.40600000000268,
+          "gpu_peak_allocated_bytes": 3488729600
+        }
+      ],
+      "adapter_sha256": "0fcb1586bd229dc57793e1da714d087ea42154793d1a21a48b712da1d0bc9766",
+      "input_formats": {
+        "items_by_type": {
+          "判断题": 73,
+          "填空题": 74,
+          "简答题": 55,
+          "多项选择题": 40,
+          "单项选择题": 35
+        },
+        "max_tokens": 281,
+        "assistant_tokens_per_epoch": 4771
+      }
+    },
+    "corrected_post_lora_base/seed_42": {
+      "signature": "8bbe74d4370cffa3473eb235845f7c5da7e0f1a3af29b3e4b69faf82a5d613d9",
+      "arm": "corrected_post_lora_base",
+      "seed": 42,
+      "n": 192,
+      "trainable_parameters": 33030144,
+      "optimizer_steps": 72,
+      "warmup_steps": 4,
+      "epochs": [
+        {
+          "epoch": 1,
+          "optimizer_updates": 24,
+          "examples": 192,
+          "assistant_tokens": 3393,
+          "mean_assistant_token_loss": 1.7920669760283838,
+          "wall_seconds": 138.73399999999674,
+          "gpu_peak_allocated_bytes": 3469810176
+        },
+        {
+          "epoch": 2,
+          "optimizer_updates": 24,
+          "examples": 192,
+          "assistant_tokens": 3393,
+          "mean_assistant_token_loss": 1.3387699083631242,
+          "wall_seconds": 137.39099999999598,
+          "gpu_peak_allocated_bytes": 3452559872
+        },
+        {
+          "epoch": 3,
+          "optimizer_updates": 24,
+          "examples": 192,
+          "assistant_tokens": 3393,
+          "mean_assistant_token_loss": 1.0959122525953522,
+          "wall_seconds": 136.28199999999924,
+          "gpu_peak_allocated_bytes": 3469810176
+        }
+      ],
+      "adapter_sha256": "af49989f7e3e0e2ead162861e38d89afee1683bd635bc7cd943668ebca3f54f7",
+      "input_formats": {
+        "items_by_type": {
+          "判断题": 47,
+          "填空题": 49,
+          "简答题": 47,
+          "单项选择题": 41,
+          "多项选择题": 8
+        },
+        "max_tokens": 173,
+        "assistant_tokens_per_epoch": 3393
+      }
+    },
+    "corrected_post_lora_base/seed_43": {
+      "signature": "88ba48b008177432773faa83fef04e49fae11855f08e0a30ba1eb343b447089b",
+      "arm": "corrected_post_lora_base",
+      "seed": 43,
+      "n": 192,
+      "trainable_parameters": 33030144,
+      "optimizer_steps": 72,
+      "warmup_steps": 4,
+      "epochs": [
+        {
+          "epoch": 1,
+          "optimizer_updates": 24,
+          "examples": 192,
+          "assistant_tokens": 3393,
+          "mean_assistant_token_loss": 1.7935083101465399,
+          "wall_seconds": 138.03100000000268,
+          "gpu_peak_allocated_bytes": 3469810176
+        },
+        {
+          "epoch": 2,
+          "optimizer_updates": 24,
+          "examples": 192,
+          "assistant_tokens": 3393,
+          "mean_assistant_token_loss": 1.3608671174863078,
+          "wall_seconds": 137.29699999999866,
+          "gpu_peak_allocated_bytes": 3431092224
+        },
+        {
+          "epoch": 3,
+          "optimizer_updates": 24,
+          "examples": 192,
+          "assistant_tokens": 3393,
+          "mean_assistant_token_loss": 1.113203500246812,
+          "wall_seconds": 136.93800000000192,
+          "gpu_peak_allocated_bytes": 3452559872
+        }
+      ],
+      "adapter_sha256": "4914e9f5f4d481d36601bf03dec348537694a1b45a2e53a0b19c50d6c11a908b",
+      "input_formats": {
+        "items_by_type": {
+          "判断题": 47,
+          "填空题": 49,
+          "简答题": 47,
+          "单项选择题": 41,
+          "多项选择题": 8
+        },
+        "max_tokens": 173,
+        "assistant_tokens_per_epoch": 3393
+      }
+    },
+    "corrected_post_lora_base/seed_44": {
+      "signature": "4102c5a6c741452dda5b911492c0e285185851a389be59dfbfc9e3dffc037d14",
+      "arm": "corrected_post_lora_base",
+      "seed": 44,
+      "n": 192,
+      "trainable_parameters": 33030144,
+      "optimizer_steps": 72,
+      "warmup_steps": 4,
+      "epochs": [
+        {
+          "epoch": 1,
+          "optimizer_updates": 24,
+          "examples": 192,
+          "assistant_tokens": 3393,
+          "mean_assistant_token_loss": 1.7880183120691562,
+          "wall_seconds": 137.11000000000058,
+          "gpu_peak_allocated_bytes": 3469810176
+        },
+        {
+          "epoch": 2,
+          "optimizer_updates": 24,
+          "examples": 192,
+          "assistant_tokens": 3393,
+          "mean_assistant_token_loss": 1.335305013805584,
+          "wall_seconds": 136.1559999999954,
+          "gpu_peak_allocated_bytes": 3469810176
+        },
+        {
+          "epoch": 3,
+          "optimizer_updates": 24,
+          "examples": 192,
+          "assistant_tokens": 3393,
+          "mean_assistant_token_loss": 1.1161225050064163,
+          "wall_seconds": 137.59399999999732,
+          "gpu_peak_allocated_bytes": 3469810176
+        }
+      ],
+      "adapter_sha256": "814eeea78eb736b607fbaf4f444db0f452d13487eaa2825c0e6f1ccb9e44cdcc",
+      "input_formats": {
+        "items_by_type": {
+          "判断题": 47,
+          "填空题": 49,
+          "简答题": 47,
+          "单项选择题": 41,
+          "多项选择题": 8
+        },
+        "max_tokens": 173,
+        "assistant_tokens_per_epoch": 3393
+      }
+    }
+  },
+  "per_seed_cmb": [
+    {
+      "arm": "base_qwen3_4b_pretrained",
+      "seed": null,
+      "benchmark": "hepatobiliary",
+      "correct": 118,
+      "n": 150,
+      "accuracy": 0.7866666666666666
+    },
+    {
+      "arm": "base_qwen3_4b_pretrained",
+      "seed": null,
+      "benchmark": "general_regression",
+      "correct": 109,
+      "n": 150,
+      "accuracy": 0.7266666666666667
+    },
+    {
+      "arm": "base_qwen3_4b_pretrained",
+      "seed": null,
+      "benchmark": "biliary_focused",
+      "correct": 32,
+      "n": 41,
+      "accuracy": 0.7804878048780488
+    },
+    {
+      "arm": "naive_data_lora_base",
+      "seed": 42,
+      "benchmark": "hepatobiliary",
+      "correct": 118,
+      "n": 150,
+      "accuracy": 0.7866666666666666
+    },
+    {
+      "arm": "naive_data_lora_base",
+      "seed": 42,
+      "benchmark": "general_regression",
+      "correct": 110,
+      "n": 150,
+      "accuracy": 0.7333333333333333
+    },
+    {
+      "arm": "naive_data_lora_base",
+      "seed": 42,
+      "benchmark": "biliary_focused",
+      "correct": 34,
+      "n": 41,
+      "accuracy": 0.8292682926829268
+    },
+    {
+      "arm": "naive_data_lora_base",
+      "seed": 43,
+      "benchmark": "hepatobiliary",
+      "correct": 116,
+      "n": 150,
+      "accuracy": 0.7733333333333333
+    },
+    {
+      "arm": "naive_data_lora_base",
+      "seed": 43,
+      "benchmark": "general_regression",
+      "correct": 110,
+      "n": 150,
+      "accuracy": 0.7333333333333333
+    },
+    {
+      "arm": "naive_data_lora_base",
+      "seed": 43,
+      "benchmark": "biliary_focused",
+      "correct": 33,
+      "n": 41,
+      "accuracy": 0.8048780487804879
+    },
+    {
+      "arm": "naive_data_lora_base",
+      "seed": 44,
+      "benchmark": "hepatobiliary",
+      "correct": 116,
+      "n": 150,
+      "accuracy": 0.7733333333333333
+    },
+    {
+      "arm": "naive_data_lora_base",
+      "seed": 44,
+      "benchmark": "general_regression",
+      "correct": 111,
+      "n": 150,
+      "accuracy": 0.74
+    },
+    {
+      "arm": "naive_data_lora_base",
+      "seed": 44,
+      "benchmark": "biliary_focused",
+      "correct": 34,
+      "n": 41,
+      "accuracy": 0.8292682926829268
+    },
+    {
+      "arm": "uncorrected_pre_lora_base",
+      "seed": 42,
+      "benchmark": "hepatobiliary",
+      "correct": 121,
+      "n": 150,
+      "accuracy": 0.8066666666666666
+    },
+    {
+      "arm": "uncorrected_pre_lora_base",
+      "seed": 42,
+      "benchmark": "general_regression",
+      "correct": 111,
+      "n": 150,
+      "accuracy": 0.74
+    },
+    {
+      "arm": "uncorrected_pre_lora_base",
+      "seed": 42,
+      "benchmark": "biliary_focused",
+      "correct": 32,
+      "n": 41,
+      "accuracy": 0.7804878048780488
+    },
+    {
+      "arm": "uncorrected_pre_lora_base",
+      "seed": 43,
+      "benchmark": "hepatobiliary",
+      "correct": 118,
+      "n": 150,
+      "accuracy": 0.7866666666666666
+    },
+    {
+      "arm": "uncorrected_pre_lora_base",
+      "seed": 43,
+      "benchmark": "general_regression",
+      "correct": 111,
+      "n": 150,
+      "accuracy": 0.74
+    },
+    {
+      "arm": "uncorrected_pre_lora_base",
+      "seed": 43,
+      "benchmark": "biliary_focused",
+      "correct": 32,
+      "n": 41,
+      "accuracy": 0.7804878048780488
+    },
+    {
+      "arm": "uncorrected_pre_lora_base",
+      "seed": 44,
+      "benchmark": "hepatobiliary",
+      "correct": 117,
+      "n": 150,
+      "accuracy": 0.78
+    },
+    {
+      "arm": "uncorrected_pre_lora_base",
+      "seed": 44,
+      "benchmark": "general_regression",
+      "correct": 112,
+      "n": 150,
+      "accuracy": 0.7466666666666667
+    },
+    {
+      "arm": "uncorrected_pre_lora_base",
+      "seed": 44,
+      "benchmark": "biliary_focused",
+      "correct": 32,
+      "n": 41,
+      "accuracy": 0.7804878048780488
+    },
+    {
+      "arm": "corrected_post_lora_base",
+      "seed": 42,
+      "benchmark": "hepatobiliary",
+      "correct": 119,
+      "n": 150,
+      "accuracy": 0.7933333333333333
+    },
+    {
+      "arm": "corrected_post_lora_base",
+      "seed": 42,
+      "benchmark": "general_regression",
+      "correct": 113,
+      "n": 150,
+      "accuracy": 0.7533333333333333
+    },
+    {
+      "arm": "corrected_post_lora_base",
+      "seed": 42,
+      "benchmark": "biliary_focused",
+      "correct": 32,
+      "n": 41,
+      "accuracy": 0.7804878048780488
+    },
+    {
+      "arm": "corrected_post_lora_base",
+      "seed": 43,
+      "benchmark": "hepatobiliary",
+      "correct": 120,
+      "n": 150,
+      "accuracy": 0.8
+    },
+    {
+      "arm": "corrected_post_lora_base",
+      "seed": 43,
+      "benchmark": "general_regression",
+      "correct": 113,
+      "n": 150,
+      "accuracy": 0.7533333333333333
+    },
+    {
+      "arm": "corrected_post_lora_base",
+      "seed": 43,
+      "benchmark": "biliary_focused",
+      "correct": 33,
+      "n": 41,
+      "accuracy": 0.8048780487804879
+    },
+    {
+      "arm": "corrected_post_lora_base",
+      "seed": 44,
+      "benchmark": "hepatobiliary",
+      "correct": 118,
+      "n": 150,
+      "accuracy": 0.7866666666666666
+    },
+    {
+      "arm": "corrected_post_lora_base",
+      "seed": 44,
+      "benchmark": "general_regression",
+      "correct": 114,
+      "n": 150,
+      "accuracy": 0.76
+    },
+    {
+      "arm": "corrected_post_lora_base",
+      "seed": 44,
+      "benchmark": "biliary_focused",
+      "correct": 33,
+      "n": 41,
+      "accuracy": 0.8048780487804879
+    }
+  ],
+  "cmb_aggregates": [
+    {
+      "benchmark": "hepatobiliary",
+      "arm": "base_qwen3_4b_pretrained",
+      "n": 150,
+      "accuracy": 0.7866666666666666,
+      "seed_sd": null,
+      "accuracy_ci95": [
+        0.72,
+        0.8466666666666667
+      ],
+      "correct_by_seed": [
+        118
+      ]
+    },
+    {
+      "benchmark": "hepatobiliary",
+      "arm": "naive_data_lora_base",
+      "n": 150,
+      "accuracy": 0.7777777777777778,
+      "seed_sd": 0.007698003589194995,
+      "accuracy_ci95": [
+        0.711111111111111,
+        0.8422222222222222
+      ],
+      "correct_by_seed": [
+        118,
+        116,
+        116
+      ]
+    },
+    {
+      "benchmark": "hepatobiliary",
+      "arm": "uncorrected_pre_lora_base",
+      "n": 150,
+      "accuracy": 0.7911111111111111,
+      "seed_sd": 0.0138777733297742,
+      "accuracy_ci95": [
+        0.7266666666666667,
+        0.8533333333333333
+      ],
+      "correct_by_seed": [
+        121,
+        118,
+        117
+      ]
+    },
+    {
+      "benchmark": "hepatobiliary",
+      "arm": "corrected_post_lora_base",
+      "n": 150,
+      "accuracy": 0.7933333333333333,
+      "seed_sd": 0.00666666666666671,
+      "accuracy_ci95": [
+        0.7288888888888888,
+        0.8533333333333334
+      ],
+      "correct_by_seed": [
+        119,
+        120,
+        118
+      ]
+    },
+    {
+      "benchmark": "biliary_focused",
+      "arm": "base_qwen3_4b_pretrained",
+      "n": 41,
+      "accuracy": 0.7804878048780488,
+      "seed_sd": null,
+      "accuracy_ci95": [
+        0.6585365853658537,
+        0.9024390243902439
+      ],
+      "correct_by_seed": [
+        32
+      ]
+    },
+    {
+      "benchmark": "biliary_focused",
+      "arm": "naive_data_lora_base",
+      "n": 41,
+      "accuracy": 0.8211382113821138,
+      "seed_sd": 0.014081713882673748,
+      "accuracy_ci95": [
+        0.6991869918699186,
+        0.926829268292683
+      ],
+      "correct_by_seed": [
+        34,
+        33,
+        34
+      ]
+    },
+    {
+      "benchmark": "biliary_focused",
+      "arm": "uncorrected_pre_lora_base",
+      "n": 41,
+      "accuracy": 0.7804878048780488,
+      "seed_sd": 1.3597399555105182e-16,
+      "accuracy_ci95": [
+        0.6585365853658537,
+        0.9024390243902439
+      ],
+      "correct_by_seed": [
+        32,
+        32,
+        32
+      ]
+    },
+    {
+      "benchmark": "biliary_focused",
+      "arm": "corrected_post_lora_base",
+      "n": 41,
+      "accuracy": 0.7967479674796748,
+      "seed_sd": 0.014081713882673812,
+      "accuracy_ci95": [
+        0.6747967479674796,
+        0.9186991869918698
+      ],
+      "correct_by_seed": [
+        32,
+        33,
+        33
+      ]
+    },
+    {
+      "benchmark": "general_regression",
+      "arm": "base_qwen3_4b_pretrained",
+      "n": 150,
+      "accuracy": 0.7266666666666667,
+      "seed_sd": null,
+      "accuracy_ci95": [
+        0.6533333333333333,
+        0.7933333333333333
+      ],
+      "correct_by_seed": [
+        109
+      ]
+    },
+    {
+      "benchmark": "general_regression",
+      "arm": "naive_data_lora_base",
+      "n": 150,
+      "accuracy": 0.7355555555555555,
+      "seed_sd": 0.00384900179459753,
+      "accuracy_ci95": [
+        0.6666666666666666,
+        0.8044444444444444
+      ],
+      "correct_by_seed": [
+        110,
+        110,
+        111
+      ]
+    },
+    {
+      "benchmark": "general_regression",
+      "arm": "uncorrected_pre_lora_base",
+      "n": 150,
+      "accuracy": 0.7422222222222222,
+      "seed_sd": 0.00384900179459753,
+      "accuracy_ci95": [
+        0.6733333333333333,
+        0.811111111111111
+      ],
+      "correct_by_seed": [
+        111,
+        111,
+        112
+      ]
+    },
+    {
+      "benchmark": "general_regression",
+      "arm": "corrected_post_lora_base",
+      "n": 150,
+      "accuracy": 0.7555555555555555,
+      "seed_sd": 0.00384900179459753,
+      "accuracy_ci95": [
+        0.6844444444444445,
+        0.8244444444444444
+      ],
+      "correct_by_seed": [
+        113,
+        113,
+        114
+      ]
+    }
+  ],
+  "paired_comparisons": [
+    {
+      "benchmark": "hepatobiliary",
+      "arm": "corrected_post_lora_base",
+      "comparator": "base_qwen3_4b_pretrained",
+      "n": 150,
+      "delta": 0.006666666666666667,
+      "paired_delta_ci95": [
+        -0.042222222222222223,
+        0.05777777777777779
+      ],
+      "per_seed": [
+        {
+          "seed": 42,
+          "delta": 0.006666666666666667,
+          "paired_delta_ci95": [
+            -0.04,
+            0.06
+          ],
+          "n": 150,
+          "corrected_only_correct": 8,
+          "comparator_only_correct": 7,
+          "p_value": 1.0
+        },
+        {
+          "seed": 43,
+          "delta": 0.013333333333333334,
+          "paired_delta_ci95": [
+            -0.04,
+            0.06666666666666667
+          ],
+          "n": 150,
+          "corrected_only_correct": 10,
+          "comparator_only_correct": 8,
+          "p_value": 0.8145294189453125
+        },
+        {
+          "seed": 44,
+          "delta": 0.0,
+          "paired_delta_ci95": [
+            -0.05333333333333334,
+            0.05333333333333334
+          ],
+          "n": 150,
+          "corrected_only_correct": 8,
+          "comparator_only_correct": 8,
+          "p_value": 1.0
+        }
+      ],
+      "seed_majority_exact_mcnemar": {
+        "n": 150,
+        "corrected_only_correct": 8,
+        "comparator_only_correct": 7,
+        "p_value": 1.0
+      }
+    },
+    {
+      "benchmark": "hepatobiliary",
+      "arm": "corrected_post_lora_base",
+      "comparator": "naive_data_lora_base",
+      "n": 150,
+      "delta": 0.015555555555555555,
+      "paired_delta_ci95": [
+        -0.022222222222222227,
+        0.055555555555555546
+      ],
+      "per_seed": [
+        {
+          "seed": 42,
+          "delta": 0.006666666666666667,
+          "paired_delta_ci95": [
+            -0.03333333333333333,
+            0.04666666666666667
+          ],
+          "n": 150,
+          "corrected_only_correct": 5,
+          "comparator_only_correct": 4,
+          "p_value": 1.0
+        },
+        {
+          "seed": 43,
+          "delta": 0.02666666666666667,
+          "paired_delta_ci95": [
+            -0.02,
+            0.07333333333333333
+          ],
+          "n": 150,
+          "corrected_only_correct": 9,
+          "comparator_only_correct": 5,
+          "p_value": 0.4239501953125
+        },
+        {
+          "seed": 44,
+          "delta": 0.013333333333333334,
+          "paired_delta_ci95": [
+            -0.02666666666666667,
+            0.05333333333333334
+          ],
+          "n": 150,
+          "corrected_only_correct": 6,
+          "comparator_only_correct": 4,
+          "p_value": 0.75390625
+        }
+      ],
+      "seed_majority_exact_mcnemar": {
+        "n": 150,
+        "corrected_only_correct": 6,
+        "comparator_only_correct": 4,
+        "p_value": 0.75390625
+      }
+    },
+    {
+      "benchmark": "hepatobiliary",
+      "arm": "corrected_post_lora_base",
+      "comparator": "uncorrected_pre_lora_base",
+      "n": 150,
+      "delta": 0.0022222222222222222,
+      "paired_delta_ci95": [
+        -0.028888888888888888,
+        0.03555555555555556
+      ],
+      "per_seed": [
+        {
+          "seed": 42,
+          "delta": -0.013333333333333334,
+          "paired_delta_ci95": [
+            -0.05333333333333334,
+            0.02
+          ],
+          "n": 150,
+          "corrected_only_correct": 3,
+          "comparator_only_correct": 5,
+          "p_value": 0.7265625
+        },
+        {
+          "seed": 43,
+          "delta": 0.013333333333333334,
+          "paired_delta_ci95": [
+            -0.03333333333333333,
+            0.06
+          ],
+          "n": 150,
+          "corrected_only_correct": 7,
+          "comparator_only_correct": 5,
+          "p_value": 0.7744140625
+        },
+        {
+          "seed": 44,
+          "delta": 0.006666666666666667,
+          "paired_delta_ci95": [
+            -0.03333333333333333,
+            0.04666666666666667
+          ],
+          "n": 150,
+          "corrected_only_correct": 5,
+          "comparator_only_correct": 4,
+          "p_value": 1.0
+        }
+      ],
+      "seed_majority_exact_mcnemar": {
+        "n": 150,
+        "corrected_only_correct": 5,
+        "comparator_only_correct": 5,
+        "p_value": 1.0
+      }
+    },
+    {
+      "benchmark": "biliary_focused",
+      "arm": "corrected_post_lora_base",
+      "comparator": "base_qwen3_4b_pretrained",
+      "n": 41,
+      "delta": 0.016260162601626018,
+      "paired_delta_ci95": [
+        -0.06504065040650406,
+        0.0975609756097561
+      ],
+      "per_seed": [
+        {
+          "seed": 42,
+          "delta": 0.0,
+          "paired_delta_ci95": [
+            -0.0975609756097561,
+            0.0975609756097561
+          ],
+          "n": 41,
+          "corrected_only_correct": 2,
+          "comparator_only_correct": 2,
+          "p_value": 1.0
+        },
+        {
+          "seed": 43,
+          "delta": 0.024390243902439025,
+          "paired_delta_ci95": [
+            -0.04878048780487805,
+            0.0975609756097561
+          ],
+          "n": 41,
+          "corrected_only_correct": 2,
+          "comparator_only_correct": 1,
+          "p_value": 1.0
+        },
+        {
+          "seed": 44,
+          "delta": 0.024390243902439025,
+          "paired_delta_ci95": [
+            -0.04878048780487805,
+            0.0975609756097561
+          ],
+          "n": 41,
+          "corrected_only_correct": 2,
+          "comparator_only_correct": 1,
+          "p_value": 1.0
+        }
+      ],
+      "seed_majority_exact_mcnemar": {
+        "n": 41,
+        "corrected_only_correct": 2,
+        "comparator_only_correct": 1,
+        "p_value": 1.0
+      }
+    },
+    {
+      "benchmark": "biliary_focused",
+      "arm": "corrected_post_lora_base",
+      "comparator": "naive_data_lora_base",
+      "n": 41,
+      "delta": -0.024390243902439025,
+      "paired_delta_ci95": [
+        -0.11382113821138212,
+        0.05691056910569106
+      ],
+      "per_seed": [
+        {
+          "seed": 42,
+          "delta": -0.04878048780487805,
+          "paired_delta_ci95": [
+            -0.14634146341463414,
+            0.04878048780487805
+          ],
+          "n": 41,
+          "corrected_only_correct": 1,
+          "comparator_only_correct": 3,
+          "p_value": 0.625
+        },
+        {
+          "seed": 43,
+          "delta": 0.0,
+          "paired_delta_ci95": [
+            -0.0975609756097561,
+            0.0975609756097561
+          ],
+          "n": 41,
+          "corrected_only_correct": 2,
+          "comparator_only_correct": 2,
+          "p_value": 1.0
+        },
+        {
+          "seed": 44,
+          "delta": -0.024390243902439025,
+          "paired_delta_ci95": [
+            -0.12195121951219512,
+            0.04878048780487805
+          ],
+          "n": 41,
+          "corrected_only_correct": 1,
+          "comparator_only_correct": 2,
+          "p_value": 1.0
+        }
+      ],
+      "seed_majority_exact_mcnemar": {
+        "n": 41,
+        "corrected_only_correct": 1,
+        "comparator_only_correct": 2,
+        "p_value": 1.0
+      }
+    },
+    {
+      "benchmark": "biliary_focused",
+      "arm": "corrected_post_lora_base",
+      "comparator": "uncorrected_pre_lora_base",
+      "n": 41,
+      "delta": 0.016260162601626018,
+      "paired_delta_ci95": [
+        -0.024390243902439025,
+        0.07317073170731707
+      ],
+      "per_seed": [
+        {
+          "seed": 42,
+          "delta": 0.0,
+          "paired_delta_ci95": [
+            -0.07317073170731707,
+            0.07317073170731707
+          ],
+          "n": 41,
+          "corrected_only_correct": 1,
+          "comparator_only_correct": 1,
+          "p_value": 1.0
+        },
+        {
+          "seed": 43,
+          "delta": 0.024390243902439025,
+          "paired_delta_ci95": [
+            0.0,
+            0.07317073170731707
+          ],
+          "n": 41,
+          "corrected_only_correct": 1,
+          "comparator_only_correct": 0,
+          "p_value": 1.0
+        },
+        {
+          "seed": 44,
+          "delta": 0.024390243902439025,
+          "paired_delta_ci95": [
+            0.0,
+            0.07317073170731707
+          ],
+          "n": 41,
+          "corrected_only_correct": 1,
+          "comparator_only_correct": 0,
+          "p_value": 1.0
+        }
+      ],
+      "seed_majority_exact_mcnemar": {
+        "n": 41,
+        "corrected_only_correct": 1,
+        "comparator_only_correct": 0,
+        "p_value": 1.0
+      }
+    }
+  ],
+  "clinical_qa": [
+    {
+      "benchmark": "clinical_qa",
+      "arm": "base_qwen3_4b_pretrained",
+      "seed": null,
+      "n": 50,
+      "token_f1": 0.1967701439557147,
+      "rouge_l": 0.14631385294061824,
+      "clinical_keyword_recall": 0.3994047619047619,
+      "completeness": 4.2,
+      "factuality": 3.76,
+      "generation_token_limit_hits": 2,
+      "empty_answers": 0,
+      "finish_reasons": {
+        "<|endoftext|>": 48,
+        "max_new_tokens": 2
+      }
+    },
+    {
+      "benchmark": "clinical_qa",
+      "arm": "naive_data_lora_base",
+      "seed": 42,
+      "n": 50,
+      "token_f1": 0.27272249748047533,
+      "rouge_l": 0.23143783516501862,
+      "clinical_keyword_recall": 0.15985714285714286,
+      "completeness": 3.2,
+      "factuality": 3.04,
+      "generation_token_limit_hits": 6,
+      "empty_answers": 0,
+      "finish_reasons": {
+        "max_new_tokens": 6,
+        "<|endoftext|>": 44
+      }
+    },
+    {
+      "benchmark": "clinical_qa",
+      "arm": "uncorrected_pre_lora_base",
+      "seed": 42,
+      "n": 50,
+      "token_f1": 0.3366044223111727,
+      "rouge_l": 0.2861359641534075,
+      "clinical_keyword_recall": 0.20483333333333334,
+      "completeness": 3.56,
+      "factuality": 3.46,
+      "generation_token_limit_hits": 2,
+      "empty_answers": 0,
+      "finish_reasons": {
+        "<|endoftext|>": 48,
+        "max_new_tokens": 2
+      }
+    },
+    {
+      "benchmark": "clinical_qa",
+      "arm": "corrected_post_lora_base",
+      "seed": 42,
+      "n": 50,
+      "token_f1": 0.3231452731108665,
+      "rouge_l": 0.2706950956141225,
+      "clinical_keyword_recall": 0.24904761904761905,
+      "completeness": 3.66,
+      "factuality": 3.62,
+      "generation_token_limit_hits": 2,
+      "empty_answers": 0,
+      "finish_reasons": {
+        "<|endoftext|>": 48,
+        "max_new_tokens": 2
+      }
+    }
+  ],
+  "methods": {
+    "sft": "Only assistant answer and final EOS contribute to loss. Source MCQ keys and correct-option texts are retained. Each update averages loss across its assistant tokens.",
+    "cmb": "Next-token log-probability over valid A–E labels. One zero-shot run and three matched training seeds.",
+    "bootstrap": "Percentile 95% interval with paired item IDs and fixed trained seeds.",
+    "mcnemar": "Exact two-sided discordant-pair binomial test, unadjusted, by seed and seed-majority correctness.",
+    "clinical": "Greedy with full question prompts, a 512-new-token budget and EOS/section stops. Stage E1 lexical definitions, fixed keyword aliases, and blinded randomized automated rubric."
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "wall_seconds_this_invocation": 1519.8250082000002,
+  "requested_slots_per_arm": 60,
+  "distinct_runtime_generated_pools": [
+    "direct",
+    "fixed",
+    "semantic"
+  ],
+  "generation_requests_already_checkpointed": {
+    "direct": 6,
+    "fixed": 0,
+    "semantic": 0
+  }
+}

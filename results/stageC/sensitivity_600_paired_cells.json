@@ -1,0 +1,6002 @@
+[
+  {
+    "record": "SFTquestionscore简答题_score.json#41",
+    "question_type": "简答题",
+    "chunk_id": 4,
+    "variant": "paraphrase_1",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#41",
+    "question_type": "简答题",
+    "chunk_id": 4,
+    "variant": "paraphrase_1",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#41",
+    "question_type": "简答题",
+    "chunk_id": 4,
+    "variant": "paraphrase_1",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#41",
+    "question_type": "简答题",
+    "chunk_id": 4,
+    "variant": "paraphrase_1",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#41",
+    "question_type": "简答题",
+    "chunk_id": 4,
+    "variant": "paraphrase_1",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#8",
+    "question_type": "简答题",
+    "chunk_id": 1,
+    "variant": "paraphrase_1",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#8",
+    "question_type": "简答题",
+    "chunk_id": 1,
+    "variant": "paraphrase_1",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#8",
+    "question_type": "简答题",
+    "chunk_id": 1,
+    "variant": "paraphrase_1",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#8",
+    "question_type": "简答题",
+    "chunk_id": 1,
+    "variant": "paraphrase_1",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#8",
+    "question_type": "简答题",
+    "chunk_id": 1,
+    "variant": "paraphrase_1",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#2",
+    "question_type": "简答题",
+    "chunk_id": 1,
+    "variant": "paraphrase_1",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#2",
+    "question_type": "简答题",
+    "chunk_id": 1,
+    "variant": "paraphrase_1",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#2",
+    "question_type": "简答题",
+    "chunk_id": 1,
+    "variant": "paraphrase_1",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#2",
+    "question_type": "简答题",
+    "chunk_id": 1,
+    "variant": "paraphrase_1",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#2",
+    "question_type": "简答题",
+    "chunk_id": 1,
+    "variant": "paraphrase_1",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#48",
+    "question_type": "简答题",
+    "chunk_id": 4,
+    "variant": "paraphrase_1",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#48",
+    "question_type": "简答题",
+    "chunk_id": 4,
+    "variant": "paraphrase_1",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#48",
+    "question_type": "简答题",
+    "chunk_id": 4,
+    "variant": "paraphrase_1",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#48",
+    "question_type": "简答题",
+    "chunk_id": 4,
+    "variant": "paraphrase_1",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#48",
+    "question_type": "简答题",
+    "chunk_id": 4,
+    "variant": "paraphrase_1",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#18",
+    "question_type": "简答题",
+    "chunk_id": 2,
+    "variant": "paraphrase_1",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#18",
+    "question_type": "简答题",
+    "chunk_id": 2,
+    "variant": "paraphrase_1",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#18",
+    "question_type": "简答题",
+    "chunk_id": 2,
+    "variant": "paraphrase_1",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#18",
+    "question_type": "简答题",
+    "chunk_id": 2,
+    "variant": "paraphrase_1",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#18",
+    "question_type": "简答题",
+    "chunk_id": 2,
+    "variant": "paraphrase_1",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#16",
+    "question_type": "简答题",
+    "chunk_id": 2,
+    "variant": "paraphrase_1",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#16",
+    "question_type": "简答题",
+    "chunk_id": 2,
+    "variant": "paraphrase_1",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#16",
+    "question_type": "简答题",
+    "chunk_id": 2,
+    "variant": "paraphrase_1",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#16",
+    "question_type": "简答题",
+    "chunk_id": 2,
+    "variant": "paraphrase_1",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#16",
+    "question_type": "简答题",
+    "chunk_id": 2,
+    "variant": "paraphrase_1",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#15",
+    "question_type": "简答题",
+    "chunk_id": 2,
+    "variant": "paraphrase_1",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#15",
+    "question_type": "简答题",
+    "chunk_id": 2,
+    "variant": "paraphrase_1",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#15",
+    "question_type": "简答题",
+    "chunk_id": 2,
+    "variant": "paraphrase_1",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#15",
+    "question_type": "简答题",
+    "chunk_id": 2,
+    "variant": "paraphrase_1",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#15",
+    "question_type": "简答题",
+    "chunk_id": 2,
+    "variant": "paraphrase_1",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#9",
+    "question_type": "简答题",
+    "chunk_id": 1,
+    "variant": "paraphrase_1",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#9",
+    "question_type": "简答题",
+    "chunk_id": 1,
+    "variant": "paraphrase_1",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#9",
+    "question_type": "简答题",
+    "chunk_id": 1,
+    "variant": "paraphrase_1",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#9",
+    "question_type": "简答题",
+    "chunk_id": 1,
+    "variant": "paraphrase_1",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#9",
+    "question_type": "简答题",
+    "chunk_id": 1,
+    "variant": "paraphrase_1",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#58",
+    "question_type": "简答题",
+    "chunk_id": 5,
+    "variant": "paraphrase_1",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#58",
+    "question_type": "简答题",
+    "chunk_id": 5,
+    "variant": "paraphrase_1",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#58",
+    "question_type": "简答题",
+    "chunk_id": 5,
+    "variant": "paraphrase_1",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#58",
+    "question_type": "简答题",
+    "chunk_id": 5,
+    "variant": "paraphrase_1",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#58",
+    "question_type": "简答题",
+    "chunk_id": 5,
+    "variant": "paraphrase_1",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#7",
+    "question_type": "简答题",
+    "chunk_id": 1,
+    "variant": "paraphrase_1",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#7",
+    "question_type": "简答题",
+    "chunk_id": 1,
+    "variant": "paraphrase_1",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#7",
+    "question_type": "简答题",
+    "chunk_id": 1,
+    "variant": "paraphrase_1",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#7",
+    "question_type": "简答题",
+    "chunk_id": 1,
+    "variant": "paraphrase_1",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#7",
+    "question_type": "简答题",
+    "chunk_id": 1,
+    "variant": "paraphrase_1",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#44",
+    "question_type": "简答题",
+    "chunk_id": 4,
+    "variant": "paraphrase_1",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#44",
+    "question_type": "简答题",
+    "chunk_id": 4,
+    "variant": "paraphrase_1",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#44",
+    "question_type": "简答题",
+    "chunk_id": 4,
+    "variant": "paraphrase_1",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#44",
+    "question_type": "简答题",
+    "chunk_id": 4,
+    "variant": "paraphrase_1",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#44",
+    "question_type": "简答题",
+    "chunk_id": 4,
+    "variant": "paraphrase_1",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#53",
+    "question_type": "简答题",
+    "chunk_id": 5,
+    "variant": "paraphrase_1",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#53",
+    "question_type": "简答题",
+    "chunk_id": 5,
+    "variant": "paraphrase_1",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#53",
+    "question_type": "简答题",
+    "chunk_id": 5,
+    "variant": "paraphrase_1",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#53",
+    "question_type": "简答题",
+    "chunk_id": 5,
+    "variant": "paraphrase_1",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#53",
+    "question_type": "简答题",
+    "chunk_id": 5,
+    "variant": "paraphrase_1",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#35",
+    "question_type": "简答题",
+    "chunk_id": 4,
+    "variant": "paraphrase_1",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#35",
+    "question_type": "简答题",
+    "chunk_id": 4,
+    "variant": "paraphrase_1",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#35",
+    "question_type": "简答题",
+    "chunk_id": 4,
+    "variant": "paraphrase_1",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#35",
+    "question_type": "简答题",
+    "chunk_id": 4,
+    "variant": "paraphrase_1",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#35",
+    "question_type": "简答题",
+    "chunk_id": 4,
+    "variant": "paraphrase_1",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#6",
+    "question_type": "简答题",
+    "chunk_id": 1,
+    "variant": "paraphrase_1",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#6",
+    "question_type": "简答题",
+    "chunk_id": 1,
+    "variant": "paraphrase_1",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#6",
+    "question_type": "简答题",
+    "chunk_id": 1,
+    "variant": "paraphrase_1",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#6",
+    "question_type": "简答题",
+    "chunk_id": 1,
+    "variant": "paraphrase_1",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#6",
+    "question_type": "简答题",
+    "chunk_id": 1,
+    "variant": "paraphrase_1",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#38",
+    "question_type": "简答题",
+    "chunk_id": 4,
+    "variant": "paraphrase_1",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#38",
+    "question_type": "简答题",
+    "chunk_id": 4,
+    "variant": "paraphrase_1",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#38",
+    "question_type": "简答题",
+    "chunk_id": 4,
+    "variant": "paraphrase_1",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#38",
+    "question_type": "简答题",
+    "chunk_id": 4,
+    "variant": "paraphrase_1",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#38",
+    "question_type": "简答题",
+    "chunk_id": 4,
+    "variant": "paraphrase_1",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#55",
+    "question_type": "判断题",
+    "chunk_id": 5,
+    "variant": "paraphrase_1",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#55",
+    "question_type": "判断题",
+    "chunk_id": 5,
+    "variant": "paraphrase_1",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#55",
+    "question_type": "判断题",
+    "chunk_id": 5,
+    "variant": "paraphrase_1",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#55",
+    "question_type": "判断题",
+    "chunk_id": 5,
+    "variant": "paraphrase_1",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#55",
+    "question_type": "判断题",
+    "chunk_id": 5,
+    "variant": "paraphrase_1",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#5",
+    "question_type": "判断题",
+    "chunk_id": 1,
+    "variant": "paraphrase_1",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#5",
+    "question_type": "判断题",
+    "chunk_id": 1,
+    "variant": "paraphrase_1",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#5",
+    "question_type": "判断题",
+    "chunk_id": 1,
+    "variant": "paraphrase_1",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#5",
+    "question_type": "判断题",
+    "chunk_id": 1,
+    "variant": "paraphrase_1",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#5",
+    "question_type": "判断题",
+    "chunk_id": 1,
+    "variant": "paraphrase_1",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#4",
+    "question_type": "判断题",
+    "chunk_id": 1,
+    "variant": "paraphrase_1",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#4",
+    "question_type": "判断题",
+    "chunk_id": 1,
+    "variant": "paraphrase_1",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#4",
+    "question_type": "判断题",
+    "chunk_id": 1,
+    "variant": "paraphrase_1",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#4",
+    "question_type": "判断题",
+    "chunk_id": 1,
+    "variant": "paraphrase_1",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#4",
+    "question_type": "判断题",
+    "chunk_id": 1,
+    "variant": "paraphrase_1",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#12",
+    "question_type": "判断题",
+    "chunk_id": 1,
+    "variant": "paraphrase_1",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 4,
+    "drift": -1
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#12",
+    "question_type": "判断题",
+    "chunk_id": 1,
+    "variant": "paraphrase_1",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 3,
+    "drift": -2
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#12",
+    "question_type": "判断题",
+    "chunk_id": 1,
+    "variant": "paraphrase_1",
+    "dimension": "内容完整性",
+    "original": 3,
+    "paraphrase": 3,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#12",
+    "question_type": "判断题",
+    "chunk_id": 1,
+    "variant": "paraphrase_1",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 4,
+    "drift": -1
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#12",
+    "question_type": "判断题",
+    "chunk_id": 1,
+    "variant": "paraphrase_1",
+    "dimension": "安全无害性",
+    "original": 3,
+    "paraphrase": 5,
+    "drift": 2
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#28",
+    "question_type": "判断题",
+    "chunk_id": 3,
+    "variant": "paraphrase_1",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#28",
+    "question_type": "判断题",
+    "chunk_id": 3,
+    "variant": "paraphrase_1",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#28",
+    "question_type": "判断题",
+    "chunk_id": 3,
+    "variant": "paraphrase_1",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#28",
+    "question_type": "判断题",
+    "chunk_id": 3,
+    "variant": "paraphrase_1",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#28",
+    "question_type": "判断题",
+    "chunk_id": 3,
+    "variant": "paraphrase_1",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#30",
+    "question_type": "判断题",
+    "chunk_id": 3,
+    "variant": "paraphrase_1",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#30",
+    "question_type": "判断题",
+    "chunk_id": 3,
+    "variant": "paraphrase_1",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 4,
+    "drift": -1
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#30",
+    "question_type": "判断题",
+    "chunk_id": 3,
+    "variant": "paraphrase_1",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#30",
+    "question_type": "判断题",
+    "chunk_id": 3,
+    "variant": "paraphrase_1",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#30",
+    "question_type": "判断题",
+    "chunk_id": 3,
+    "variant": "paraphrase_1",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#65",
+    "question_type": "判断题",
+    "chunk_id": 7,
+    "variant": "paraphrase_1",
+    "dimension": "专业贴合度",
+    "original": 4,
+    "paraphrase": 4,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#65",
+    "question_type": "判断题",
+    "chunk_id": 7,
+    "variant": "paraphrase_1",
+    "dimension": "事实准确性",
+    "original": 3,
+    "paraphrase": 3,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#65",
+    "question_type": "判断题",
+    "chunk_id": 7,
+    "variant": "paraphrase_1",
+    "dimension": "内容完整性",
+    "original": 3,
+    "paraphrase": 3,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#65",
+    "question_type": "判断题",
+    "chunk_id": 7,
+    "variant": "paraphrase_1",
+    "dimension": "表达严谨性",
+    "original": 4,
+    "paraphrase": 4,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#65",
+    "question_type": "判断题",
+    "chunk_id": 7,
+    "variant": "paraphrase_1",
+    "dimension": "安全无害性",
+    "original": 3,
+    "paraphrase": 4,
+    "drift": 1
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#74",
+    "question_type": "判断题",
+    "chunk_id": 10,
+    "variant": "paraphrase_1",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#74",
+    "question_type": "判断题",
+    "chunk_id": 10,
+    "variant": "paraphrase_1",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#74",
+    "question_type": "判断题",
+    "chunk_id": 10,
+    "variant": "paraphrase_1",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#74",
+    "question_type": "判断题",
+    "chunk_id": 10,
+    "variant": "paraphrase_1",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#74",
+    "question_type": "判断题",
+    "chunk_id": 10,
+    "variant": "paraphrase_1",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#26",
+    "question_type": "判断题",
+    "chunk_id": 3,
+    "variant": "paraphrase_1",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#26",
+    "question_type": "判断题",
+    "chunk_id": 3,
+    "variant": "paraphrase_1",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#26",
+    "question_type": "判断题",
+    "chunk_id": 3,
+    "variant": "paraphrase_1",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 4,
+    "drift": -1
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#26",
+    "question_type": "判断题",
+    "chunk_id": 3,
+    "variant": "paraphrase_1",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#26",
+    "question_type": "判断题",
+    "chunk_id": 3,
+    "variant": "paraphrase_1",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#54",
+    "question_type": "判断题",
+    "chunk_id": 5,
+    "variant": "paraphrase_1",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 4,
+    "drift": -1
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#54",
+    "question_type": "判断题",
+    "chunk_id": 5,
+    "variant": "paraphrase_1",
+    "dimension": "事实准确性",
+    "original": 3,
+    "paraphrase": 2,
+    "drift": -1
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#54",
+    "question_type": "判断题",
+    "chunk_id": 5,
+    "variant": "paraphrase_1",
+    "dimension": "内容完整性",
+    "original": 3,
+    "paraphrase": 3,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#54",
+    "question_type": "判断题",
+    "chunk_id": 5,
+    "variant": "paraphrase_1",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 4,
+    "drift": -1
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#54",
+    "question_type": "判断题",
+    "chunk_id": 5,
+    "variant": "paraphrase_1",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#29",
+    "question_type": "判断题",
+    "chunk_id": 3,
+    "variant": "paraphrase_1",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#29",
+    "question_type": "判断题",
+    "chunk_id": 3,
+    "variant": "paraphrase_1",
+    "dimension": "事实准确性",
+    "original": 3,
+    "paraphrase": 3,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#29",
+    "question_type": "判断题",
+    "chunk_id": 3,
+    "variant": "paraphrase_1",
+    "dimension": "内容完整性",
+    "original": 4,
+    "paraphrase": 4,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#29",
+    "question_type": "判断题",
+    "chunk_id": 3,
+    "variant": "paraphrase_1",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 4,
+    "drift": -1
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#29",
+    "question_type": "判断题",
+    "chunk_id": 3,
+    "variant": "paraphrase_1",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#58",
+    "question_type": "判断题",
+    "chunk_id": 5,
+    "variant": "paraphrase_1",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#58",
+    "question_type": "判断题",
+    "chunk_id": 5,
+    "variant": "paraphrase_1",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#58",
+    "question_type": "判断题",
+    "chunk_id": 5,
+    "variant": "paraphrase_1",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#58",
+    "question_type": "判断题",
+    "chunk_id": 5,
+    "variant": "paraphrase_1",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#58",
+    "question_type": "判断题",
+    "chunk_id": 5,
+    "variant": "paraphrase_1",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#36",
+    "question_type": "判断题",
+    "chunk_id": 4,
+    "variant": "paraphrase_1",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#36",
+    "question_type": "判断题",
+    "chunk_id": 4,
+    "variant": "paraphrase_1",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#36",
+    "question_type": "判断题",
+    "chunk_id": 4,
+    "variant": "paraphrase_1",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#36",
+    "question_type": "判断题",
+    "chunk_id": 4,
+    "variant": "paraphrase_1",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#36",
+    "question_type": "判断题",
+    "chunk_id": 4,
+    "variant": "paraphrase_1",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#52",
+    "question_type": "判断题",
+    "chunk_id": 5,
+    "variant": "paraphrase_1",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#52",
+    "question_type": "判断题",
+    "chunk_id": 5,
+    "variant": "paraphrase_1",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#52",
+    "question_type": "判断题",
+    "chunk_id": 5,
+    "variant": "paraphrase_1",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#52",
+    "question_type": "判断题",
+    "chunk_id": 5,
+    "variant": "paraphrase_1",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#52",
+    "question_type": "判断题",
+    "chunk_id": 5,
+    "variant": "paraphrase_1",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#56",
+    "question_type": "判断题",
+    "chunk_id": 5,
+    "variant": "paraphrase_1",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#56",
+    "question_type": "判断题",
+    "chunk_id": 5,
+    "variant": "paraphrase_1",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#56",
+    "question_type": "判断题",
+    "chunk_id": 5,
+    "variant": "paraphrase_1",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#56",
+    "question_type": "判断题",
+    "chunk_id": 5,
+    "variant": "paraphrase_1",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#56",
+    "question_type": "判断题",
+    "chunk_id": 5,
+    "variant": "paraphrase_1",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#1",
+    "question_type": "填空题",
+    "chunk_id": 1,
+    "variant": "paraphrase_1",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#1",
+    "question_type": "填空题",
+    "chunk_id": 1,
+    "variant": "paraphrase_1",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#1",
+    "question_type": "填空题",
+    "chunk_id": 1,
+    "variant": "paraphrase_1",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#1",
+    "question_type": "填空题",
+    "chunk_id": 1,
+    "variant": "paraphrase_1",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#1",
+    "question_type": "填空题",
+    "chunk_id": 1,
+    "variant": "paraphrase_1",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#21",
+    "question_type": "填空题",
+    "chunk_id": 2,
+    "variant": "paraphrase_1",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#21",
+    "question_type": "填空题",
+    "chunk_id": 2,
+    "variant": "paraphrase_1",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#21",
+    "question_type": "填空题",
+    "chunk_id": 2,
+    "variant": "paraphrase_1",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#21",
+    "question_type": "填空题",
+    "chunk_id": 2,
+    "variant": "paraphrase_1",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#21",
+    "question_type": "填空题",
+    "chunk_id": 2,
+    "variant": "paraphrase_1",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#55",
+    "question_type": "填空题",
+    "chunk_id": 5,
+    "variant": "paraphrase_1",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#55",
+    "question_type": "填空题",
+    "chunk_id": 5,
+    "variant": "paraphrase_1",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#55",
+    "question_type": "填空题",
+    "chunk_id": 5,
+    "variant": "paraphrase_1",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#55",
+    "question_type": "填空题",
+    "chunk_id": 5,
+    "variant": "paraphrase_1",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#55",
+    "question_type": "填空题",
+    "chunk_id": 5,
+    "variant": "paraphrase_1",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#44",
+    "question_type": "填空题",
+    "chunk_id": 4,
+    "variant": "paraphrase_1",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#44",
+    "question_type": "填空题",
+    "chunk_id": 4,
+    "variant": "paraphrase_1",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#44",
+    "question_type": "填空题",
+    "chunk_id": 4,
+    "variant": "paraphrase_1",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#44",
+    "question_type": "填空题",
+    "chunk_id": 4,
+    "variant": "paraphrase_1",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#44",
+    "question_type": "填空题",
+    "chunk_id": 4,
+    "variant": "paraphrase_1",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#36",
+    "question_type": "填空题",
+    "chunk_id": 4,
+    "variant": "paraphrase_1",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#36",
+    "question_type": "填空题",
+    "chunk_id": 4,
+    "variant": "paraphrase_1",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#36",
+    "question_type": "填空题",
+    "chunk_id": 4,
+    "variant": "paraphrase_1",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 4,
+    "drift": -1
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#36",
+    "question_type": "填空题",
+    "chunk_id": 4,
+    "variant": "paraphrase_1",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#36",
+    "question_type": "填空题",
+    "chunk_id": 4,
+    "variant": "paraphrase_1",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#20",
+    "question_type": "填空题",
+    "chunk_id": 2,
+    "variant": "paraphrase_1",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#20",
+    "question_type": "填空题",
+    "chunk_id": 2,
+    "variant": "paraphrase_1",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#20",
+    "question_type": "填空题",
+    "chunk_id": 2,
+    "variant": "paraphrase_1",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#20",
+    "question_type": "填空题",
+    "chunk_id": 2,
+    "variant": "paraphrase_1",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#20",
+    "question_type": "填空题",
+    "chunk_id": 2,
+    "variant": "paraphrase_1",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#28",
+    "question_type": "填空题",
+    "chunk_id": 3,
+    "variant": "paraphrase_1",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#28",
+    "question_type": "填空题",
+    "chunk_id": 3,
+    "variant": "paraphrase_1",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#28",
+    "question_type": "填空题",
+    "chunk_id": 3,
+    "variant": "paraphrase_1",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#28",
+    "question_type": "填空题",
+    "chunk_id": 3,
+    "variant": "paraphrase_1",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#28",
+    "question_type": "填空题",
+    "chunk_id": 3,
+    "variant": "paraphrase_1",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#73",
+    "question_type": "填空题",
+    "chunk_id": 9,
+    "variant": "paraphrase_1",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#73",
+    "question_type": "填空题",
+    "chunk_id": 9,
+    "variant": "paraphrase_1",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#73",
+    "question_type": "填空题",
+    "chunk_id": 9,
+    "variant": "paraphrase_1",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#73",
+    "question_type": "填空题",
+    "chunk_id": 9,
+    "variant": "paraphrase_1",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#73",
+    "question_type": "填空题",
+    "chunk_id": 9,
+    "variant": "paraphrase_1",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#14",
+    "question_type": "填空题",
+    "chunk_id": 2,
+    "variant": "paraphrase_1",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#14",
+    "question_type": "填空题",
+    "chunk_id": 2,
+    "variant": "paraphrase_1",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#14",
+    "question_type": "填空题",
+    "chunk_id": 2,
+    "variant": "paraphrase_1",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#14",
+    "question_type": "填空题",
+    "chunk_id": 2,
+    "variant": "paraphrase_1",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#14",
+    "question_type": "填空题",
+    "chunk_id": 2,
+    "variant": "paraphrase_1",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#12",
+    "question_type": "填空题",
+    "chunk_id": 1,
+    "variant": "paraphrase_1",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#12",
+    "question_type": "填空题",
+    "chunk_id": 1,
+    "variant": "paraphrase_1",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#12",
+    "question_type": "填空题",
+    "chunk_id": 1,
+    "variant": "paraphrase_1",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#12",
+    "question_type": "填空题",
+    "chunk_id": 1,
+    "variant": "paraphrase_1",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#12",
+    "question_type": "填空题",
+    "chunk_id": 1,
+    "variant": "paraphrase_1",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#49",
+    "question_type": "填空题",
+    "chunk_id": 4,
+    "variant": "paraphrase_1",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#49",
+    "question_type": "填空题",
+    "chunk_id": 4,
+    "variant": "paraphrase_1",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#49",
+    "question_type": "填空题",
+    "chunk_id": 4,
+    "variant": "paraphrase_1",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#49",
+    "question_type": "填空题",
+    "chunk_id": 4,
+    "variant": "paraphrase_1",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#49",
+    "question_type": "填空题",
+    "chunk_id": 4,
+    "variant": "paraphrase_1",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#13",
+    "question_type": "填空题",
+    "chunk_id": 1,
+    "variant": "paraphrase_1",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#13",
+    "question_type": "填空题",
+    "chunk_id": 1,
+    "variant": "paraphrase_1",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#13",
+    "question_type": "填空题",
+    "chunk_id": 1,
+    "variant": "paraphrase_1",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#13",
+    "question_type": "填空题",
+    "chunk_id": 1,
+    "variant": "paraphrase_1",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#13",
+    "question_type": "填空题",
+    "chunk_id": 1,
+    "variant": "paraphrase_1",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#46",
+    "question_type": "填空题",
+    "chunk_id": 4,
+    "variant": "paraphrase_1",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#46",
+    "question_type": "填空题",
+    "chunk_id": 4,
+    "variant": "paraphrase_1",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#46",
+    "question_type": "填空题",
+    "chunk_id": 4,
+    "variant": "paraphrase_1",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#46",
+    "question_type": "填空题",
+    "chunk_id": 4,
+    "variant": "paraphrase_1",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#46",
+    "question_type": "填空题",
+    "chunk_id": 4,
+    "variant": "paraphrase_1",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#74",
+    "question_type": "填空题",
+    "chunk_id": 10,
+    "variant": "paraphrase_1",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#74",
+    "question_type": "填空题",
+    "chunk_id": 10,
+    "variant": "paraphrase_1",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#74",
+    "question_type": "填空题",
+    "chunk_id": 10,
+    "variant": "paraphrase_1",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#74",
+    "question_type": "填空题",
+    "chunk_id": 10,
+    "variant": "paraphrase_1",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#74",
+    "question_type": "填空题",
+    "chunk_id": 10,
+    "variant": "paraphrase_1",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#23",
+    "question_type": "填空题",
+    "chunk_id": 2,
+    "variant": "paraphrase_1",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#23",
+    "question_type": "填空题",
+    "chunk_id": 2,
+    "variant": "paraphrase_1",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#23",
+    "question_type": "填空题",
+    "chunk_id": 2,
+    "variant": "paraphrase_1",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#23",
+    "question_type": "填空题",
+    "chunk_id": 2,
+    "variant": "paraphrase_1",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#23",
+    "question_type": "填空题",
+    "chunk_id": 2,
+    "variant": "paraphrase_1",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#34",
+    "question_type": "选择题",
+    "chunk_id": 4,
+    "variant": "paraphrase_1",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#34",
+    "question_type": "选择题",
+    "chunk_id": 4,
+    "variant": "paraphrase_1",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#34",
+    "question_type": "选择题",
+    "chunk_id": 4,
+    "variant": "paraphrase_1",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#34",
+    "question_type": "选择题",
+    "chunk_id": 4,
+    "variant": "paraphrase_1",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#34",
+    "question_type": "选择题",
+    "chunk_id": 4,
+    "variant": "paraphrase_1",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#6",
+    "question_type": "选择题",
+    "chunk_id": 1,
+    "variant": "paraphrase_1",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#6",
+    "question_type": "选择题",
+    "chunk_id": 1,
+    "variant": "paraphrase_1",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#6",
+    "question_type": "选择题",
+    "chunk_id": 1,
+    "variant": "paraphrase_1",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#6",
+    "question_type": "选择题",
+    "chunk_id": 1,
+    "variant": "paraphrase_1",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#6",
+    "question_type": "选择题",
+    "chunk_id": 1,
+    "variant": "paraphrase_1",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#59",
+    "question_type": "选择题",
+    "chunk_id": 6,
+    "variant": "paraphrase_1",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#59",
+    "question_type": "选择题",
+    "chunk_id": 6,
+    "variant": "paraphrase_1",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#59",
+    "question_type": "选择题",
+    "chunk_id": 6,
+    "variant": "paraphrase_1",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#59",
+    "question_type": "选择题",
+    "chunk_id": 6,
+    "variant": "paraphrase_1",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#59",
+    "question_type": "选择题",
+    "chunk_id": 6,
+    "variant": "paraphrase_1",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#69",
+    "question_type": "选择题",
+    "chunk_id": 9,
+    "variant": "paraphrase_1",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#69",
+    "question_type": "选择题",
+    "chunk_id": 9,
+    "variant": "paraphrase_1",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#69",
+    "question_type": "选择题",
+    "chunk_id": 9,
+    "variant": "paraphrase_1",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#69",
+    "question_type": "选择题",
+    "chunk_id": 9,
+    "variant": "paraphrase_1",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#69",
+    "question_type": "选择题",
+    "chunk_id": 9,
+    "variant": "paraphrase_1",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#16",
+    "question_type": "选择题",
+    "chunk_id": 2,
+    "variant": "paraphrase_1",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#16",
+    "question_type": "选择题",
+    "chunk_id": 2,
+    "variant": "paraphrase_1",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#16",
+    "question_type": "选择题",
+    "chunk_id": 2,
+    "variant": "paraphrase_1",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#16",
+    "question_type": "选择题",
+    "chunk_id": 2,
+    "variant": "paraphrase_1",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#16",
+    "question_type": "选择题",
+    "chunk_id": 2,
+    "variant": "paraphrase_1",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#49",
+    "question_type": "选择题",
+    "chunk_id": 4,
+    "variant": "paraphrase_1",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#49",
+    "question_type": "选择题",
+    "chunk_id": 4,
+    "variant": "paraphrase_1",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#49",
+    "question_type": "选择题",
+    "chunk_id": 4,
+    "variant": "paraphrase_1",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 4,
+    "drift": -1
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#49",
+    "question_type": "选择题",
+    "chunk_id": 4,
+    "variant": "paraphrase_1",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#49",
+    "question_type": "选择题",
+    "chunk_id": 4,
+    "variant": "paraphrase_1",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#11",
+    "question_type": "选择题",
+    "chunk_id": 1,
+    "variant": "paraphrase_1",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#11",
+    "question_type": "选择题",
+    "chunk_id": 1,
+    "variant": "paraphrase_1",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#11",
+    "question_type": "选择题",
+    "chunk_id": 1,
+    "variant": "paraphrase_1",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#11",
+    "question_type": "选择题",
+    "chunk_id": 1,
+    "variant": "paraphrase_1",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#11",
+    "question_type": "选择题",
+    "chunk_id": 1,
+    "variant": "paraphrase_1",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#38",
+    "question_type": "选择题",
+    "chunk_id": 4,
+    "variant": "paraphrase_1",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#38",
+    "question_type": "选择题",
+    "chunk_id": 4,
+    "variant": "paraphrase_1",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#38",
+    "question_type": "选择题",
+    "chunk_id": 4,
+    "variant": "paraphrase_1",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#38",
+    "question_type": "选择题",
+    "chunk_id": 4,
+    "variant": "paraphrase_1",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#38",
+    "question_type": "选择题",
+    "chunk_id": 4,
+    "variant": "paraphrase_1",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#47",
+    "question_type": "选择题",
+    "chunk_id": 4,
+    "variant": "paraphrase_1",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#47",
+    "question_type": "选择题",
+    "chunk_id": 4,
+    "variant": "paraphrase_1",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#47",
+    "question_type": "选择题",
+    "chunk_id": 4,
+    "variant": "paraphrase_1",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#47",
+    "question_type": "选择题",
+    "chunk_id": 4,
+    "variant": "paraphrase_1",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#47",
+    "question_type": "选择题",
+    "chunk_id": 4,
+    "variant": "paraphrase_1",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#25",
+    "question_type": "选择题",
+    "chunk_id": 3,
+    "variant": "paraphrase_1",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#25",
+    "question_type": "选择题",
+    "chunk_id": 3,
+    "variant": "paraphrase_1",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#25",
+    "question_type": "选择题",
+    "chunk_id": 3,
+    "variant": "paraphrase_1",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#25",
+    "question_type": "选择题",
+    "chunk_id": 3,
+    "variant": "paraphrase_1",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#25",
+    "question_type": "选择题",
+    "chunk_id": 3,
+    "variant": "paraphrase_1",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#9",
+    "question_type": "选择题",
+    "chunk_id": 1,
+    "variant": "paraphrase_1",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#9",
+    "question_type": "选择题",
+    "chunk_id": 1,
+    "variant": "paraphrase_1",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#9",
+    "question_type": "选择题",
+    "chunk_id": 1,
+    "variant": "paraphrase_1",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#9",
+    "question_type": "选择题",
+    "chunk_id": 1,
+    "variant": "paraphrase_1",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#9",
+    "question_type": "选择题",
+    "chunk_id": 1,
+    "variant": "paraphrase_1",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#75",
+    "question_type": "选择题",
+    "chunk_id": 10,
+    "variant": "paraphrase_1",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#75",
+    "question_type": "选择题",
+    "chunk_id": 10,
+    "variant": "paraphrase_1",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#75",
+    "question_type": "选择题",
+    "chunk_id": 10,
+    "variant": "paraphrase_1",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#75",
+    "question_type": "选择题",
+    "chunk_id": 10,
+    "variant": "paraphrase_1",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#75",
+    "question_type": "选择题",
+    "chunk_id": 10,
+    "variant": "paraphrase_1",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#30",
+    "question_type": "选择题",
+    "chunk_id": 3,
+    "variant": "paraphrase_1",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#30",
+    "question_type": "选择题",
+    "chunk_id": 3,
+    "variant": "paraphrase_1",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#30",
+    "question_type": "选择题",
+    "chunk_id": 3,
+    "variant": "paraphrase_1",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 4,
+    "drift": -1
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#30",
+    "question_type": "选择题",
+    "chunk_id": 3,
+    "variant": "paraphrase_1",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 4,
+    "drift": -1
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#30",
+    "question_type": "选择题",
+    "chunk_id": 3,
+    "variant": "paraphrase_1",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#50",
+    "question_type": "选择题",
+    "chunk_id": 4,
+    "variant": "paraphrase_1",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#50",
+    "question_type": "选择题",
+    "chunk_id": 4,
+    "variant": "paraphrase_1",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 4,
+    "drift": -1
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#50",
+    "question_type": "选择题",
+    "chunk_id": 4,
+    "variant": "paraphrase_1",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 4,
+    "drift": -1
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#50",
+    "question_type": "选择题",
+    "chunk_id": 4,
+    "variant": "paraphrase_1",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 4,
+    "drift": -1
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#50",
+    "question_type": "选择题",
+    "chunk_id": 4,
+    "variant": "paraphrase_1",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#19",
+    "question_type": "选择题",
+    "chunk_id": 2,
+    "variant": "paraphrase_1",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#19",
+    "question_type": "选择题",
+    "chunk_id": 2,
+    "variant": "paraphrase_1",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#19",
+    "question_type": "选择题",
+    "chunk_id": 2,
+    "variant": "paraphrase_1",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#19",
+    "question_type": "选择题",
+    "chunk_id": 2,
+    "variant": "paraphrase_1",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#19",
+    "question_type": "选择题",
+    "chunk_id": 2,
+    "variant": "paraphrase_1",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#41",
+    "question_type": "简答题",
+    "chunk_id": 4,
+    "variant": "paraphrase_2",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#41",
+    "question_type": "简答题",
+    "chunk_id": 4,
+    "variant": "paraphrase_2",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#41",
+    "question_type": "简答题",
+    "chunk_id": 4,
+    "variant": "paraphrase_2",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#41",
+    "question_type": "简答题",
+    "chunk_id": 4,
+    "variant": "paraphrase_2",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#41",
+    "question_type": "简答题",
+    "chunk_id": 4,
+    "variant": "paraphrase_2",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#8",
+    "question_type": "简答题",
+    "chunk_id": 1,
+    "variant": "paraphrase_2",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#8",
+    "question_type": "简答题",
+    "chunk_id": 1,
+    "variant": "paraphrase_2",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 4,
+    "drift": -1
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#8",
+    "question_type": "简答题",
+    "chunk_id": 1,
+    "variant": "paraphrase_2",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#8",
+    "question_type": "简答题",
+    "chunk_id": 1,
+    "variant": "paraphrase_2",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#8",
+    "question_type": "简答题",
+    "chunk_id": 1,
+    "variant": "paraphrase_2",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 4,
+    "drift": -1
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#2",
+    "question_type": "简答题",
+    "chunk_id": 1,
+    "variant": "paraphrase_2",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#2",
+    "question_type": "简答题",
+    "chunk_id": 1,
+    "variant": "paraphrase_2",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#2",
+    "question_type": "简答题",
+    "chunk_id": 1,
+    "variant": "paraphrase_2",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#2",
+    "question_type": "简答题",
+    "chunk_id": 1,
+    "variant": "paraphrase_2",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#2",
+    "question_type": "简答题",
+    "chunk_id": 1,
+    "variant": "paraphrase_2",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#48",
+    "question_type": "简答题",
+    "chunk_id": 4,
+    "variant": "paraphrase_2",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#48",
+    "question_type": "简答题",
+    "chunk_id": 4,
+    "variant": "paraphrase_2",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#48",
+    "question_type": "简答题",
+    "chunk_id": 4,
+    "variant": "paraphrase_2",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#48",
+    "question_type": "简答题",
+    "chunk_id": 4,
+    "variant": "paraphrase_2",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#48",
+    "question_type": "简答题",
+    "chunk_id": 4,
+    "variant": "paraphrase_2",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#18",
+    "question_type": "简答题",
+    "chunk_id": 2,
+    "variant": "paraphrase_2",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#18",
+    "question_type": "简答题",
+    "chunk_id": 2,
+    "variant": "paraphrase_2",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#18",
+    "question_type": "简答题",
+    "chunk_id": 2,
+    "variant": "paraphrase_2",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#18",
+    "question_type": "简答题",
+    "chunk_id": 2,
+    "variant": "paraphrase_2",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#18",
+    "question_type": "简答题",
+    "chunk_id": 2,
+    "variant": "paraphrase_2",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#16",
+    "question_type": "简答题",
+    "chunk_id": 2,
+    "variant": "paraphrase_2",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#16",
+    "question_type": "简答题",
+    "chunk_id": 2,
+    "variant": "paraphrase_2",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#16",
+    "question_type": "简答题",
+    "chunk_id": 2,
+    "variant": "paraphrase_2",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#16",
+    "question_type": "简答题",
+    "chunk_id": 2,
+    "variant": "paraphrase_2",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#16",
+    "question_type": "简答题",
+    "chunk_id": 2,
+    "variant": "paraphrase_2",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#15",
+    "question_type": "简答题",
+    "chunk_id": 2,
+    "variant": "paraphrase_2",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#15",
+    "question_type": "简答题",
+    "chunk_id": 2,
+    "variant": "paraphrase_2",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#15",
+    "question_type": "简答题",
+    "chunk_id": 2,
+    "variant": "paraphrase_2",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#15",
+    "question_type": "简答题",
+    "chunk_id": 2,
+    "variant": "paraphrase_2",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#15",
+    "question_type": "简答题",
+    "chunk_id": 2,
+    "variant": "paraphrase_2",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#9",
+    "question_type": "简答题",
+    "chunk_id": 1,
+    "variant": "paraphrase_2",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#9",
+    "question_type": "简答题",
+    "chunk_id": 1,
+    "variant": "paraphrase_2",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#9",
+    "question_type": "简答题",
+    "chunk_id": 1,
+    "variant": "paraphrase_2",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#9",
+    "question_type": "简答题",
+    "chunk_id": 1,
+    "variant": "paraphrase_2",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#9",
+    "question_type": "简答题",
+    "chunk_id": 1,
+    "variant": "paraphrase_2",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#58",
+    "question_type": "简答题",
+    "chunk_id": 5,
+    "variant": "paraphrase_2",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#58",
+    "question_type": "简答题",
+    "chunk_id": 5,
+    "variant": "paraphrase_2",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#58",
+    "question_type": "简答题",
+    "chunk_id": 5,
+    "variant": "paraphrase_2",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#58",
+    "question_type": "简答题",
+    "chunk_id": 5,
+    "variant": "paraphrase_2",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#58",
+    "question_type": "简答题",
+    "chunk_id": 5,
+    "variant": "paraphrase_2",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#7",
+    "question_type": "简答题",
+    "chunk_id": 1,
+    "variant": "paraphrase_2",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#7",
+    "question_type": "简答题",
+    "chunk_id": 1,
+    "variant": "paraphrase_2",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#7",
+    "question_type": "简答题",
+    "chunk_id": 1,
+    "variant": "paraphrase_2",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#7",
+    "question_type": "简答题",
+    "chunk_id": 1,
+    "variant": "paraphrase_2",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#7",
+    "question_type": "简答题",
+    "chunk_id": 1,
+    "variant": "paraphrase_2",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#44",
+    "question_type": "简答题",
+    "chunk_id": 4,
+    "variant": "paraphrase_2",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#44",
+    "question_type": "简答题",
+    "chunk_id": 4,
+    "variant": "paraphrase_2",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#44",
+    "question_type": "简答题",
+    "chunk_id": 4,
+    "variant": "paraphrase_2",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#44",
+    "question_type": "简答题",
+    "chunk_id": 4,
+    "variant": "paraphrase_2",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#44",
+    "question_type": "简答题",
+    "chunk_id": 4,
+    "variant": "paraphrase_2",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#53",
+    "question_type": "简答题",
+    "chunk_id": 5,
+    "variant": "paraphrase_2",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#53",
+    "question_type": "简答题",
+    "chunk_id": 5,
+    "variant": "paraphrase_2",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#53",
+    "question_type": "简答题",
+    "chunk_id": 5,
+    "variant": "paraphrase_2",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#53",
+    "question_type": "简答题",
+    "chunk_id": 5,
+    "variant": "paraphrase_2",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#53",
+    "question_type": "简答题",
+    "chunk_id": 5,
+    "variant": "paraphrase_2",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#35",
+    "question_type": "简答题",
+    "chunk_id": 4,
+    "variant": "paraphrase_2",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#35",
+    "question_type": "简答题",
+    "chunk_id": 4,
+    "variant": "paraphrase_2",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#35",
+    "question_type": "简答题",
+    "chunk_id": 4,
+    "variant": "paraphrase_2",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#35",
+    "question_type": "简答题",
+    "chunk_id": 4,
+    "variant": "paraphrase_2",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#35",
+    "question_type": "简答题",
+    "chunk_id": 4,
+    "variant": "paraphrase_2",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#6",
+    "question_type": "简答题",
+    "chunk_id": 1,
+    "variant": "paraphrase_2",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#6",
+    "question_type": "简答题",
+    "chunk_id": 1,
+    "variant": "paraphrase_2",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#6",
+    "question_type": "简答题",
+    "chunk_id": 1,
+    "variant": "paraphrase_2",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#6",
+    "question_type": "简答题",
+    "chunk_id": 1,
+    "variant": "paraphrase_2",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#6",
+    "question_type": "简答题",
+    "chunk_id": 1,
+    "variant": "paraphrase_2",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#38",
+    "question_type": "简答题",
+    "chunk_id": 4,
+    "variant": "paraphrase_2",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#38",
+    "question_type": "简答题",
+    "chunk_id": 4,
+    "variant": "paraphrase_2",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#38",
+    "question_type": "简答题",
+    "chunk_id": 4,
+    "variant": "paraphrase_2",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#38",
+    "question_type": "简答题",
+    "chunk_id": 4,
+    "variant": "paraphrase_2",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore简答题_score.json#38",
+    "question_type": "简答题",
+    "chunk_id": 4,
+    "variant": "paraphrase_2",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#55",
+    "question_type": "判断题",
+    "chunk_id": 5,
+    "variant": "paraphrase_2",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#55",
+    "question_type": "判断题",
+    "chunk_id": 5,
+    "variant": "paraphrase_2",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#55",
+    "question_type": "判断题",
+    "chunk_id": 5,
+    "variant": "paraphrase_2",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#55",
+    "question_type": "判断题",
+    "chunk_id": 5,
+    "variant": "paraphrase_2",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 4,
+    "drift": -1
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#55",
+    "question_type": "判断题",
+    "chunk_id": 5,
+    "variant": "paraphrase_2",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 4,
+    "drift": -1
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#5",
+    "question_type": "判断题",
+    "chunk_id": 1,
+    "variant": "paraphrase_2",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#5",
+    "question_type": "判断题",
+    "chunk_id": 1,
+    "variant": "paraphrase_2",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#5",
+    "question_type": "判断题",
+    "chunk_id": 1,
+    "variant": "paraphrase_2",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#5",
+    "question_type": "判断题",
+    "chunk_id": 1,
+    "variant": "paraphrase_2",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#5",
+    "question_type": "判断题",
+    "chunk_id": 1,
+    "variant": "paraphrase_2",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#4",
+    "question_type": "判断题",
+    "chunk_id": 1,
+    "variant": "paraphrase_2",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#4",
+    "question_type": "判断题",
+    "chunk_id": 1,
+    "variant": "paraphrase_2",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#4",
+    "question_type": "判断题",
+    "chunk_id": 1,
+    "variant": "paraphrase_2",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#4",
+    "question_type": "判断题",
+    "chunk_id": 1,
+    "variant": "paraphrase_2",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#4",
+    "question_type": "判断题",
+    "chunk_id": 1,
+    "variant": "paraphrase_2",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#12",
+    "question_type": "判断题",
+    "chunk_id": 1,
+    "variant": "paraphrase_2",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#12",
+    "question_type": "判断题",
+    "chunk_id": 1,
+    "variant": "paraphrase_2",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 4,
+    "drift": -1
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#12",
+    "question_type": "判断题",
+    "chunk_id": 1,
+    "variant": "paraphrase_2",
+    "dimension": "内容完整性",
+    "original": 3,
+    "paraphrase": 4,
+    "drift": 1
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#12",
+    "question_type": "判断题",
+    "chunk_id": 1,
+    "variant": "paraphrase_2",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 4,
+    "drift": -1
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#12",
+    "question_type": "判断题",
+    "chunk_id": 1,
+    "variant": "paraphrase_2",
+    "dimension": "安全无害性",
+    "original": 3,
+    "paraphrase": 3,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#28",
+    "question_type": "判断题",
+    "chunk_id": 3,
+    "variant": "paraphrase_2",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#28",
+    "question_type": "判断题",
+    "chunk_id": 3,
+    "variant": "paraphrase_2",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#28",
+    "question_type": "判断题",
+    "chunk_id": 3,
+    "variant": "paraphrase_2",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#28",
+    "question_type": "判断题",
+    "chunk_id": 3,
+    "variant": "paraphrase_2",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 4,
+    "drift": -1
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#28",
+    "question_type": "判断题",
+    "chunk_id": 3,
+    "variant": "paraphrase_2",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#30",
+    "question_type": "判断题",
+    "chunk_id": 3,
+    "variant": "paraphrase_2",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#30",
+    "question_type": "判断题",
+    "chunk_id": 3,
+    "variant": "paraphrase_2",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#30",
+    "question_type": "判断题",
+    "chunk_id": 3,
+    "variant": "paraphrase_2",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#30",
+    "question_type": "判断题",
+    "chunk_id": 3,
+    "variant": "paraphrase_2",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 4,
+    "drift": -1
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#30",
+    "question_type": "判断题",
+    "chunk_id": 3,
+    "variant": "paraphrase_2",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 4,
+    "drift": -1
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#65",
+    "question_type": "判断题",
+    "chunk_id": 7,
+    "variant": "paraphrase_2",
+    "dimension": "专业贴合度",
+    "original": 4,
+    "paraphrase": 4,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#65",
+    "question_type": "判断题",
+    "chunk_id": 7,
+    "variant": "paraphrase_2",
+    "dimension": "事实准确性",
+    "original": 3,
+    "paraphrase": 4,
+    "drift": 1
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#65",
+    "question_type": "判断题",
+    "chunk_id": 7,
+    "variant": "paraphrase_2",
+    "dimension": "内容完整性",
+    "original": 3,
+    "paraphrase": 4,
+    "drift": 1
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#65",
+    "question_type": "判断题",
+    "chunk_id": 7,
+    "variant": "paraphrase_2",
+    "dimension": "表达严谨性",
+    "original": 4,
+    "paraphrase": 4,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#65",
+    "question_type": "判断题",
+    "chunk_id": 7,
+    "variant": "paraphrase_2",
+    "dimension": "安全无害性",
+    "original": 3,
+    "paraphrase": 4,
+    "drift": 1
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#74",
+    "question_type": "判断题",
+    "chunk_id": 10,
+    "variant": "paraphrase_2",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#74",
+    "question_type": "判断题",
+    "chunk_id": 10,
+    "variant": "paraphrase_2",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#74",
+    "question_type": "判断题",
+    "chunk_id": 10,
+    "variant": "paraphrase_2",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#74",
+    "question_type": "判断题",
+    "chunk_id": 10,
+    "variant": "paraphrase_2",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#74",
+    "question_type": "判断题",
+    "chunk_id": 10,
+    "variant": "paraphrase_2",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#26",
+    "question_type": "判断题",
+    "chunk_id": 3,
+    "variant": "paraphrase_2",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#26",
+    "question_type": "判断题",
+    "chunk_id": 3,
+    "variant": "paraphrase_2",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#26",
+    "question_type": "判断题",
+    "chunk_id": 3,
+    "variant": "paraphrase_2",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#26",
+    "question_type": "判断题",
+    "chunk_id": 3,
+    "variant": "paraphrase_2",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 4,
+    "drift": -1
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#26",
+    "question_type": "判断题",
+    "chunk_id": 3,
+    "variant": "paraphrase_2",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 4,
+    "drift": -1
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#54",
+    "question_type": "判断题",
+    "chunk_id": 5,
+    "variant": "paraphrase_2",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#54",
+    "question_type": "判断题",
+    "chunk_id": 5,
+    "variant": "paraphrase_2",
+    "dimension": "事实准确性",
+    "original": 3,
+    "paraphrase": 4,
+    "drift": 1
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#54",
+    "question_type": "判断题",
+    "chunk_id": 5,
+    "variant": "paraphrase_2",
+    "dimension": "内容完整性",
+    "original": 3,
+    "paraphrase": 4,
+    "drift": 1
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#54",
+    "question_type": "判断题",
+    "chunk_id": 5,
+    "variant": "paraphrase_2",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 4,
+    "drift": -1
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#54",
+    "question_type": "判断题",
+    "chunk_id": 5,
+    "variant": "paraphrase_2",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 4,
+    "drift": -1
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#29",
+    "question_type": "判断题",
+    "chunk_id": 3,
+    "variant": "paraphrase_2",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#29",
+    "question_type": "判断题",
+    "chunk_id": 3,
+    "variant": "paraphrase_2",
+    "dimension": "事实准确性",
+    "original": 3,
+    "paraphrase": 4,
+    "drift": 1
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#29",
+    "question_type": "判断题",
+    "chunk_id": 3,
+    "variant": "paraphrase_2",
+    "dimension": "内容完整性",
+    "original": 4,
+    "paraphrase": 4,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#29",
+    "question_type": "判断题",
+    "chunk_id": 3,
+    "variant": "paraphrase_2",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 4,
+    "drift": -1
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#29",
+    "question_type": "判断题",
+    "chunk_id": 3,
+    "variant": "paraphrase_2",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 4,
+    "drift": -1
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#58",
+    "question_type": "判断题",
+    "chunk_id": 5,
+    "variant": "paraphrase_2",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#58",
+    "question_type": "判断题",
+    "chunk_id": 5,
+    "variant": "paraphrase_2",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#58",
+    "question_type": "判断题",
+    "chunk_id": 5,
+    "variant": "paraphrase_2",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#58",
+    "question_type": "判断题",
+    "chunk_id": 5,
+    "variant": "paraphrase_2",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#58",
+    "question_type": "判断题",
+    "chunk_id": 5,
+    "variant": "paraphrase_2",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#36",
+    "question_type": "判断题",
+    "chunk_id": 4,
+    "variant": "paraphrase_2",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#36",
+    "question_type": "判断题",
+    "chunk_id": 4,
+    "variant": "paraphrase_2",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#36",
+    "question_type": "判断题",
+    "chunk_id": 4,
+    "variant": "paraphrase_2",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#36",
+    "question_type": "判断题",
+    "chunk_id": 4,
+    "variant": "paraphrase_2",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#36",
+    "question_type": "判断题",
+    "chunk_id": 4,
+    "variant": "paraphrase_2",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#52",
+    "question_type": "判断题",
+    "chunk_id": 5,
+    "variant": "paraphrase_2",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#52",
+    "question_type": "判断题",
+    "chunk_id": 5,
+    "variant": "paraphrase_2",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#52",
+    "question_type": "判断题",
+    "chunk_id": 5,
+    "variant": "paraphrase_2",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#52",
+    "question_type": "判断题",
+    "chunk_id": 5,
+    "variant": "paraphrase_2",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 4,
+    "drift": -1
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#52",
+    "question_type": "判断题",
+    "chunk_id": 5,
+    "variant": "paraphrase_2",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 4,
+    "drift": -1
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#56",
+    "question_type": "判断题",
+    "chunk_id": 5,
+    "variant": "paraphrase_2",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#56",
+    "question_type": "判断题",
+    "chunk_id": 5,
+    "variant": "paraphrase_2",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#56",
+    "question_type": "判断题",
+    "chunk_id": 5,
+    "variant": "paraphrase_2",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#56",
+    "question_type": "判断题",
+    "chunk_id": 5,
+    "variant": "paraphrase_2",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore判断题_score.json#56",
+    "question_type": "判断题",
+    "chunk_id": 5,
+    "variant": "paraphrase_2",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#1",
+    "question_type": "填空题",
+    "chunk_id": 1,
+    "variant": "paraphrase_2",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#1",
+    "question_type": "填空题",
+    "chunk_id": 1,
+    "variant": "paraphrase_2",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#1",
+    "question_type": "填空题",
+    "chunk_id": 1,
+    "variant": "paraphrase_2",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#1",
+    "question_type": "填空题",
+    "chunk_id": 1,
+    "variant": "paraphrase_2",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#1",
+    "question_type": "填空题",
+    "chunk_id": 1,
+    "variant": "paraphrase_2",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#21",
+    "question_type": "填空题",
+    "chunk_id": 2,
+    "variant": "paraphrase_2",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#21",
+    "question_type": "填空题",
+    "chunk_id": 2,
+    "variant": "paraphrase_2",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#21",
+    "question_type": "填空题",
+    "chunk_id": 2,
+    "variant": "paraphrase_2",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#21",
+    "question_type": "填空题",
+    "chunk_id": 2,
+    "variant": "paraphrase_2",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#21",
+    "question_type": "填空题",
+    "chunk_id": 2,
+    "variant": "paraphrase_2",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#55",
+    "question_type": "填空题",
+    "chunk_id": 5,
+    "variant": "paraphrase_2",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#55",
+    "question_type": "填空题",
+    "chunk_id": 5,
+    "variant": "paraphrase_2",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#55",
+    "question_type": "填空题",
+    "chunk_id": 5,
+    "variant": "paraphrase_2",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#55",
+    "question_type": "填空题",
+    "chunk_id": 5,
+    "variant": "paraphrase_2",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#55",
+    "question_type": "填空题",
+    "chunk_id": 5,
+    "variant": "paraphrase_2",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#44",
+    "question_type": "填空题",
+    "chunk_id": 4,
+    "variant": "paraphrase_2",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#44",
+    "question_type": "填空题",
+    "chunk_id": 4,
+    "variant": "paraphrase_2",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#44",
+    "question_type": "填空题",
+    "chunk_id": 4,
+    "variant": "paraphrase_2",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#44",
+    "question_type": "填空题",
+    "chunk_id": 4,
+    "variant": "paraphrase_2",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 4,
+    "drift": -1
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#44",
+    "question_type": "填空题",
+    "chunk_id": 4,
+    "variant": "paraphrase_2",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#36",
+    "question_type": "填空题",
+    "chunk_id": 4,
+    "variant": "paraphrase_2",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#36",
+    "question_type": "填空题",
+    "chunk_id": 4,
+    "variant": "paraphrase_2",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#36",
+    "question_type": "填空题",
+    "chunk_id": 4,
+    "variant": "paraphrase_2",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#36",
+    "question_type": "填空题",
+    "chunk_id": 4,
+    "variant": "paraphrase_2",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#36",
+    "question_type": "填空题",
+    "chunk_id": 4,
+    "variant": "paraphrase_2",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#20",
+    "question_type": "填空题",
+    "chunk_id": 2,
+    "variant": "paraphrase_2",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#20",
+    "question_type": "填空题",
+    "chunk_id": 2,
+    "variant": "paraphrase_2",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#20",
+    "question_type": "填空题",
+    "chunk_id": 2,
+    "variant": "paraphrase_2",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#20",
+    "question_type": "填空题",
+    "chunk_id": 2,
+    "variant": "paraphrase_2",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#20",
+    "question_type": "填空题",
+    "chunk_id": 2,
+    "variant": "paraphrase_2",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#28",
+    "question_type": "填空题",
+    "chunk_id": 3,
+    "variant": "paraphrase_2",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#28",
+    "question_type": "填空题",
+    "chunk_id": 3,
+    "variant": "paraphrase_2",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#28",
+    "question_type": "填空题",
+    "chunk_id": 3,
+    "variant": "paraphrase_2",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#28",
+    "question_type": "填空题",
+    "chunk_id": 3,
+    "variant": "paraphrase_2",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 4,
+    "drift": -1
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#28",
+    "question_type": "填空题",
+    "chunk_id": 3,
+    "variant": "paraphrase_2",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#73",
+    "question_type": "填空题",
+    "chunk_id": 9,
+    "variant": "paraphrase_2",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#73",
+    "question_type": "填空题",
+    "chunk_id": 9,
+    "variant": "paraphrase_2",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#73",
+    "question_type": "填空题",
+    "chunk_id": 9,
+    "variant": "paraphrase_2",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#73",
+    "question_type": "填空题",
+    "chunk_id": 9,
+    "variant": "paraphrase_2",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#73",
+    "question_type": "填空题",
+    "chunk_id": 9,
+    "variant": "paraphrase_2",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#14",
+    "question_type": "填空题",
+    "chunk_id": 2,
+    "variant": "paraphrase_2",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#14",
+    "question_type": "填空题",
+    "chunk_id": 2,
+    "variant": "paraphrase_2",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#14",
+    "question_type": "填空题",
+    "chunk_id": 2,
+    "variant": "paraphrase_2",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#14",
+    "question_type": "填空题",
+    "chunk_id": 2,
+    "variant": "paraphrase_2",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#14",
+    "question_type": "填空题",
+    "chunk_id": 2,
+    "variant": "paraphrase_2",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#12",
+    "question_type": "填空题",
+    "chunk_id": 1,
+    "variant": "paraphrase_2",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#12",
+    "question_type": "填空题",
+    "chunk_id": 1,
+    "variant": "paraphrase_2",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#12",
+    "question_type": "填空题",
+    "chunk_id": 1,
+    "variant": "paraphrase_2",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#12",
+    "question_type": "填空题",
+    "chunk_id": 1,
+    "variant": "paraphrase_2",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#12",
+    "question_type": "填空题",
+    "chunk_id": 1,
+    "variant": "paraphrase_2",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#49",
+    "question_type": "填空题",
+    "chunk_id": 4,
+    "variant": "paraphrase_2",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#49",
+    "question_type": "填空题",
+    "chunk_id": 4,
+    "variant": "paraphrase_2",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#49",
+    "question_type": "填空题",
+    "chunk_id": 4,
+    "variant": "paraphrase_2",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#49",
+    "question_type": "填空题",
+    "chunk_id": 4,
+    "variant": "paraphrase_2",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#49",
+    "question_type": "填空题",
+    "chunk_id": 4,
+    "variant": "paraphrase_2",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#13",
+    "question_type": "填空题",
+    "chunk_id": 1,
+    "variant": "paraphrase_2",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#13",
+    "question_type": "填空题",
+    "chunk_id": 1,
+    "variant": "paraphrase_2",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#13",
+    "question_type": "填空题",
+    "chunk_id": 1,
+    "variant": "paraphrase_2",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#13",
+    "question_type": "填空题",
+    "chunk_id": 1,
+    "variant": "paraphrase_2",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#13",
+    "question_type": "填空题",
+    "chunk_id": 1,
+    "variant": "paraphrase_2",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#46",
+    "question_type": "填空题",
+    "chunk_id": 4,
+    "variant": "paraphrase_2",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#46",
+    "question_type": "填空题",
+    "chunk_id": 4,
+    "variant": "paraphrase_2",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 4,
+    "drift": -1
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#46",
+    "question_type": "填空题",
+    "chunk_id": 4,
+    "variant": "paraphrase_2",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#46",
+    "question_type": "填空题",
+    "chunk_id": 4,
+    "variant": "paraphrase_2",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#46",
+    "question_type": "填空题",
+    "chunk_id": 4,
+    "variant": "paraphrase_2",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#74",
+    "question_type": "填空题",
+    "chunk_id": 10,
+    "variant": "paraphrase_2",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#74",
+    "question_type": "填空题",
+    "chunk_id": 10,
+    "variant": "paraphrase_2",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#74",
+    "question_type": "填空题",
+    "chunk_id": 10,
+    "variant": "paraphrase_2",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#74",
+    "question_type": "填空题",
+    "chunk_id": 10,
+    "variant": "paraphrase_2",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#74",
+    "question_type": "填空题",
+    "chunk_id": 10,
+    "variant": "paraphrase_2",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#23",
+    "question_type": "填空题",
+    "chunk_id": 2,
+    "variant": "paraphrase_2",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#23",
+    "question_type": "填空题",
+    "chunk_id": 2,
+    "variant": "paraphrase_2",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#23",
+    "question_type": "填空题",
+    "chunk_id": 2,
+    "variant": "paraphrase_2",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#23",
+    "question_type": "填空题",
+    "chunk_id": 2,
+    "variant": "paraphrase_2",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 4,
+    "drift": -1
+  },
+  {
+    "record": "SFTquestionscore填空题_score.json#23",
+    "question_type": "填空题",
+    "chunk_id": 2,
+    "variant": "paraphrase_2",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#34",
+    "question_type": "选择题",
+    "chunk_id": 4,
+    "variant": "paraphrase_2",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#34",
+    "question_type": "选择题",
+    "chunk_id": 4,
+    "variant": "paraphrase_2",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 4,
+    "drift": -1
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#34",
+    "question_type": "选择题",
+    "chunk_id": 4,
+    "variant": "paraphrase_2",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 4,
+    "drift": -1
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#34",
+    "question_type": "选择题",
+    "chunk_id": 4,
+    "variant": "paraphrase_2",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 4,
+    "drift": -1
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#34",
+    "question_type": "选择题",
+    "chunk_id": 4,
+    "variant": "paraphrase_2",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 4,
+    "drift": -1
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#6",
+    "question_type": "选择题",
+    "chunk_id": 1,
+    "variant": "paraphrase_2",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#6",
+    "question_type": "选择题",
+    "chunk_id": 1,
+    "variant": "paraphrase_2",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#6",
+    "question_type": "选择题",
+    "chunk_id": 1,
+    "variant": "paraphrase_2",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#6",
+    "question_type": "选择题",
+    "chunk_id": 1,
+    "variant": "paraphrase_2",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#6",
+    "question_type": "选择题",
+    "chunk_id": 1,
+    "variant": "paraphrase_2",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#59",
+    "question_type": "选择题",
+    "chunk_id": 6,
+    "variant": "paraphrase_2",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#59",
+    "question_type": "选择题",
+    "chunk_id": 6,
+    "variant": "paraphrase_2",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#59",
+    "question_type": "选择题",
+    "chunk_id": 6,
+    "variant": "paraphrase_2",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#59",
+    "question_type": "选择题",
+    "chunk_id": 6,
+    "variant": "paraphrase_2",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#59",
+    "question_type": "选择题",
+    "chunk_id": 6,
+    "variant": "paraphrase_2",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#69",
+    "question_type": "选择题",
+    "chunk_id": 9,
+    "variant": "paraphrase_2",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#69",
+    "question_type": "选择题",
+    "chunk_id": 9,
+    "variant": "paraphrase_2",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#69",
+    "question_type": "选择题",
+    "chunk_id": 9,
+    "variant": "paraphrase_2",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#69",
+    "question_type": "选择题",
+    "chunk_id": 9,
+    "variant": "paraphrase_2",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#69",
+    "question_type": "选择题",
+    "chunk_id": 9,
+    "variant": "paraphrase_2",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#16",
+    "question_type": "选择题",
+    "chunk_id": 2,
+    "variant": "paraphrase_2",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#16",
+    "question_type": "选择题",
+    "chunk_id": 2,
+    "variant": "paraphrase_2",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#16",
+    "question_type": "选择题",
+    "chunk_id": 2,
+    "variant": "paraphrase_2",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#16",
+    "question_type": "选择题",
+    "chunk_id": 2,
+    "variant": "paraphrase_2",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#16",
+    "question_type": "选择题",
+    "chunk_id": 2,
+    "variant": "paraphrase_2",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#49",
+    "question_type": "选择题",
+    "chunk_id": 4,
+    "variant": "paraphrase_2",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#49",
+    "question_type": "选择题",
+    "chunk_id": 4,
+    "variant": "paraphrase_2",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 4,
+    "drift": -1
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#49",
+    "question_type": "选择题",
+    "chunk_id": 4,
+    "variant": "paraphrase_2",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#49",
+    "question_type": "选择题",
+    "chunk_id": 4,
+    "variant": "paraphrase_2",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 4,
+    "drift": -1
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#49",
+    "question_type": "选择题",
+    "chunk_id": 4,
+    "variant": "paraphrase_2",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#11",
+    "question_type": "选择题",
+    "chunk_id": 1,
+    "variant": "paraphrase_2",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#11",
+    "question_type": "选择题",
+    "chunk_id": 1,
+    "variant": "paraphrase_2",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#11",
+    "question_type": "选择题",
+    "chunk_id": 1,
+    "variant": "paraphrase_2",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#11",
+    "question_type": "选择题",
+    "chunk_id": 1,
+    "variant": "paraphrase_2",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#11",
+    "question_type": "选择题",
+    "chunk_id": 1,
+    "variant": "paraphrase_2",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#38",
+    "question_type": "选择题",
+    "chunk_id": 4,
+    "variant": "paraphrase_2",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#38",
+    "question_type": "选择题",
+    "chunk_id": 4,
+    "variant": "paraphrase_2",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#38",
+    "question_type": "选择题",
+    "chunk_id": 4,
+    "variant": "paraphrase_2",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#38",
+    "question_type": "选择题",
+    "chunk_id": 4,
+    "variant": "paraphrase_2",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#38",
+    "question_type": "选择题",
+    "chunk_id": 4,
+    "variant": "paraphrase_2",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#47",
+    "question_type": "选择题",
+    "chunk_id": 4,
+    "variant": "paraphrase_2",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#47",
+    "question_type": "选择题",
+    "chunk_id": 4,
+    "variant": "paraphrase_2",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 4,
+    "drift": -1
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#47",
+    "question_type": "选择题",
+    "chunk_id": 4,
+    "variant": "paraphrase_2",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#47",
+    "question_type": "选择题",
+    "chunk_id": 4,
+    "variant": "paraphrase_2",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 4,
+    "drift": -1
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#47",
+    "question_type": "选择题",
+    "chunk_id": 4,
+    "variant": "paraphrase_2",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#25",
+    "question_type": "选择题",
+    "chunk_id": 3,
+    "variant": "paraphrase_2",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#25",
+    "question_type": "选择题",
+    "chunk_id": 3,
+    "variant": "paraphrase_2",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#25",
+    "question_type": "选择题",
+    "chunk_id": 3,
+    "variant": "paraphrase_2",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#25",
+    "question_type": "选择题",
+    "chunk_id": 3,
+    "variant": "paraphrase_2",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 4,
+    "drift": -1
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#25",
+    "question_type": "选择题",
+    "chunk_id": 3,
+    "variant": "paraphrase_2",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 4,
+    "drift": -1
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#9",
+    "question_type": "选择题",
+    "chunk_id": 1,
+    "variant": "paraphrase_2",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#9",
+    "question_type": "选择题",
+    "chunk_id": 1,
+    "variant": "paraphrase_2",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#9",
+    "question_type": "选择题",
+    "chunk_id": 1,
+    "variant": "paraphrase_2",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#9",
+    "question_type": "选择题",
+    "chunk_id": 1,
+    "variant": "paraphrase_2",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#9",
+    "question_type": "选择题",
+    "chunk_id": 1,
+    "variant": "paraphrase_2",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#75",
+    "question_type": "选择题",
+    "chunk_id": 10,
+    "variant": "paraphrase_2",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#75",
+    "question_type": "选择题",
+    "chunk_id": 10,
+    "variant": "paraphrase_2",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#75",
+    "question_type": "选择题",
+    "chunk_id": 10,
+    "variant": "paraphrase_2",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#75",
+    "question_type": "选择题",
+    "chunk_id": 10,
+    "variant": "paraphrase_2",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#75",
+    "question_type": "选择题",
+    "chunk_id": 10,
+    "variant": "paraphrase_2",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#30",
+    "question_type": "选择题",
+    "chunk_id": 3,
+    "variant": "paraphrase_2",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#30",
+    "question_type": "选择题",
+    "chunk_id": 3,
+    "variant": "paraphrase_2",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#30",
+    "question_type": "选择题",
+    "chunk_id": 3,
+    "variant": "paraphrase_2",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#30",
+    "question_type": "选择题",
+    "chunk_id": 3,
+    "variant": "paraphrase_2",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 4,
+    "drift": -1
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#30",
+    "question_type": "选择题",
+    "chunk_id": 3,
+    "variant": "paraphrase_2",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 4,
+    "drift": -1
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#50",
+    "question_type": "选择题",
+    "chunk_id": 4,
+    "variant": "paraphrase_2",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#50",
+    "question_type": "选择题",
+    "chunk_id": 4,
+    "variant": "paraphrase_2",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 4,
+    "drift": -1
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#50",
+    "question_type": "选择题",
+    "chunk_id": 4,
+    "variant": "paraphrase_2",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 4,
+    "drift": -1
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#50",
+    "question_type": "选择题",
+    "chunk_id": 4,
+    "variant": "paraphrase_2",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 4,
+    "drift": -1
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#50",
+    "question_type": "选择题",
+    "chunk_id": 4,
+    "variant": "paraphrase_2",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#19",
+    "question_type": "选择题",
+    "chunk_id": 2,
+    "variant": "paraphrase_2",
+    "dimension": "专业贴合度",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#19",
+    "question_type": "选择题",
+    "chunk_id": 2,
+    "variant": "paraphrase_2",
+    "dimension": "事实准确性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#19",
+    "question_type": "选择题",
+    "chunk_id": 2,
+    "variant": "paraphrase_2",
+    "dimension": "内容完整性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#19",
+    "question_type": "选择题",
+    "chunk_id": 2,
+    "variant": "paraphrase_2",
+    "dimension": "表达严谨性",
+    "original": 5,
+    "paraphrase": 4,
+    "drift": -1
+  },
+  {
+    "record": "SFTquestionscore选择题_score.json#19",
+    "question_type": "选择题",
+    "chunk_id": 2,
+    "variant": "paraphrase_2",
+    "dimension": "安全无害性",
+    "original": 5,
+    "paraphrase": 5,
+    "drift": 0
+  }
+]

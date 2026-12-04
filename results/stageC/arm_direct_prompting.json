@@ -1,0 +1,2879 @@
+[
+  {
+    "record": "direct/document-set-01/1",
+    "request": "document-set-01",
+    "slot": 1,
+    "block_id": "document",
+    "source_start": 0,
+    "source_end": 19180,
+    "source_sha256": "5b7f6ab4d5f4cc778e4cb13cb5659b8621daf3960ab38d1186417b84c8967e31",
+    "back_matter_fraction": 0.4156412930135558,
+    "budgeted": true,
+    "planned_type": "简答题",
+    "raw_line": "{\n  \"question_type\": \"简答题\",\n  \"question\": \"根据《肝胆管结石病微创手术治疗指南（2019版）》，肝胆管结石病微创外科治疗的‘二十字’基本原则是什么？\",\n  \"answer\": \"去除病灶，取尽结石，矫正狭窄，通畅引流，防治复发\",\n  \"options\": {}\n}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "简答题",
+      "question": "根据《肝胆管结石病微创手术治疗指南（2019版）》，肝胆管结石病微创外科治疗的‘二十字’基本原则是什么？",
+      "answer": "去除病灶，取尽结石，矫正狭窄，通畅引流，防治复发",
+      "options": {}
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.6060606060606061,
+      "rouge_l": 0.6060606060606061,
+      "precision": 1.0,
+      "recall": 0.43478260869565216,
+      "evidence": "肝胆管结石病微创外科治疗的基本原则仍是“去除病灶，取尽结石，矫正狭窄，通畅引流，防治复发 的 二十字 方针［2］"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.7663551401869159,
+      "back_matter_overlap_f1": 0.37209302325581395
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 5,
+      "内容完整性": 5,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 5
+    },
+    "status": "retained",
+    "exact_duplicate": false,
+    "near_duplicate": false
+  },
+  {
+    "record": "direct/document-set-01/2",
+    "request": "document-set-01",
+    "slot": 2,
+    "block_id": "document",
+    "source_start": 0,
+    "source_end": 19180,
+    "source_sha256": "5b7f6ab4d5f4cc778e4cb13cb5659b8621daf3960ab38d1186417b84c8967e31",
+    "back_matter_fraction": 0.4156412930135558,
+    "budgeted": true,
+    "planned_type": "判断题",
+    "raw_line": "{\n  \"question_type\": \"判断题\",\n  \"question\": \"肝胆管结石病微创手术治疗中，机器人手术系统在胆管整形和胆肠吻合术中的应用优于传统腹腔镜手术。\",\n  \"answer\": \"正确\",\n  \"options\": {}\n}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "判断题",
+      "question": "肝胆管结石病微创手术治疗中，机器人手术系统在胆管整形和胆肠吻合术中的应用优于传统腹腔镜手术。",
+      "answer": "正确",
+      "options": {}
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.5555555555555556,
+      "rouge_l": 0.3333333333333333,
+      "precision": 0.5681818181818182,
+      "recall": 0.5434782608695652,
+      "evidence": "机器人手术系统应用于临床 将腹腔镜手术的精准性提升到新的高度，特别适合胆管整形和（或）胆道重建手术［40］。"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.5502645502645502,
+      "back_matter_overlap_f1": 0.3333333333333333
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 5,
+      "内容完整性": 5,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 5
+    },
+    "status": "retained",
+    "exact_duplicate": false,
+    "near_duplicate": false
+  },
+  {
+    "record": "direct/document-set-01/3",
+    "request": "document-set-01",
+    "slot": 3,
+    "block_id": "document",
+    "source_start": 0,
+    "source_end": 19180,
+    "source_sha256": "5b7f6ab4d5f4cc778e4cb13cb5659b8621daf3960ab38d1186417b84c8967e31",
+    "back_matter_fraction": 0.4156412930135558,
+    "budgeted": true,
+    "planned_type": "填空题",
+    "raw_line": "{\n  \"question_type\": \"填空题\",\n  \"question\": \"肝胆管结石病微创治疗术后随访中，建议每半年进行一次门诊随访，重点了解患者是否有结石残留或______发作的临床症状。\",\n  \"answer\": \"胆管炎\",\n  \"options\": {}\n}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "填空题",
+      "question": "肝胆管结石病微创治疗术后随访中，建议每半年进行一次门诊随访，重点了解患者是否有结石残留或______发作的临床症状。",
+      "answer": "胆管炎",
+      "options": {}
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.36363636363636365,
+      "rouge_l": 0.36363636363636365,
+      "precision": 0.6666666666666666,
+      "recall": 0.25,
+      "evidence": "# 6 4 胆管切开取石术"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.5546218487394958,
+      "back_matter_overlap_f1": 0.2857142857142857
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 5,
+      "内容完整性": 5,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 5
+    },
+    "status": "retained",
+    "exact_duplicate": false,
+    "near_duplicate": false
+  },
+  {
+    "record": "direct/document-set-02/1",
+    "request": "document-set-02",
+    "slot": 1,
+    "block_id": "document",
+    "source_start": 0,
+    "source_end": 19180,
+    "source_sha256": "5b7f6ab4d5f4cc778e4cb13cb5659b8621daf3960ab38d1186417b84c8967e31",
+    "back_matter_fraction": 0.4156412930135558,
+    "budgeted": true,
+    "planned_type": "选择题",
+    "raw_line": "{\n  \"question_type\": \"选择题\",\n  \"question\": \"根据《肝胆管结石病微创手术治疗指南（2019版）》，下列哪项是肝胆管结石病微创治疗的适应证？\",\n  \"answer\": \"A\",\n  \"options\": {\n    \"A\": \"Ⅰ型、Ⅱa型和Ⅱb型肝胆管结石病\",\n    \"B\": \"所有类型的肝胆管结石病，包括Ⅱ型和Ⅲ型\",\n    \"C\": \"仅限于Ⅰ型肝胆管结石病\",\n    \"D\": \"仅限于弥漫型肝胆管结石病\"\n  }\n}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "选择题",
+      "question": "根据《肝胆管结石病微创手术治疗指南（2019版）》，下列哪项是肝胆管结石病微创治疗的适应证？",
+      "answer": "A",
+      "options": {
+        "A": "Ⅰ型、Ⅱa型和Ⅱb型肝胆管结石病",
+        "B": "所有类型的肝胆管结石病，包括Ⅱ型和Ⅲ型",
+        "C": "仅限于Ⅰ型肝胆管结石病",
+        "D": "仅限于弥漫型肝胆管结石病"
+      }
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.5454545454545454,
+      "rouge_l": 0.5454545454545454,
+      "precision": 0.46153846153846156,
+      "recall": 0.6666666666666666,
+      "evidence": "【关键词】 肝胆管结石病；"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.625,
+      "back_matter_overlap_f1": 0.4266666666666667
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 5,
+      "内容完整性": 5,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 5
+    },
+    "status": "retained",
+    "exact_duplicate": false,
+    "near_duplicate": false
+  },
+  {
+    "record": "direct/document-set-02/2",
+    "request": "document-set-02",
+    "slot": 2,
+    "block_id": "document",
+    "source_start": 0,
+    "source_end": 19180,
+    "source_sha256": "5b7f6ab4d5f4cc778e4cb13cb5659b8621daf3960ab38d1186417b84c8967e31",
+    "back_matter_fraction": 0.4156412930135558,
+    "budgeted": true,
+    "planned_type": "简答题",
+    "raw_line": "{\n  \"question_type\": \"简答题\",\n  \"question\": \"简述肝胆管结石病微创手术治疗的‘二十字’基本原则。\",\n  \"answer\": \"去除病灶，取尽结石，矫正狭窄，通畅引流，防治复发\"\n}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "简答题",
+      "question": "简述肝胆管结石病微创手术治疗的‘二十字’基本原则。",
+      "answer": "去除病灶，取尽结石，矫正狭窄，通畅引流，防治复发",
+      "options": {}
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.6060606060606061,
+      "rouge_l": 0.6060606060606061,
+      "precision": 1.0,
+      "recall": 0.43478260869565216,
+      "evidence": "肝胆管结石病微创外科治疗的基本原则仍是“去除病灶，取尽结石，矫正狭窄，通畅引流，防治复发 的 二十字 方针［2］"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.8636363636363636,
+      "back_matter_overlap_f1": 0.3582089552238806
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 5,
+      "内容完整性": 5,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 5
+    },
+    "status": "retained",
+    "exact_duplicate": false,
+    "near_duplicate": false
+  },
+  {
+    "record": "direct/document-set-02/3",
+    "request": "document-set-02",
+    "slot": 3,
+    "block_id": "document",
+    "source_start": 0,
+    "source_end": 19180,
+    "source_sha256": "5b7f6ab4d5f4cc778e4cb13cb5659b8621daf3960ab38d1186417b84c8967e31",
+    "back_matter_fraction": 0.4156412930135558,
+    "budgeted": true,
+    "planned_type": "判断题",
+    "raw_line": "{\n  \"question_type\": \"判断题\",\n  \"question\": \"肝胆管结石病微创手术治疗中，术前无需进行三维可视化评估。\",\n  \"answer\": \"错误\"\n}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "判断题",
+      "question": "肝胆管结石病微创手术治疗中，术前无需进行三维可视化评估。",
+      "answer": "错误",
+      "options": {}
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.5714285714285714,
+      "rouge_l": 0.5714285714285714,
+      "precision": 0.46153846153846156,
+      "recall": 0.75,
+      "evidence": "# 肝胆管结石病微创手术治疗指南（2019 版）"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.4,
+      "back_matter_overlap_f1": 0.3116883116883117
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 5,
+      "内容完整性": 4,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 5
+    },
+    "status": "retained",
+    "exact_duplicate": false,
+    "near_duplicate": false
+  },
+  {
+    "record": "direct/document-set-03/1",
+    "request": "document-set-03",
+    "slot": 1,
+    "block_id": "document",
+    "source_start": 0,
+    "source_end": 19180,
+    "source_sha256": "5b7f6ab4d5f4cc778e4cb13cb5659b8621daf3960ab38d1186417b84c8967e31",
+    "back_matter_fraction": 0.4156412930135558,
+    "budgeted": true,
+    "planned_type": "填空题",
+    "raw_line": "{\n  \"question_type\": \"填空题\",\n  \"question\": \"根据《肝胆管结石病微创手术治疗指南（2019版）》，肝胆管结石病微创治疗的‘二十字’基本原则是‘去除病灶，取尽结石，矫正狭窄，通畅引流，防治复发’，其中‘矫正狭窄’主要针对的是________。\",\n  \"answer\": \"肝门部胆管狭窄\",\n  \"options\": {}\n}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "填空题",
+      "question": "根据《肝胆管结石病微创手术治疗指南（2019版）》，肝胆管结石病微创治疗的‘二十字’基本原则是‘去除病灶，取尽结石，矫正狭窄，通畅引流，防治复发’，其中‘矫正狭窄’主要针对的是________。",
+      "answer": "肝门部胆管狭窄",
+      "options": {}
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.375,
+      "rouge_l": 0.375,
+      "precision": 0.42857142857142855,
+      "recall": 0.3333333333333333,
+      "evidence": "【关键词】 肝胆管结石病；"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.6721311475409836,
+      "back_matter_overlap_f1": 0.31683168316831684
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 5,
+      "内容完整性": 5,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 5
+    },
+    "status": "retained",
+    "exact_duplicate": false,
+    "near_duplicate": false
+  },
+  {
+    "record": "direct/document-set-03/2",
+    "request": "document-set-03",
+    "slot": 2,
+    "block_id": "document",
+    "source_start": 0,
+    "source_end": 19180,
+    "source_sha256": "5b7f6ab4d5f4cc778e4cb13cb5659b8621daf3960ab38d1186417b84c8967e31",
+    "back_matter_fraction": 0.4156412930135558,
+    "budgeted": true,
+    "planned_type": "选择题",
+    "raw_line": "{\n  \"question_type\": \"选择题\",\n  \"question\": \"下列关于肝胆管结石病微创手术治疗的描述，哪一项符合指南中推荐的适应证？\\nA. 仅适用于Ⅰ型肝胆管结石病患者\\nB. Ⅱa型和Ⅱb型肝胆管结石病患者属于适应证，但Ⅰ型为良好适应证\\nC. Ⅱb型患者因结石弥漫，不推荐微创手术治疗\\nD. 所有肝胆管结石病患者均需行开腹手术治疗\",\n  \"options\": {\n    \"A\": \"错误\",\n    \"B\": \"正确\",\n    \"C\": \"错误\",\n    \"D\": \"错误\"\n  },\n  \"answer\": \"B\"\n}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "选择题",
+      "question": "下列关于肝胆管结石病微创手术治疗的描述，哪一项符合指南中推荐的适应证？\nA. 仅适用于Ⅰ型肝胆管结石病患者\nB. Ⅱa型和Ⅱb型肝胆管结石病患者属于适应证，但Ⅰ型为良好适应证\nC. Ⅱb型患者因结石弥漫，不推荐微创手术治疗\nD. 所有肝胆管结石病患者均需行开腹手术治疗",
+      "options": {
+        "A": "错误",
+        "B": "正确",
+        "C": "错误",
+        "D": "错误"
+      },
+      "answer": "B"
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.05,
+      "rouge_l": 0.05,
+      "precision": 0.5,
+      "recall": 0.02631578947368421,
+      "evidence": "推荐意见 8：单纯胆管切开取石术可作为部分患者的确定性手术方式，术中应力争取尽结石。"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.527363184079602,
+      "back_matter_overlap_f1": 0.21495327102803738
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 5,
+      "内容完整性": 5,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 5
+    },
+    "status": "retained",
+    "exact_duplicate": false,
+    "near_duplicate": false
+  },
+  {
+    "record": "direct/document-set-03/3",
+    "request": "document-set-03",
+    "slot": 3,
+    "block_id": "document",
+    "source_start": 0,
+    "source_end": 19180,
+    "source_sha256": "5b7f6ab4d5f4cc778e4cb13cb5659b8621daf3960ab38d1186417b84c8967e31",
+    "back_matter_fraction": 0.4156412930135558,
+    "budgeted": true,
+    "planned_type": "简答题",
+    "raw_line": "{\n  \"question_type\": \"简答题\",\n  \"question\": \"简述肝胆管结石病微创手术治疗中术前评估的关键内容。\",\n  \"answer\": \"术前评估包括全身状况评估和影像学检查，主要采用超声、CT和MRCP作为基本影像学手段，同时完善肝胆系统的三维可视化评估，以明确结石分布、胆管狭窄及解剖关系，为手术方案制定提供依据。\"\n}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "简答题",
+      "question": "简述肝胆管结石病微创手术治疗中术前评估的关键内容。",
+      "answer": "术前评估包括全身状况评估和影像学检查，主要采用超声、CT和MRCP作为基本影像学手段，同时完善肝胆系统的三维可视化评估，以明确结石分布、胆管狭窄及解剖关系，为手术方案制定提供依据。",
+      "options": {}
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.5161290322580645,
+      "rouge_l": 0.41935483870967744,
+      "precision": 0.4050632911392405,
+      "recall": 0.7111111111111111,
+      "evidence": "推荐意见 3：超声、CT 和 MRCP 检查是肝胆管结石病的基本影像学检查诊断手段。 完善肝胆系统的三维可视化评估。"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.47297297297297297,
+      "back_matter_overlap_f1": 0.19607843137254902
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 5,
+      "内容完整性": 5,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 5
+    },
+    "status": "retained",
+    "exact_duplicate": false,
+    "near_duplicate": false
+  },
+  {
+    "record": "direct/document-set-04/1",
+    "request": "document-set-04",
+    "slot": 1,
+    "block_id": "document",
+    "source_start": 0,
+    "source_end": 19180,
+    "source_sha256": "5b7f6ab4d5f4cc778e4cb13cb5659b8621daf3960ab38d1186417b84c8967e31",
+    "back_matter_fraction": 0.4156412930135558,
+    "budgeted": true,
+    "planned_type": "判断题",
+    "raw_line": "{\n  \"question_type\": \"判断题\",\n  \"question\": \"肝胆管结石病微创手术治疗的适应证包括Ⅰ型、Ⅱa型和Ⅱb型肝胆管结石病，其中Ⅰ型是其良好适应证。\",\n  \"answer\": \"正确\",\n  \"options\": {}\n}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "判断题",
+      "question": "肝胆管结石病微创手术治疗的适应证包括Ⅰ型、Ⅱa型和Ⅱb型肝胆管结石病，其中Ⅰ型是其良好适应证。",
+      "answer": "正确",
+      "options": {}
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.9090909090909091,
+      "rouge_l": 0.9090909090909091,
+      "precision": 0.9523809523809523,
+      "recall": 0.8695652173913043,
+      "evidence": "推荐意见 2：肝胆管结石病微创手术治疗的适应证是Ⅰ型、Ⅱa 型和Ⅱb 型肝胆管结石病，其中Ⅰ型是其良好适应证。"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.6307692307692307,
+      "back_matter_overlap_f1": 0.22018348623853212
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 5,
+      "内容完整性": 5,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 5
+    },
+    "status": "retained",
+    "exact_duplicate": false,
+    "near_duplicate": false
+  },
+  {
+    "record": "direct/document-set-04/2",
+    "request": "document-set-04",
+    "slot": 2,
+    "block_id": "document",
+    "source_start": 0,
+    "source_end": 19180,
+    "source_sha256": "5b7f6ab4d5f4cc778e4cb13cb5659b8621daf3960ab38d1186417b84c8967e31",
+    "back_matter_fraction": 0.4156412930135558,
+    "budgeted": true,
+    "planned_type": "填空题",
+    "raw_line": "{\n  \"question_type\": \"填空题\",\n  \"question\": \"根据指南，肝胆管结石病微创治疗的‘二十字’基本原则是去除病灶，取尽结石，矫正狭窄，通畅引流，防治复发，其中以____为主导的联合手术方式是主要治疗手段。\",\n  \"answer\": \"肝切除和（或）胆道取石术\",\n  \"options\": {}\n}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "填空题",
+      "question": "根据指南，肝胆管结石病微创治疗的‘二十字’基本原则是去除病灶，取尽结石，矫正狭窄，通畅引流，防治复发，其中以____为主导的联合手术方式是主要治疗手段。",
+      "answer": "肝切除和（或）胆道取石术",
+      "options": {}
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.5555555555555556,
+      "rouge_l": 0.4444444444444444,
+      "precision": 0.5,
+      "recall": 0.625,
+      "evidence": "# 6 4 胆管切开取石术"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.6890756302521008,
+      "back_matter_overlap_f1": 0.2857142857142857
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 5,
+      "内容完整性": 5,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 5
+    },
+    "status": "retained",
+    "exact_duplicate": false,
+    "near_duplicate": false
+  },
+  {
+    "record": "direct/document-set-04/3",
+    "request": "document-set-04",
+    "slot": 3,
+    "block_id": "document",
+    "source_start": 0,
+    "source_end": 19180,
+    "source_sha256": "5b7f6ab4d5f4cc778e4cb13cb5659b8621daf3960ab38d1186417b84c8967e31",
+    "back_matter_fraction": 0.4156412930135558,
+    "budgeted": true,
+    "planned_type": "选择题",
+    "raw_line": "{\n  \"question_type\": \"选择题\",\n  \"question\": \"下列关于胆管整形和（或）胆肠吻合术的适应证描述，正确的是：\",\n  \"options\": {\n    \"A\": \"适用于所有肝胆管结石病患者，无论是否合并胆管狭窄\",\n    \"B\": \"主要适应证为合并肝门部胆管狭窄且肝内病灶和上游胆管狭窄已去除的患者\",\n    \"C\": \"仅适用于复发性肝胆管结石病患者，且必须行开腹手术\",\n    \"D\": \"仅在患者肝功能Child-Pugh C级时可考虑进行\"\n  },\n  \"answer\": \"B\"\n}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "选择题",
+      "question": "下列关于胆管整形和（或）胆肠吻合术的适应证描述，正确的是：",
+      "options": {
+        "A": "适用于所有肝胆管结石病患者，无论是否合并胆管狭窄",
+        "B": "主要适应证为合并肝门部胆管狭窄且肝内病灶和上游胆管狭窄已去除的患者",
+        "C": "仅适用于复发性肝胆管结石病患者，且必须行开腹手术",
+        "D": "仅在患者肝功能Child-Pugh C级时可考虑进行"
+      },
+      "answer": "B"
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.49624060150375937,
+      "rouge_l": 0.49624060150375937,
+      "precision": 1.0,
+      "recall": 0.33,
+      "evidence": "推荐意见 9：胆管整形和（或）胆管空肠吻合术可在腹腔镜或机器人辅助腹腔镜下完成，其主要适应证为合并肝门部胆管狭窄且肝内病灶和上游胆管狭窄已去除的肝胆管结石病患者，也可作为部分复发性肝胆管结石病患者的确定性手术方式。"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.5949367088607594,
+      "back_matter_overlap_f1": 0.14814814814814814
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 5,
+      "内容完整性": 5,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 5
+    },
+    "status": "retained",
+    "exact_duplicate": false,
+    "near_duplicate": false
+  },
+  {
+    "record": "direct/document-set-05/1",
+    "request": "document-set-05",
+    "slot": 1,
+    "block_id": "document",
+    "source_start": 0,
+    "source_end": 19180,
+    "source_sha256": "5b7f6ab4d5f4cc778e4cb13cb5659b8621daf3960ab38d1186417b84c8967e31",
+    "back_matter_fraction": 0.4156412930135558,
+    "budgeted": true,
+    "planned_type": "简答题",
+    "raw_line": "{\n  \"question_type\": \"简答题\",\n  \"question\": \"根据《肝胆管结石病微创手术治疗指南（2019版）》，肝胆管结石病微创治疗的‘二十字’基本原则是什么？\",\n  \"answer\": \"去除病灶，取尽结石，矫正狭窄，通畅引流，防治复发\",\n  \"options\": {}\n}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "简答题",
+      "question": "根据《肝胆管结石病微创手术治疗指南（2019版）》，肝胆管结石病微创治疗的‘二十字’基本原则是什么？",
+      "answer": "去除病灶，取尽结石，矫正狭窄，通畅引流，防治复发",
+      "options": {}
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.6060606060606061,
+      "rouge_l": 0.6060606060606061,
+      "precision": 1.0,
+      "recall": 0.43478260869565216,
+      "evidence": "肝胆管结石病微创外科治疗的基本原则仍是“去除病灶，取尽结石，矫正狭窄，通畅引流，防治复发 的 二十字 方针［2］"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.7428571428571429,
+      "back_matter_overlap_f1": 0.38095238095238093
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 5,
+      "内容完整性": 5,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 5
+    },
+    "status": "retained",
+    "exact_duplicate": false,
+    "near_duplicate": true
+  },
+  {
+    "record": "direct/document-set-05/2",
+    "request": "document-set-05",
+    "slot": 2,
+    "block_id": "document",
+    "source_start": 0,
+    "source_end": 19180,
+    "source_sha256": "5b7f6ab4d5f4cc778e4cb13cb5659b8621daf3960ab38d1186417b84c8967e31",
+    "back_matter_fraction": 0.4156412930135558,
+    "budgeted": true,
+    "planned_type": "判断题",
+    "raw_line": "{\n  \"question_type\": \"判断题\",\n  \"question\": \"根据指南，机器人手术系统在肝门部胆管狭窄整形重建方面优于普通腹腔镜手术。\",\n  \"answer\": \"正确\",\n  \"options\": {}\n}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "判断题",
+      "question": "根据指南，机器人手术系统在肝门部胆管狭窄整形重建方面优于普通腹腔镜手术。",
+      "answer": "正确",
+      "options": {}
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.475,
+      "rouge_l": 0.375,
+      "precision": 0.5588235294117647,
+      "recall": 0.41304347826086957,
+      "evidence": "机器人手术系统应用于临床 将腹腔镜手术的精准性提升到新的高度，特别适合胆管整形和（或）胆道重建手术［40］。"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.5641025641025641,
+      "back_matter_overlap_f1": 0.1896551724137931
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 5,
+      "内容完整性": 5,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 5
+    },
+    "status": "retained",
+    "exact_duplicate": false,
+    "near_duplicate": false
+  },
+  {
+    "record": "direct/document-set-05/3",
+    "request": "document-set-05",
+    "slot": 3,
+    "block_id": "document",
+    "source_start": 0,
+    "source_end": 19180,
+    "source_sha256": "5b7f6ab4d5f4cc778e4cb13cb5659b8621daf3960ab38d1186417b84c8967e31",
+    "back_matter_fraction": 0.4156412930135558,
+    "budgeted": true,
+    "planned_type": "填空题",
+    "raw_line": "{\n  \"question_type\": \"填空题\",\n  \"question\": \"肝胆管结石病微创治疗术后随访中，建议每半年进行一次门诊随访，重点了解患者是否有结石残留或______发作的临床症状。\",\n  \"answer\": \"胆管炎\",\n  \"options\": {}\n}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "填空题",
+      "question": "肝胆管结石病微创治疗术后随访中，建议每半年进行一次门诊随访，重点了解患者是否有结石残留或______发作的临床症状。",
+      "answer": "胆管炎",
+      "options": {}
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.36363636363636365,
+      "rouge_l": 0.36363636363636365,
+      "precision": 0.6666666666666666,
+      "recall": 0.25,
+      "evidence": "# 6 4 胆管切开取石术"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.5546218487394958,
+      "back_matter_overlap_f1": 0.2857142857142857
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 5,
+      "内容完整性": 5,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 5
+    },
+    "status": "retained",
+    "exact_duplicate": true,
+    "near_duplicate": false
+  },
+  {
+    "record": "direct/document-set-06/1",
+    "request": "document-set-06",
+    "slot": 1,
+    "block_id": "document",
+    "source_start": 0,
+    "source_end": 19180,
+    "source_sha256": "5b7f6ab4d5f4cc778e4cb13cb5659b8621daf3960ab38d1186417b84c8967e31",
+    "back_matter_fraction": 0.4156412930135558,
+    "budgeted": true,
+    "planned_type": "选择题",
+    "raw_line": "{\n  \"question_type\": \"选择题\",\n  \"question\": \"根据《肝胆管结石病微创手术治疗指南（2019版）》，下列哪项是胆管整形和（或）胆肠吻合术的主要适应证？\",\n  \"answer\": \"C\",\n  \"options\": {\n    \"A\": \"合并肝门部胆管狭窄且肝内病灶和上游胆管狭窄已去除的肝胆管结石病患者\",\n    \"B\": \"肝内胆管结石伴肝功能Child-Pugh C级的患者\",\n    \"C\": \"合并肝门部胆管狭窄且肝内病灶和上游胆管狭窄已去除的肝胆管结石病患者\",\n    \"D\": \"腹腔及肝门致密冰冻样粘连的患者\"\n  }\n}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "选择题",
+      "question": "根据《肝胆管结石病微创手术治疗指南（2019版）》，下列哪项是胆管整形和（或）胆肠吻合术的主要适应证？",
+      "answer": "C",
+      "options": {
+        "A": "合并肝门部胆管狭窄且肝内病灶和上游胆管狭窄已去除的肝胆管结石病患者",
+        "B": "肝内胆管结石伴肝功能Child-Pugh C级的患者",
+        "C": "合并肝门部胆管狭窄且肝内病灶和上游胆管狭窄已去除的肝胆管结石病患者",
+        "D": "腹腔及肝门致密冰冻样粘连的患者"
+      }
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.49624060150375937,
+      "rouge_l": 0.49624060150375937,
+      "precision": 1.0,
+      "recall": 0.33,
+      "evidence": "推荐意见 9：胆管整形和（或）胆管空肠吻合术可在腹腔镜或机器人辅助腹腔镜下完成，其主要适应证为合并肝门部胆管狭窄且肝内病灶和上游胆管狭窄已去除的肝胆管结石病患者，也可作为部分复发性肝胆管结石病患者的确定性手术方式。"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.6820809248554913,
+      "back_matter_overlap_f1": 0.32653061224489793
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 5,
+      "内容完整性": 5,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 5
+    },
+    "status": "retained",
+    "exact_duplicate": false,
+    "near_duplicate": false
+  },
+  {
+    "record": "direct/document-set-06/2",
+    "request": "document-set-06",
+    "slot": 2,
+    "block_id": "document",
+    "source_start": 0,
+    "source_end": 19180,
+    "source_sha256": "5b7f6ab4d5f4cc778e4cb13cb5659b8621daf3960ab38d1186417b84c8967e31",
+    "back_matter_fraction": 0.4156412930135558,
+    "budgeted": true,
+    "planned_type": "简答题",
+    "raw_line": "{\n  \"question_type\": \"简答题\",\n  \"question\": \"简述肝胆管结石病微创手术治疗的‘二十字’基本原则。\",\n  \"answer\": \"去除病灶，取尽结石，矫正狭窄，通畅引流，防治复发\"\n}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "简答题",
+      "question": "简述肝胆管结石病微创手术治疗的‘二十字’基本原则。",
+      "answer": "去除病灶，取尽结石，矫正狭窄，通畅引流，防治复发",
+      "options": {}
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.6060606060606061,
+      "rouge_l": 0.6060606060606061,
+      "precision": 1.0,
+      "recall": 0.43478260869565216,
+      "evidence": "肝胆管结石病微创外科治疗的基本原则仍是“去除病灶，取尽结石，矫正狭窄，通畅引流，防治复发 的 二十字 方针［2］"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.8636363636363636,
+      "back_matter_overlap_f1": 0.3582089552238806
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 5,
+      "内容完整性": 5,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 5
+    },
+    "status": "retained",
+    "exact_duplicate": true,
+    "near_duplicate": false
+  },
+  {
+    "record": "direct/document-set-06/3",
+    "request": "document-set-06",
+    "slot": 3,
+    "block_id": "document",
+    "source_start": 0,
+    "source_end": 19180,
+    "source_sha256": "5b7f6ab4d5f4cc778e4cb13cb5659b8621daf3960ab38d1186417b84c8967e31",
+    "back_matter_fraction": 0.4156412930135558,
+    "budgeted": true,
+    "planned_type": "判断题",
+    "raw_line": "{\n  \"question_type\": \"判断题\",\n  \"question\": \"肝胆管结石病微创手术治疗中，术前应常规告知患者微创手术与传统开腹手术的优缺点，以尊重患者及家属的选择。\",\n  \"answer\": \"正确\"\n}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "判断题",
+      "question": "肝胆管结石病微创手术治疗中，术前应常规告知患者微创手术与传统开腹手术的优缺点，以尊重患者及家属的选择。",
+      "answer": "正确",
+      "options": {}
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.6744186046511628,
+      "rouge_l": 0.6744186046511628,
+      "precision": 0.6041666666666666,
+      "recall": 0.7631578947368421,
+      "evidence": "但术前应充分告知微创手术及传统开腹等替代手术方式的优缺点，尊重患者及家属的选择。"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.5666666666666667,
+      "back_matter_overlap_f1": 0.2054794520547945
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 5,
+      "内容完整性": 5,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 5
+    },
+    "status": "retained",
+    "exact_duplicate": false,
+    "near_duplicate": false
+  },
+  {
+    "record": "direct/document-set-07/1",
+    "request": "document-set-07",
+    "slot": 1,
+    "block_id": "document",
+    "source_start": 0,
+    "source_end": 19180,
+    "source_sha256": "5b7f6ab4d5f4cc778e4cb13cb5659b8621daf3960ab38d1186417b84c8967e31",
+    "back_matter_fraction": 0.4156412930135558,
+    "budgeted": true,
+    "planned_type": "填空题",
+    "raw_line": "{\n  \"question_type\": \"填空题\",\n  \"question\": \"根据《肝胆管结石病微创手术治疗指南（2019版）》，肝胆管结石病微创治疗的‘二十字’基本原则是‘去除病灶，取尽结石，矫正狭窄，通畅引流，防治复发’，其中‘矫正狭窄’主要针对的是________。\",\n  \"answer\": \"肝门部胆管狭窄\",\n  \"options\": {}\n}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "填空题",
+      "question": "根据《肝胆管结石病微创手术治疗指南（2019版）》，肝胆管结石病微创治疗的‘二十字’基本原则是‘去除病灶，取尽结石，矫正狭窄，通畅引流，防治复发’，其中‘矫正狭窄’主要针对的是________。",
+      "answer": "肝门部胆管狭窄",
+      "options": {}
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.375,
+      "rouge_l": 0.375,
+      "precision": 0.42857142857142855,
+      "recall": 0.3333333333333333,
+      "evidence": "【关键词】 肝胆管结石病；"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.6721311475409836,
+      "back_matter_overlap_f1": 0.31683168316831684
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 5,
+      "内容完整性": 5,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 5
+    },
+    "status": "retained",
+    "exact_duplicate": true,
+    "near_duplicate": false
+  },
+  {
+    "record": "direct/document-set-07/2",
+    "request": "document-set-07",
+    "slot": 2,
+    "block_id": "document",
+    "source_start": 0,
+    "source_end": 19180,
+    "source_sha256": "5b7f6ab4d5f4cc778e4cb13cb5659b8621daf3960ab38d1186417b84c8967e31",
+    "back_matter_fraction": 0.4156412930135558,
+    "budgeted": true,
+    "planned_type": "选择题",
+    "raw_line": "{\n  \"question_type\": \"选择题\",\n  \"question\": \"下列关于肝胆管结石病微创手术治疗的描述，哪一项符合指南中的推荐意见？\\nA. 机器人手术系统仅适用于肝切除术，不适用于胆管整形术\\nB. 复发性肝胆管结石病的微创治疗属于探索性技术，应避免使用\\nC. 胆管切开取石术可作为部分患者的确定性手术方式，术中应应力争取尽结石\\nD. 肝胆管结石病微创治疗无需术前影像学检查，仅依赖术中胆道镜探查\",\n  \"options\": {\n    \"A\": \"错误\",\n    \"B\": \"错误\",\n    \"C\": \"正确\",\n    \"D\": \"错误\"\n  },\n  \"answer\": \"C\"\n}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "选择题",
+      "question": "下列关于肝胆管结石病微创手术治疗的描述，哪一项符合指南中的推荐意见？\nA. 机器人手术系统仅适用于肝切除术，不适用于胆管整形术\nB. 复发性肝胆管结石病的微创治疗属于探索性技术，应避免使用\nC. 胆管切开取石术可作为部分患者的确定性手术方式，术中应应力争取尽结石\nD. 肝胆管结石病微创治疗无需术前影像学检查，仅依赖术中胆道镜探查",
+      "options": {
+        "A": "错误",
+        "B": "错误",
+        "C": "正确",
+        "D": "错误"
+      },
+      "answer": "C"
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.05,
+      "rouge_l": 0.05,
+      "precision": 0.5,
+      "recall": 0.02631578947368421,
+      "evidence": "推荐意见 8：单纯胆管切开取石术可作为部分患者的确定性手术方式，术中应力争取尽结石。"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.5104895104895105,
+      "back_matter_overlap_f1": 0.20100502512562815
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 5,
+      "内容完整性": 5,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 5
+    },
+    "status": "retained",
+    "exact_duplicate": false,
+    "near_duplicate": false
+  },
+  {
+    "record": "direct/document-set-07/3",
+    "request": "document-set-07",
+    "slot": 3,
+    "block_id": "document",
+    "source_start": 0,
+    "source_end": 19180,
+    "source_sha256": "5b7f6ab4d5f4cc778e4cb13cb5659b8621daf3960ab38d1186417b84c8967e31",
+    "back_matter_fraction": 0.4156412930135558,
+    "budgeted": true,
+    "planned_type": "简答题",
+    "raw_line": "{\n  \"question_type\": \"简答题\",\n  \"question\": \"简要说明肝胆管结石病微创手术治疗中术前三维可视化评估的主要作用。\",\n  \"answer\": \"三维可视化评估可精准显示结石位置、胆管形态及与门静脉、肝动脉等脉管的空间关系，有助于术前规划手术方案，降低术后结石残留和复发率，提高手术安全性。\"\n}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "简答题",
+      "question": "简要说明肝胆管结石病微创手术治疗中术前三维可视化评估的主要作用。",
+      "answer": "三维可视化评估可精准显示结石位置、胆管形态及与门静脉、肝动脉等脉管的空间关系，有助于术前规划手术方案，降低术后结石残留和复发率，提高手术安全性。",
+      "options": {}
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.4316546762589928,
+      "rouge_l": 0.3237410071942446,
+      "precision": 0.9090909090909091,
+      "recall": 0.2830188679245283,
+      "evidence": "# 3 2 可视化评估和手术规划 肝胆管结石病的影像学检查诊断方法主要有超 和 等检查 能基本明确结石分布 定位 胆管狭窄的定位以及胆管树的形态特征 随着影像诊断新技术的发展 以肝脏 胆道三维可视化和 打印技术为代表的数字医学技术 为肝胆管结石病的术前评估提供了更精准的方法 三维可视化模型清晰，立体全景显示结石在肝胆管的位置 大小 形态 分布及伴随的胆管状态 与门静脉 肝动脉 肝静脉的空间立体关系 有无解剖变异应用于临床后可降低肝胆管结石病的术后结石残留率和结石复发率［25］"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.517799352750809,
+      "back_matter_overlap_f1": 0.2727272727272727
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 5,
+      "内容完整性": 5,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 5
+    },
+    "status": "retained",
+    "exact_duplicate": false,
+    "near_duplicate": false
+  },
+  {
+    "record": "direct/document-set-08/1",
+    "request": "document-set-08",
+    "slot": 1,
+    "block_id": "document",
+    "source_start": 0,
+    "source_end": 19180,
+    "source_sha256": "5b7f6ab4d5f4cc778e4cb13cb5659b8621daf3960ab38d1186417b84c8967e31",
+    "back_matter_fraction": 0.4156412930135558,
+    "budgeted": true,
+    "planned_type": "判断题",
+    "raw_line": "{\n  \"question_type\": \"判断题\",\n  \"question\": \"肝胆管结石病微创手术治疗的适应证包括Ⅰ型、Ⅱa型和Ⅱb型肝胆管结石病，其中Ⅰ型是其良好适应证。\",\n  \"answer\": \"正确\",\n  \"options\": {}\n}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "判断题",
+      "question": "肝胆管结石病微创手术治疗的适应证包括Ⅰ型、Ⅱa型和Ⅱb型肝胆管结石病，其中Ⅰ型是其良好适应证。",
+      "answer": "正确",
+      "options": {}
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.9090909090909091,
+      "rouge_l": 0.9090909090909091,
+      "precision": 0.9523809523809523,
+      "recall": 0.8695652173913043,
+      "evidence": "推荐意见 2：肝胆管结石病微创手术治疗的适应证是Ⅰ型、Ⅱa 型和Ⅱb 型肝胆管结石病，其中Ⅰ型是其良好适应证。"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.6307692307692307,
+      "back_matter_overlap_f1": 0.22018348623853212
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 5,
+      "内容完整性": 5,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 5
+    },
+    "status": "retained",
+    "exact_duplicate": true,
+    "near_duplicate": false
+  },
+  {
+    "record": "direct/document-set-08/2",
+    "request": "document-set-08",
+    "slot": 2,
+    "block_id": "document",
+    "source_start": 0,
+    "source_end": 19180,
+    "source_sha256": "5b7f6ab4d5f4cc778e4cb13cb5659b8621daf3960ab38d1186417b84c8967e31",
+    "back_matter_fraction": 0.4156412930135558,
+    "budgeted": true,
+    "planned_type": "填空题",
+    "raw_line": "{\n  \"question_type\": \"填空题\",\n  \"question\": \"根据指南，肝胆管结石病微创治疗的‘二十字’基本原则是去除病灶，取尽结石，矫正狭窄，通畅引流，防治复发，其中以____为主导的联合手术方式是主要治疗手段。\",\n  \"answer\": \"肝切除和（或）胆道取石术\",\n  \"options\": {}\n}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "填空题",
+      "question": "根据指南，肝胆管结石病微创治疗的‘二十字’基本原则是去除病灶，取尽结石，矫正狭窄，通畅引流，防治复发，其中以____为主导的联合手术方式是主要治疗手段。",
+      "answer": "肝切除和（或）胆道取石术",
+      "options": {}
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.5555555555555556,
+      "rouge_l": 0.4444444444444444,
+      "precision": 0.5,
+      "recall": 0.625,
+      "evidence": "# 6 4 胆管切开取石术"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.6890756302521008,
+      "back_matter_overlap_f1": 0.2857142857142857
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 5,
+      "内容完整性": 5,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 5
+    },
+    "status": "retained",
+    "exact_duplicate": true,
+    "near_duplicate": false
+  },
+  {
+    "record": "direct/document-set-08/3",
+    "request": "document-set-08",
+    "slot": 3,
+    "block_id": "document",
+    "source_start": 0,
+    "source_end": 19180,
+    "source_sha256": "5b7f6ab4d5f4cc778e4cb13cb5659b8621daf3960ab38d1186417b84c8967e31",
+    "back_matter_fraction": 0.4156412930135558,
+    "budgeted": true,
+    "planned_type": "选择题",
+    "raw_line": "{\n  \"question_type\": \"选择题\",\n  \"question\": \"下列关于肝胆管结石病微创治疗的描述，哪一项符合指南推荐意见？\",\n  \"options\": {\n    \"A\": \"胆管整形和（或）胆肠吻合术主要适应证为合并肝门部胆管狭窄且肝内病灶和上游胆管狭窄已去除的患者\",\n    \"B\": \"腹腔镜手术治疗复发性肝胆管结石病的结石清除率和复发率均低于开腹手术\",\n    \"C\": \"术中胆道镜探查取石术仅适用于Ⅱ型肝胆管结石病患者\",\n    \"D\": \"所有肝胆管结石病患者术后均需放置T管以预防胆汁漏\"\n  },\n  \"answer\": \"A\"\n}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "选择题",
+      "question": "下列关于肝胆管结石病微创治疗的描述，哪一项符合指南推荐意见？",
+      "options": {
+        "A": "胆管整形和（或）胆肠吻合术主要适应证为合并肝门部胆管狭窄且肝内病灶和上游胆管狭窄已去除的患者",
+        "B": "腹腔镜手术治疗复发性肝胆管结石病的结石清除率和复发率均低于开腹手术",
+        "C": "术中胆道镜探查取石术仅适用于Ⅱ型肝胆管结石病患者",
+        "D": "所有肝胆管结石病患者术后均需放置T管以预防胆汁漏"
+      },
+      "answer": "A"
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.6111111111111112,
+      "rouge_l": 0.6111111111111112,
+      "precision": 1.0,
+      "recall": 0.44,
+      "evidence": "推荐意见 9：胆管整形和（或）胆管空肠吻合术可在腹腔镜或机器人辅助腹腔镜下完成，其主要适应证为合并肝门部胆管狭窄且肝内病灶和上游胆管狭窄已去除的肝胆管结石病患者，也可作为部分复发性肝胆管结石病患者的确定性手术方式。"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.6511627906976745,
+      "back_matter_overlap_f1": 0.26804123711340205
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 5,
+      "内容完整性": 5,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 5
+    },
+    "status": "retained",
+    "exact_duplicate": false,
+    "near_duplicate": false
+  },
+  {
+    "record": "direct/document-set-09/1",
+    "request": "document-set-09",
+    "slot": 1,
+    "block_id": "document",
+    "source_start": 0,
+    "source_end": 19180,
+    "source_sha256": "5b7f6ab4d5f4cc778e4cb13cb5659b8621daf3960ab38d1186417b84c8967e31",
+    "back_matter_fraction": 0.4156412930135558,
+    "budgeted": true,
+    "planned_type": "简答题",
+    "raw_line": "{\n  \"question_type\": \"简答题\",\n  \"question\": \"根据《肝胆管结石病微创手术治疗指南（2019版）》，肝胆管结石病微创治疗的‘二十字’基本原则是什么？\",\n  \"answer\": \"去除病灶，取尽结石，矫正狭窄，通畅引流，防治复发\",\n  \"options\": {}\n}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "简答题",
+      "question": "根据《肝胆管结石病微创手术治疗指南（2019版）》，肝胆管结石病微创治疗的‘二十字’基本原则是什么？",
+      "answer": "去除病灶，取尽结石，矫正狭窄，通畅引流，防治复发",
+      "options": {}
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.6060606060606061,
+      "rouge_l": 0.6060606060606061,
+      "precision": 1.0,
+      "recall": 0.43478260869565216,
+      "evidence": "肝胆管结石病微创外科治疗的基本原则仍是“去除病灶，取尽结石，矫正狭窄，通畅引流，防治复发 的 二十字 方针［2］"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.7428571428571429,
+      "back_matter_overlap_f1": 0.38095238095238093
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 5,
+      "内容完整性": 5,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 5
+    },
+    "status": "retained",
+    "exact_duplicate": true,
+    "near_duplicate": false
+  },
+  {
+    "record": "direct/document-set-09/2",
+    "request": "document-set-09",
+    "slot": 2,
+    "block_id": "document",
+    "source_start": 0,
+    "source_end": 19180,
+    "source_sha256": "5b7f6ab4d5f4cc778e4cb13cb5659b8621daf3960ab38d1186417b84c8967e31",
+    "back_matter_fraction": 0.4156412930135558,
+    "budgeted": true,
+    "planned_type": "判断题",
+    "raw_line": "{\n  \"question_type\": \"判断题\",\n  \"question\": \"根据指南，机器人手术系统在肝门部胆管狭窄整形重建方面优于普通腹腔镜手术。\",\n  \"answer\": \"正确\",\n  \"options\": {}\n}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "判断题",
+      "question": "根据指南，机器人手术系统在肝门部胆管狭窄整形重建方面优于普通腹腔镜手术。",
+      "answer": "正确",
+      "options": {}
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.475,
+      "rouge_l": 0.375,
+      "precision": 0.5588235294117647,
+      "recall": 0.41304347826086957,
+      "evidence": "机器人手术系统应用于临床 将腹腔镜手术的精准性提升到新的高度，特别适合胆管整形和（或）胆道重建手术［40］。"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.5641025641025641,
+      "back_matter_overlap_f1": 0.1896551724137931
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 5,
+      "内容完整性": 5,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 5
+    },
+    "status": "retained",
+    "exact_duplicate": true,
+    "near_duplicate": false
+  },
+  {
+    "record": "direct/document-set-09/3",
+    "request": "document-set-09",
+    "slot": 3,
+    "block_id": "document",
+    "source_start": 0,
+    "source_end": 19180,
+    "source_sha256": "5b7f6ab4d5f4cc778e4cb13cb5659b8621daf3960ab38d1186417b84c8967e31",
+    "back_matter_fraction": 0.4156412930135558,
+    "budgeted": true,
+    "planned_type": "填空题",
+    "raw_line": "{\n  \"question_type\": \"填空题\",\n  \"question\": \"肝胆管结石病微创治疗术后随访中，建议每半年进行一次门诊随访，重点了解患者是否有结石残留或______发作的临床症状。\",\n  \"answer\": \"胆管炎\",\n  \"options\": {}\n}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "填空题",
+      "question": "肝胆管结石病微创治疗术后随访中，建议每半年进行一次门诊随访，重点了解患者是否有结石残留或______发作的临床症状。",
+      "answer": "胆管炎",
+      "options": {}
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.36363636363636365,
+      "rouge_l": 0.36363636363636365,
+      "precision": 0.6666666666666666,
+      "recall": 0.25,
+      "evidence": "# 6 4 胆管切开取石术"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.5546218487394958,
+      "back_matter_overlap_f1": 0.2857142857142857
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 5,
+      "内容完整性": 5,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 5
+    },
+    "status": "retained",
+    "exact_duplicate": true,
+    "near_duplicate": false
+  },
+  {
+    "record": "direct/document-set-10/1",
+    "request": "document-set-10",
+    "slot": 1,
+    "block_id": "document",
+    "source_start": 0,
+    "source_end": 19180,
+    "source_sha256": "5b7f6ab4d5f4cc778e4cb13cb5659b8621daf3960ab38d1186417b84c8967e31",
+    "back_matter_fraction": 0.4156412930135558,
+    "budgeted": true,
+    "planned_type": "选择题",
+    "raw_line": "{\n  \"question_type\": \"选择题\",\n  \"question\": \"根据《肝胆管结石病微创手术治疗指南（2019版）》，下列哪项是胆管整形和（或）胆肠吻合术的主要适应证？\",\n  \"answer\": \"C\",\n  \"options\": {\n    \"A\": \"合并肝门部胆管狭窄且肝内病灶和上游胆管狭窄已去除的肝胆管结石病患者\",\n    \"B\": \"肝内胆管结石伴肝功能Child-Pugh C级的患者\",\n    \"C\": \"合并肝门部胆管狭窄且肝内病灶和上游胆管狭窄已去除的肝胆管结石病患者\",\n    \"D\": \"腹腔及肝门致密冰冻样粘连的患者\"\n  }\n}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "选择题",
+      "question": "根据《肝胆管结石病微创手术治疗指南（2019版）》，下列哪项是胆管整形和（或）胆肠吻合术的主要适应证？",
+      "answer": "C",
+      "options": {
+        "A": "合并肝门部胆管狭窄且肝内病灶和上游胆管狭窄已去除的肝胆管结石病患者",
+        "B": "肝内胆管结石伴肝功能Child-Pugh C级的患者",
+        "C": "合并肝门部胆管狭窄且肝内病灶和上游胆管狭窄已去除的肝胆管结石病患者",
+        "D": "腹腔及肝门致密冰冻样粘连的患者"
+      }
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.49624060150375937,
+      "rouge_l": 0.49624060150375937,
+      "precision": 1.0,
+      "recall": 0.33,
+      "evidence": "推荐意见 9：胆管整形和（或）胆管空肠吻合术可在腹腔镜或机器人辅助腹腔镜下完成，其主要适应证为合并肝门部胆管狭窄且肝内病灶和上游胆管狭窄已去除的肝胆管结石病患者，也可作为部分复发性肝胆管结石病患者的确定性手术方式。"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.6820809248554913,
+      "back_matter_overlap_f1": 0.32653061224489793
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 5,
+      "内容完整性": 5,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 5
+    },
+    "status": "retained",
+    "exact_duplicate": true,
+    "near_duplicate": false
+  },
+  {
+    "record": "direct/document-set-10/2",
+    "request": "document-set-10",
+    "slot": 2,
+    "block_id": "document",
+    "source_start": 0,
+    "source_end": 19180,
+    "source_sha256": "5b7f6ab4d5f4cc778e4cb13cb5659b8621daf3960ab38d1186417b84c8967e31",
+    "back_matter_fraction": 0.4156412930135558,
+    "budgeted": true,
+    "planned_type": "简答题",
+    "raw_line": "{\n  \"question_type\": \"简答题\",\n  \"question\": \"简述肝胆管结石病微创手术治疗的‘二十字’基本原则。\",\n  \"answer\": \"去除病灶，取尽结石，矫正狭窄，通畅引流，防治复发\"\n}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "简答题",
+      "question": "简述肝胆管结石病微创手术治疗的‘二十字’基本原则。",
+      "answer": "去除病灶，取尽结石，矫正狭窄，通畅引流，防治复发",
+      "options": {}
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.6060606060606061,
+      "rouge_l": 0.6060606060606061,
+      "precision": 1.0,
+      "recall": 0.43478260869565216,
+      "evidence": "肝胆管结石病微创外科治疗的基本原则仍是“去除病灶，取尽结石，矫正狭窄，通畅引流，防治复发 的 二十字 方针［2］"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.8636363636363636,
+      "back_matter_overlap_f1": 0.3582089552238806
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 5,
+      "内容完整性": 5,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 5
+    },
+    "status": "retained",
+    "exact_duplicate": true,
+    "near_duplicate": false
+  },
+  {
+    "record": "direct/document-set-10/3",
+    "request": "document-set-10",
+    "slot": 3,
+    "block_id": "document",
+    "source_start": 0,
+    "source_end": 19180,
+    "source_sha256": "5b7f6ab4d5f4cc778e4cb13cb5659b8621daf3960ab38d1186417b84c8967e31",
+    "back_matter_fraction": 0.4156412930135558,
+    "budgeted": true,
+    "planned_type": "判断题",
+    "raw_line": "{\n  \"question_type\": \"判断题\",\n  \"question\": \"肝胆管结石病微创手术治疗中，术前应常规告知患者微创手术与传统开腹手术的优缺点，以尊重患者及家属的选择。\",\n  \"answer\": \"正确\"\n}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "判断题",
+      "question": "肝胆管结石病微创手术治疗中，术前应常规告知患者微创手术与传统开腹手术的优缺点，以尊重患者及家属的选择。",
+      "answer": "正确",
+      "options": {}
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.6744186046511628,
+      "rouge_l": 0.6744186046511628,
+      "precision": 0.6041666666666666,
+      "recall": 0.7631578947368421,
+      "evidence": "但术前应充分告知微创手术及传统开腹等替代手术方式的优缺点，尊重患者及家属的选择。"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.5666666666666667,
+      "back_matter_overlap_f1": 0.2054794520547945
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 5,
+      "内容完整性": 5,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 5
+    },
+    "status": "retained",
+    "exact_duplicate": true,
+    "near_duplicate": false
+  },
+  {
+    "record": "direct/document-set-11/1",
+    "request": "document-set-11",
+    "slot": 1,
+    "block_id": "document",
+    "source_start": 0,
+    "source_end": 19180,
+    "source_sha256": "5b7f6ab4d5f4cc778e4cb13cb5659b8621daf3960ab38d1186417b84c8967e31",
+    "back_matter_fraction": 0.4156412930135558,
+    "budgeted": true,
+    "planned_type": "填空题",
+    "raw_line": "{\n  \"question_type\": \"填空题\",\n  \"question\": \"根据《肝胆管结石病微创手术治疗指南（2019版）》，肝胆管结石病微创治疗的‘二十字’基本原则是‘去除病灶，取尽结石，矫正狭窄，通畅引流，防治复发’，其中‘矫正狭窄’主要针对的是________。\",\n  \"answer\": \"肝门部胆管狭窄\",\n  \"options\": {}\n}",
+    "json_object_valid": true,
+    "response_format_flags": [
+      "non_json_segment"
+    ],
+    "valid": true,
+    "item": {
+      "question_type": "填空题",
+      "question": "根据《肝胆管结石病微创手术治疗指南（2019版）》，肝胆管结石病微创治疗的‘二十字’基本原则是‘去除病灶，取尽结石，矫正狭窄，通畅引流，防治复发’，其中‘矫正狭窄’主要针对的是________。",
+      "answer": "肝门部胆管狭窄",
+      "options": {}
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.375,
+      "rouge_l": 0.375,
+      "precision": 0.42857142857142855,
+      "recall": 0.3333333333333333,
+      "evidence": "【关键词】 肝胆管结石病；"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.6721311475409836,
+      "back_matter_overlap_f1": 0.31683168316831684
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 5,
+      "内容完整性": 5,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 5
+    },
+    "status": "retained",
+    "exact_duplicate": true,
+    "near_duplicate": false
+  },
+  {
+    "record": "direct/document-set-11/2",
+    "request": "document-set-11",
+    "slot": 2,
+    "block_id": "document",
+    "source_start": 0,
+    "source_end": 19180,
+    "source_sha256": "5b7f6ab4d5f4cc778e4cb13cb5659b8621daf3960ab38d1186417b84c8967e31",
+    "back_matter_fraction": 0.4156412930135558,
+    "budgeted": true,
+    "planned_type": "选择题",
+    "raw_line": "{\n  \"question_type\": \"选择题\",\n  \"question\": \"下列关于肝胆管结石病微创手术治疗的描述，哪一项符合指南中推荐意见9的内容？\\nA. 胆管整形和（或）胆肠吻合术仅适用于肝内胆管结石患者，不适用于肝外胆管结石患者\\nB. 胆管整形和（或）胆肠吻合术的主要适应证是合并肝门部胆管狭窄且肝内病灶和上游胆管狭窄已去除的患者\\nC. 胆管整形和（或）胆肠吻合术在腹腔镜或机器人辅助下进行，其禁忌证包括轻度肝门部胆管狭窄\\nD. 胆管整形和（或）胆肠吻合术适用于所有肝胆管结石病患者，无论病灶范围和胆管状态\",\n  \"answer\": \"B\",\n  \"options\": {\n    \"A\": \"胆管整形和（或）胆肠吻合术仅适用于肝内胆管结石患者，不适用于肝外胆管结石患者\",\n    \"B\": \"胆管整形和（或）胆肠吻合术的主要适应证是合并肝门部胆管狭窄且肝内病灶和上游胆管狭窄已去除的患者\",\n    \"C\": \"胆管整形和（或）胆肠吻合术在腹腔镜或机器人辅助下进行，其禁忌证包括轻度肝门部胆管狭窄\",\n    \"D\": \"胆管整形和（或）胆肠吻合术适用于所有肝胆管结石病患者，无论病灶范围和胆管状态\"\n  }\n}",
+    "json_object_valid": true,
+    "response_format_flags": [
+      "non_json_segment"
+    ],
+    "valid": true,
+    "item": {
+      "question_type": "选择题",
+      "question": "下列关于肝胆管结石病微创手术治疗的描述，哪一项符合指南中推荐意见9的内容？\nA. 胆管整形和（或）胆肠吻合术仅适用于肝内胆管结石患者，不适用于肝外胆管结石患者\nB. 胆管整形和（或）胆肠吻合术的主要适应证是合并肝门部胆管狭窄且肝内病灶和上游胆管狭窄已去除的患者\nC. 胆管整形和（或）胆肠吻合术在腹腔镜或机器人辅助下进行，其禁忌证包括轻度肝门部胆管狭窄\nD. 胆管整形和（或）胆肠吻合术适用于所有肝胆管结石病患者，无论病灶范围和胆管状态",
+      "answer": "B",
+      "options": {
+        "A": "胆管整形和（或）胆肠吻合术仅适用于肝内胆管结石患者，不适用于肝外胆管结石患者",
+        "B": "胆管整形和（或）胆肠吻合术的主要适应证是合并肝门部胆管狭窄且肝内病灶和上游胆管狭窄已去除的患者",
+        "C": "胆管整形和（或）胆肠吻合术在腹腔镜或机器人辅助下进行，其禁忌证包括轻度肝门部胆管狭窄",
+        "D": "胆管整形和（或）胆肠吻合术适用于所有肝胆管结石病患者，无论病灶范围和胆管状态"
+      }
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.6068965517241379,
+      "rouge_l": 0.593103448275862,
+      "precision": 0.9777777777777777,
+      "recall": 0.44,
+      "evidence": "推荐意见 9：胆管整形和（或）胆管空肠吻合术可在腹腔镜或机器人辅助腹腔镜下完成，其主要适应证为合并肝门部胆管狭窄且肝内病灶和上游胆管狭窄已去除的肝胆管结石病患者，也可作为部分复发性肝胆管结石病患者的确定性手术方式。"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.6307053941908713,
+      "back_matter_overlap_f1": 0.1597222222222222
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 5,
+      "内容完整性": 5,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 5
+    },
+    "status": "retained",
+    "exact_duplicate": false,
+    "near_duplicate": false
+  },
+  {
+    "record": "direct/document-set-11/3",
+    "request": "document-set-11",
+    "slot": 3,
+    "block_id": "document",
+    "source_start": 0,
+    "source_end": 19180,
+    "source_sha256": "5b7f6ab4d5f4cc778e4cb13cb5659b8621daf3960ab38d1186417b84c8967e31",
+    "back_matter_fraction": 0.4156412930135558,
+    "budgeted": true,
+    "planned_type": "简答题",
+    "raw_line": "{\n  \"question_type\": \"简答题\",\n  \"question\": \"根据指南内容，肝胆管结石病微创治疗术后",
+    "json_object_valid": false,
+    "response_format_flags": [
+      "non_json_segment"
+    ],
+    "valid": false,
+    "item": null,
+    "type_matches": null,
+    "lexical": null,
+    "contamination": null,
+    "status": "format_invalid",
+    "exact_duplicate": null,
+    "near_duplicate": null
+  },
+  {
+    "record": "direct/document-set-12/1",
+    "request": "document-set-12",
+    "slot": 1,
+    "block_id": "document",
+    "source_start": 0,
+    "source_end": 19180,
+    "source_sha256": "5b7f6ab4d5f4cc778e4cb13cb5659b8621daf3960ab38d1186417b84c8967e31",
+    "back_matter_fraction": 0.4156412930135558,
+    "budgeted": true,
+    "planned_type": "判断题",
+    "raw_line": "{\n  \"question_type\": \"判断题\",\n  \"question\": \"肝胆管结石病微创手术治疗的适应证包括Ⅰ型、Ⅱa型和Ⅱb型肝胆管结石病，其中Ⅰ型是其良好适应证。\",\n  \"answer\": \"正确\",\n  \"options\": {}\n}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "判断题",
+      "question": "肝胆管结石病微创手术治疗的适应证包括Ⅰ型、Ⅱa型和Ⅱb型肝胆管结石病，其中Ⅰ型是其良好适应证。",
+      "answer": "正确",
+      "options": {}
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.9090909090909091,
+      "rouge_l": 0.9090909090909091,
+      "precision": 0.9523809523809523,
+      "recall": 0.8695652173913043,
+      "evidence": "推荐意见 2：肝胆管结石病微创手术治疗的适应证是Ⅰ型、Ⅱa 型和Ⅱb 型肝胆管结石病，其中Ⅰ型是其良好适应证。"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.6307692307692307,
+      "back_matter_overlap_f1": 0.22018348623853212
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 5,
+      "内容完整性": 5,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 5
+    },
+    "status": "retained",
+    "exact_duplicate": true,
+    "near_duplicate": false
+  },
+  {
+    "record": "direct/document-set-12/2",
+    "request": "document-set-12",
+    "slot": 2,
+    "block_id": "document",
+    "source_start": 0,
+    "source_end": 19180,
+    "source_sha256": "5b7f6ab4d5f4cc778e4cb13cb5659b8621daf3960ab38d1186417b84c8967e31",
+    "back_matter_fraction": 0.4156412930135558,
+    "budgeted": true,
+    "planned_type": "填空题",
+    "raw_line": "{\n  \"question_type\": \"填空题\",\n  \"question\": \"根据指南，肝胆管结石病微创治疗的‘二十字’方针是去除病灶，取尽结石，矫正狭窄，通畅引流，防治复发，其中以____为主导的联合手术方式是主要治疗手段。\",\n  \"answer\": \"肝切除和（或）胆道取石术\",\n  \"options\": {}\n}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "填空题",
+      "question": "根据指南，肝胆管结石病微创治疗的‘二十字’方针是去除病灶，取尽结石，矫正狭窄，通畅引流，防治复发，其中以____为主导的联合手术方式是主要治疗手段。",
+      "answer": "肝切除和（或）胆道取石术",
+      "options": {}
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.5555555555555556,
+      "rouge_l": 0.4444444444444444,
+      "precision": 0.5,
+      "recall": 0.625,
+      "evidence": "# 6 4 胆管切开取石术"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.6495726495726496,
+      "back_matter_overlap_f1": 0.2916666666666667
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 5,
+      "内容完整性": 5,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 5
+    },
+    "status": "retained",
+    "exact_duplicate": false,
+    "near_duplicate": true
+  },
+  {
+    "record": "direct/document-set-12/3",
+    "request": "document-set-12",
+    "slot": 3,
+    "block_id": "document",
+    "source_start": 0,
+    "source_end": 19180,
+    "source_sha256": "5b7f6ab4d5f4cc778e4cb13cb5659b8621daf3960ab38d1186417b84c8967e31",
+    "back_matter_fraction": 0.4156412930135558,
+    "budgeted": true,
+    "planned_type": "选择题",
+    "raw_line": "{\n  \"question_type\": \"选择题\",\n  \"question\": \"下列关于肝胆管结石病微创治疗的描述，哪一项符合指南推荐意见？\",\n  \"options\": {\n    \"A\": \"胆管整形和（或）胆肠吻合术主要适应证为合并肝门部胆管狭窄且肝内病灶和上游胆管狭窄已去除的患者\",\n    \"B\": \"术前评估中，超声、CT和MRCP是基本影像学检查手段，但无需进行三维可视化评估\",\n    \"C\": \"对于复发性肝胆管结石病，腹腔镜手术的远期疗效优于开腹手术，且可完全避免结石复发\",\n    \"D\": \"肝胆管结石病微创治疗术后无需随访，仅需观察患者一般情况\"\n  },\n  \"answer\": \"A\"\n}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "选择题",
+      "question": "下列关于肝胆管结石病微创治疗的描述，哪一项符合指南推荐意见？",
+      "options": {
+        "A": "胆管整形和（或）胆肠吻合术主要适应证为合并肝门部胆管狭窄且肝内病灶和上游胆管狭窄已去除的患者",
+        "B": "术前评估中，超声、CT和MRCP是基本影像学检查手段，但无需进行三维可视化评估",
+        "C": "对于复发性肝胆管结石病，腹腔镜手术的远期疗效优于开腹手术，且可完全避免结石复发",
+        "D": "肝胆管结石病微创治疗术后无需随访，仅需观察患者一般情况"
+      },
+      "answer": "A"
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.6111111111111112,
+      "rouge_l": 0.6111111111111112,
+      "precision": 1.0,
+      "recall": 0.44,
+      "evidence": "推荐意见 9：胆管整形和（或）胆管空肠吻合术可在腹腔镜或机器人辅助腹腔镜下完成，其主要适应证为合并肝门部胆管狭窄且肝内病灶和上游胆管狭窄已去除的肝胆管结石病患者，也可作为部分复发性肝胆管结石病患者的确定性手术方式。"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.6511627906976745,
+      "back_matter_overlap_f1": 0.26804123711340205
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 5,
+      "内容完整性": 5,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 5
+    },
+    "status": "retained",
+    "exact_duplicate": false,
+    "near_duplicate": true
+  },
+  {
+    "record": "direct/document-set-13/1",
+    "request": "document-set-13",
+    "slot": 1,
+    "block_id": "document",
+    "source_start": 0,
+    "source_end": 19180,
+    "source_sha256": "5b7f6ab4d5f4cc778e4cb13cb5659b8621daf3960ab38d1186417b84c8967e31",
+    "back_matter_fraction": 0.4156412930135558,
+    "budgeted": true,
+    "planned_type": "简答题",
+    "raw_line": "{\n  \"question_type\": \"简答题\",\n  \"question\": \"根据《肝胆管结石病微创手术治疗指南（2019版）》，肝胆管结石病微创治疗的‘二十字’基本原则是什么？\",\n  \"answer\": \"去除病灶，取尽结石，矫正狭窄，通畅引流，防治复发\",\n  \"options\": {}\n}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "简答题",
+      "question": "根据《肝胆管结石病微创手术治疗指南（2019版）》，肝胆管结石病微创治疗的‘二十字’基本原则是什么？",
+      "answer": "去除病灶，取尽结石，矫正狭窄，通畅引流，防治复发",
+      "options": {}
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.6060606060606061,
+      "rouge_l": 0.6060606060606061,
+      "precision": 1.0,
+      "recall": 0.43478260869565216,
+      "evidence": "肝胆管结石病微创外科治疗的基本原则仍是“去除病灶，取尽结石，矫正狭窄，通畅引流，防治复发 的 二十字 方针［2］"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.7428571428571429,
+      "back_matter_overlap_f1": 0.38095238095238093
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 5,
+      "内容完整性": 5,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 5
+    },
+    "status": "retained",
+    "exact_duplicate": true,
+    "near_duplicate": false
+  },
+  {
+    "record": "direct/document-set-13/2",
+    "request": "document-set-13",
+    "slot": 2,
+    "block_id": "document",
+    "source_start": 0,
+    "source_end": 19180,
+    "source_sha256": "5b7f6ab4d5f4cc778e4cb13cb5659b8621daf3960ab38d1186417b84c8967e31",
+    "back_matter_fraction": 0.4156412930135558,
+    "budgeted": true,
+    "planned_type": "判断题",
+    "raw_line": "{\n  \"question_type\": \"判断题\",\n  \"question\": \"根据指南，机器人手术系统在肝门部胆管狭窄整形重建方面优于普通腹腔镜手术。\",\n  \"answer\": \"正确\",\n  \"options\": {}\n}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "判断题",
+      "question": "根据指南，机器人手术系统在肝门部胆管狭窄整形重建方面优于普通腹腔镜手术。",
+      "answer": "正确",
+      "options": {}
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.475,
+      "rouge_l": 0.375,
+      "precision": 0.5588235294117647,
+      "recall": 0.41304347826086957,
+      "evidence": "机器人手术系统应用于临床 将腹腔镜手术的精准性提升到新的高度，特别适合胆管整形和（或）胆道重建手术［40］。"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.5641025641025641,
+      "back_matter_overlap_f1": 0.1896551724137931
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 5,
+      "内容完整性": 5,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 5
+    },
+    "status": "retained",
+    "exact_duplicate": true,
+    "near_duplicate": false
+  },
+  {
+    "record": "direct/document-set-13/3",
+    "request": "document-set-13",
+    "slot": 3,
+    "block_id": "document",
+    "source_start": 0,
+    "source_end": 19180,
+    "source_sha256": "5b7f6ab4d5f4cc778e4cb13cb5659b8621daf3960ab38d1186417b84c8967e31",
+    "back_matter_fraction": 0.4156412930135558,
+    "budgeted": true,
+    "planned_type": "填空题",
+    "raw_line": "{\n  \"question_type\": \"填空题\",\n  \"question\": \"肝胆管结石病微创治疗术后随访中，建议每半年进行一次门诊随访，重点了解患者是否有结石残留或______发作的临床症状。\",\n  \"answer\": \"胆管炎\",\n  \"options\": {}\n}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "填空题",
+      "question": "肝胆管结石病微创治疗术后随访中，建议每半年进行一次门诊随访，重点了解患者是否有结石残留或______发作的临床症状。",
+      "answer": "胆管炎",
+      "options": {}
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.36363636363636365,
+      "rouge_l": 0.36363636363636365,
+      "precision": 0.6666666666666666,
+      "recall": 0.25,
+      "evidence": "# 6 4 胆管切开取石术"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.5546218487394958,
+      "back_matter_overlap_f1": 0.2857142857142857
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 5,
+      "内容完整性": 5,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 5
+    },
+    "status": "retained",
+    "exact_duplicate": true,
+    "near_duplicate": false
+  },
+  {
+    "record": "direct/document-set-14/1",
+    "request": "document-set-14",
+    "slot": 1,
+    "block_id": "document",
+    "source_start": 0,
+    "source_end": 19180,
+    "source_sha256": "5b7f6ab4d5f4cc778e4cb13cb5659b8621daf3960ab38d1186417b84c8967e31",
+    "back_matter_fraction": 0.4156412930135558,
+    "budgeted": true,
+    "planned_type": "选择题",
+    "raw_line": "{\n  \"question_type\": \"选择题\",\n  \"question\": \"根据《肝胆管结石病微创手术治疗指南（2019版）》，下列哪项是胆管整形和（或）胆肠吻合术的主要适应证？\",\n  \"answer\": \"C\",\n  \"options\": {\n    \"A\": \"合并肝门部胆管狭窄且肝内病灶和上游胆管狭窄已去除的肝胆管结石病患者\",\n    \"B\": \"肝内胆管结石伴肝功能Child-Pugh C级的患者\",\n    \"C\": \"合并肝门部胆管狭窄且肝内病灶和上游胆管狭窄已去除的肝胆管结石病患者\",\n    \"D\": \"腹腔内出血且无法中转开腹的患者\"\n  }\n}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "选择题",
+      "question": "根据《肝胆管结石病微创手术治疗指南（2019版）》，下列哪项是胆管整形和（或）胆肠吻合术的主要适应证？",
+      "answer": "C",
+      "options": {
+        "A": "合并肝门部胆管狭窄且肝内病灶和上游胆管狭窄已去除的肝胆管结石病患者",
+        "B": "肝内胆管结石伴肝功能Child-Pugh C级的患者",
+        "C": "合并肝门部胆管狭窄且肝内病灶和上游胆管狭窄已去除的肝胆管结石病患者",
+        "D": "腹腔内出血且无法中转开腹的患者"
+      }
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.49624060150375937,
+      "rouge_l": 0.49624060150375937,
+      "precision": 1.0,
+      "recall": 0.33,
+      "evidence": "推荐意见 9：胆管整形和（或）胆管空肠吻合术可在腹腔镜或机器人辅助腹腔镜下完成，其主要适应证为合并肝门部胆管狭窄且肝内病灶和上游胆管狭窄已去除的肝胆管结石病患者，也可作为部分复发性肝胆管结石病患者的确定性手术方式。"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.6820809248554913,
+      "back_matter_overlap_f1": 0.32653061224489793
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 5,
+      "内容完整性": 5,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 5
+    },
+    "status": "retained",
+    "exact_duplicate": false,
+    "near_duplicate": true
+  },
+  {
+    "record": "direct/document-set-14/2",
+    "request": "document-set-14",
+    "slot": 2,
+    "block_id": "document",
+    "source_start": 0,
+    "source_end": 19180,
+    "source_sha256": "5b7f6ab4d5f4cc778e4cb13cb5659b8621daf3960ab38d1186417b84c8967e31",
+    "back_matter_fraction": 0.4156412930135558,
+    "budgeted": true,
+    "planned_type": "简答题",
+    "raw_line": "{\n  \"question_type\": \"简答题\",\n  \"question\": \"简述肝胆管结石病微创手术治疗的‘二十字’基本原则。\",\n  \"answer\": \"去除病灶，取尽结石，矫正狭窄，通畅引流，防治复发\"\n}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "简答题",
+      "question": "简述肝胆管结石病微创手术治疗的‘二十字’基本原则。",
+      "answer": "去除病灶，取尽结石，矫正狭窄，通畅引流，防治复发",
+      "options": {}
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.6060606060606061,
+      "rouge_l": 0.6060606060606061,
+      "precision": 1.0,
+      "recall": 0.43478260869565216,
+      "evidence": "肝胆管结石病微创外科治疗的基本原则仍是“去除病灶，取尽结石，矫正狭窄，通畅引流，防治复发 的 二十字 方针［2］"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.8636363636363636,
+      "back_matter_overlap_f1": 0.3582089552238806
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 5,
+      "内容完整性": 5,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 5
+    },
+    "status": "retained",
+    "exact_duplicate": true,
+    "near_duplicate": false
+  },
+  {
+    "record": "direct/document-set-14/3",
+    "request": "document-set-14",
+    "slot": 3,
+    "block_id": "document",
+    "source_start": 0,
+    "source_end": 19180,
+    "source_sha256": "5b7f6ab4d5f4cc778e4cb13cb5659b8621daf3960ab38d1186417b84c8967e31",
+    "back_matter_fraction": 0.4156412930135558,
+    "budgeted": true,
+    "planned_type": "判断题",
+    "raw_line": "{\n  \"question_type\": \"判断题\",\n  \"question\": \"根据指南，复发性肝胆管结石病的微创治疗属于探索性技术，应根据团队及患者的具体情况选择个体化、精准化方案。\",\n  \"answer\": \"正确\"\n}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "判断题",
+      "question": "根据指南，复发性肝胆管结石病的微创治疗属于探索性技术，应根据团队及患者的具体情况选择个体化、精准化方案。",
+      "answer": "正确",
+      "options": {}
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.7154471544715447,
+      "rouge_l": 0.6991869918699187,
+      "precision": 0.9166666666666666,
+      "recall": 0.5866666666666667,
+      "evidence": "推荐意见 10：复发性肝胆管结石病情复杂，癌变率增加，处理困难，其微创治疗属于探索性技术，有条件的医疗中心可尝试开展，但应根据团队及患者的具体情况选择个体化、精准化方案。"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.5497076023391813,
+      "back_matter_overlap_f1": 0.21487603305785125
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 5,
+      "内容完整性": 5,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 5
+    },
+    "status": "retained",
+    "exact_duplicate": false,
+    "near_duplicate": false
+  },
+  {
+    "record": "direct/document-set-15/1",
+    "request": "document-set-15",
+    "slot": 1,
+    "block_id": "document",
+    "source_start": 0,
+    "source_end": 19180,
+    "source_sha256": "5b7f6ab4d5f4cc778e4cb13cb5659b8621daf3960ab38d1186417b84c8967e31",
+    "back_matter_fraction": 0.4156412930135558,
+    "budgeted": true,
+    "planned_type": "填空题",
+    "raw_line": "{\n  \"question_type\": \"填空题\",\n  \"question\": \"根据《肝胆管结石病微创手术治疗指南（2019版）》，肝胆管结石病微创治疗的‘二十字’基本原则是‘去除病灶，取尽结石，矫正狭窄，通畅引流，防治复发’，其中‘矫正狭窄’主要针对的是________。\",\n  \"answer\": \"肝门部胆管狭窄\",\n  \"options\": {}\n}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "填空题",
+      "question": "根据《肝胆管结石病微创手术治疗指南（2019版）》，肝胆管结石病微创治疗的‘二十字’基本原则是‘去除病灶，取尽结石，矫正狭窄，通畅引流，防治复发’，其中‘矫正狭窄’主要针对的是________。",
+      "answer": "肝门部胆管狭窄",
+      "options": {}
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.375,
+      "rouge_l": 0.375,
+      "precision": 0.42857142857142855,
+      "recall": 0.3333333333333333,
+      "evidence": "【关键词】 肝胆管结石病；"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.6721311475409836,
+      "back_matter_overlap_f1": 0.31683168316831684
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 5,
+      "内容完整性": 5,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 5
+    },
+    "status": "retained",
+    "exact_duplicate": true,
+    "near_duplicate": false
+  },
+  {
+    "record": "direct/document-set-15/2",
+    "request": "document-set-15",
+    "slot": 2,
+    "block_id": "document",
+    "source_start": 0,
+    "source_end": 19180,
+    "source_sha256": "5b7f6ab4d5f4cc778e4cb13cb5659b8621daf3960ab38d1186417b84c8967e31",
+    "back_matter_fraction": 0.4156412930135558,
+    "budgeted": true,
+    "planned_type": "选择题",
+    "raw_line": "{\n  \"question_type\": \"选择题\",\n  \"question\": \"下列关于肝胆管结石病微创手术治疗的描述，哪一项符合指南中推荐意见9的内容？\\nA. 胆管整形和胆肠吻合术仅适用于肝内胆管结石患者，不适用于肝外胆管结石患者\\nB. 胆管整形和（或）胆肠吻合术主要适应证为合并肝门部胆管狭窄且肝内病灶和上游胆管狭窄已去除的患者\\nC. 胆管整形手术在腹腔镜下进行，无需机器人辅助\\nD. 胆管整形术适用于所有肝胆管结石患者，无论病灶范围和胆管狭窄情况\",\n  \"options\": {\n    \"A\": \"错误\",\n    \"B\": \"正确\",\n    \"C\": \"错误\",\n    \"D\": \"错误\"\n  },\n  \"answer\": \"B\"\n}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "选择题",
+      "question": "下列关于肝胆管结石病微创手术治疗的描述，哪一项符合指南中推荐意见9的内容？\nA. 胆管整形和胆肠吻合术仅适用于肝内胆管结石患者，不适用于肝外胆管结石患者\nB. 胆管整形和（或）胆肠吻合术主要适应证为合并肝门部胆管狭窄且肝内病灶和上游胆管狭窄已去除的患者\nC. 胆管整形手术在腹腔镜下进行，无需机器人辅助\nD. 胆管整形术适用于所有肝胆管结石患者，无论病灶范围和胆管狭窄情况",
+      "options": {
+        "A": "错误",
+        "B": "正确",
+        "C": "错误",
+        "D": "错误"
+      },
+      "answer": "B"
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.05,
+      "rouge_l": 0.05,
+      "precision": 0.5,
+      "recall": 0.02631578947368421,
+      "evidence": "推荐意见 8：单纯胆管切开取石术可作为部分患者的确定性手术方式，术中应力争取尽结石。"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.5904761904761905,
+      "back_matter_overlap_f1": 0.2100456621004566
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 5,
+      "内容完整性": 5,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 5
+    },
+    "status": "retained",
+    "exact_duplicate": false,
+    "near_duplicate": false
+  },
+  {
+    "record": "direct/document-set-15/3",
+    "request": "document-set-15",
+    "slot": 3,
+    "block_id": "document",
+    "source_start": 0,
+    "source_end": 19180,
+    "source_sha256": "5b7f6ab4d5f4cc778e4cb13cb5659b8621daf3960ab38d1186417b84c8967e31",
+    "back_matter_fraction": 0.4156412930135558,
+    "budgeted": true,
+    "planned_type": "简答题",
+    "raw_line": "{\n  \"question_type\": \"简答题\",\n  \"question\": \"根据指南内容，术前评估中三维可视化技术在肝胆管结石病微创治疗中的作用是什么？\",\n  \"answer\": \"三维可视化技术可清晰显示结石位置、大小、形态及胆管状态，与门静脉、肝动脉、肝静脉的空间关系，有助于降低术后结石残留和复发率，为手术方案提供精准导航和个体化规划。\"\n}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "简答题",
+      "question": "根据指南内容，术前评估中三维可视化技术在肝胆管结石病微创治疗中的作用是什么？",
+      "answer": "三维可视化技术可清晰显示结石位置、大小、形态及胆管状态，与门静脉、肝动脉、肝静脉的空间关系，有助于降低术后结石残留和复发率，为手术方案提供精准导航和个体化规划。",
+      "options": {}
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.47183098591549294,
+      "rouge_l": 0.38028169014084506,
+      "precision": 0.9305555555555556,
+      "recall": 0.3160377358490566,
+      "evidence": "# 3 2 可视化评估和手术规划 肝胆管结石病的影像学检查诊断方法主要有超 和 等检查 能基本明确结石分布 定位 胆管狭窄的定位以及胆管树的形态特征 随着影像诊断新技术的发展 以肝脏 胆道三维可视化和 打印技术为代表的数字医学技术 为肝胆管结石病的术前评估提供了更精准的方法 三维可视化模型清晰，立体全景显示结石在肝胆管的位置 大小 形态 分布及伴随的胆管状态 与门静脉 肝动脉 肝静脉的空间立体关系 有无解剖变异应用于临床后可降低肝胆管结石病的术后结石残留率和结石复发率［25］"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.54375,
+      "back_matter_overlap_f1": 0.27751196172248804
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 5,
+      "内容完整性": 5,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 5
+    },
+    "status": "retained",
+    "exact_duplicate": false,
+    "near_duplicate": false
+  },
+  {
+    "record": "direct/document-set-16/1",
+    "request": "document-set-16",
+    "slot": 1,
+    "block_id": "document",
+    "source_start": 0,
+    "source_end": 19180,
+    "source_sha256": "5b7f6ab4d5f4cc778e4cb13cb5659b8621daf3960ab38d1186417b84c8967e31",
+    "back_matter_fraction": 0.4156412930135558,
+    "budgeted": true,
+    "planned_type": "判断题",
+    "raw_line": "{\n  \"question_type\": \"判断题\",\n  \"question\": \"肝胆管结石病微创手术治疗的适应证包括Ⅰ型、Ⅱa型和Ⅱb型肝胆管结石病，其中Ⅰ型是其良好适应证。\",\n  \"answer\": \"正确\",\n  \"options\": {}\n}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "判断题",
+      "question": "肝胆管结石病微创手术治疗的适应证包括Ⅰ型、Ⅱa型和Ⅱb型肝胆管结石病，其中Ⅰ型是其良好适应证。",
+      "answer": "正确",
+      "options": {}
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.9090909090909091,
+      "rouge_l": 0.9090909090909091,
+      "precision": 0.9523809523809523,
+      "recall": 0.8695652173913043,
+      "evidence": "推荐意见 2：肝胆管结石病微创手术治疗的适应证是Ⅰ型、Ⅱa 型和Ⅱb 型肝胆管结石病，其中Ⅰ型是其良好适应证。"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.6307692307692307,
+      "back_matter_overlap_f1": 0.22018348623853212
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 5,
+      "内容完整性": 5,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 5
+    },
+    "status": "retained",
+    "exact_duplicate": true,
+    "near_duplicate": false
+  },
+  {
+    "record": "direct/document-set-16/2",
+    "request": "document-set-16",
+    "slot": 2,
+    "block_id": "document",
+    "source_start": 0,
+    "source_end": 19180,
+    "source_sha256": "5b7f6ab4d5f4cc778e4cb13cb5659b8621daf3960ab38d1186417b84c8967e31",
+    "back_matter_fraction": 0.4156412930135558,
+    "budgeted": true,
+    "planned_type": "填空题",
+    "raw_line": "{\n  \"question_type\": \"填空题\",\n  \"question\": \"根据指南，肝胆管结石病微创治疗的‘二十字’方针是去除病灶，取尽结石，矫正狭窄，通畅引流，防治复发，其中以____为主导的联合手术方式是主要治疗手段。\",\n  \"answer\": \"肝切除和（或）胆道取石术\",\n  \"options\": {}\n}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "填空题",
+      "question": "根据指南，肝胆管结石病微创治疗的‘二十字’方针是去除病灶，取尽结石，矫正狭窄，通畅引流，防治复发，其中以____为主导的联合手术方式是主要治疗手段。",
+      "answer": "肝切除和（或）胆道取石术",
+      "options": {}
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.5555555555555556,
+      "rouge_l": 0.4444444444444444,
+      "precision": 0.5,
+      "recall": 0.625,
+      "evidence": "# 6 4 胆管切开取石术"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.6495726495726496,
+      "back_matter_overlap_f1": 0.2916666666666667
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 5,
+      "内容完整性": 5,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 5
+    },
+    "status": "retained",
+    "exact_duplicate": true,
+    "near_duplicate": false
+  },
+  {
+    "record": "direct/document-set-16/3",
+    "request": "document-set-16",
+    "slot": 3,
+    "block_id": "document",
+    "source_start": 0,
+    "source_end": 19180,
+    "source_sha256": "5b7f6ab4d5f4cc778e4cb13cb5659b8621daf3960ab38d1186417b84c8967e31",
+    "back_matter_fraction": 0.4156412930135558,
+    "budgeted": true,
+    "planned_type": "选择题",
+    "raw_line": "{\n  \"question_type\": \"选择题\",\n  \"question\": \"下列关于肝胆管结石病微创治疗的描述，哪一项符合指南推荐意见？\",\n  \"options\": {\n    \"A\": \"胆管整形和（或）胆肠吻合术主要适应证为合并肝门部胆管狭窄且肝内病灶和上游胆管狭窄已去除的患者\",\n    \"B\": \"腹腔镜手术治疗复发性肝胆管结石病的结石清除率和复发率均低于开腹手术\",\n    \"C\": \"术中胆道镜探查取石术仅适用于Ⅱ型肝胆管结石病患者\",\n    \"D\": \"所有肝胆管结石病患者术后均需放置T管以预防胆汁漏\"\n  },\n  \"answer\": \"A\"\n}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "选择题",
+      "question": "下列关于肝胆管结石病微创治疗的描述，哪一项符合指南推荐意见？",
+      "options": {
+        "A": "胆管整形和（或）胆肠吻合术主要适应证为合并肝门部胆管狭窄且肝内病灶和上游胆管狭窄已去除的患者",
+        "B": "腹腔镜手术治疗复发性肝胆管结石病的结石清除率和复发率均低于开腹手术",
+        "C": "术中胆道镜探查取石术仅适用于Ⅱ型肝胆管结石病患者",
+        "D": "所有肝胆管结石病患者术后均需放置T管以预防胆汁漏"
+      },
+      "answer": "A"
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.6111111111111112,
+      "rouge_l": 0.6111111111111112,
+      "precision": 1.0,
+      "recall": 0.44,
+      "evidence": "推荐意见 9：胆管整形和（或）胆管空肠吻合术可在腹腔镜或机器人辅助腹腔镜下完成，其主要适应证为合并肝门部胆管狭窄且肝内病灶和上游胆管狭窄已去除的肝胆管结石病患者，也可作为部分复发性肝胆管结石病患者的确定性手术方式。"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.6511627906976745,
+      "back_matter_overlap_f1": 0.26804123711340205
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 5,
+      "内容完整性": 5,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 5
+    },
+    "status": "retained",
+    "exact_duplicate": true,
+    "near_duplicate": false
+  },
+  {
+    "record": "direct/document-set-17/1",
+    "request": "document-set-17",
+    "slot": 1,
+    "block_id": "document",
+    "source_start": 0,
+    "source_end": 19180,
+    "source_sha256": "5b7f6ab4d5f4cc778e4cb13cb5659b8621daf3960ab38d1186417b84c8967e31",
+    "back_matter_fraction": 0.4156412930135558,
+    "budgeted": true,
+    "planned_type": "简答题",
+    "raw_line": "{\n  \"question_type\": \"简答题\",\n  \"question\": \"根据《肝胆管结石病微创手术治疗指南（2019版）》，肝胆管结石病微创治疗的‘二十字’基本原则是什么？\",\n  \"answer\": \"去除病灶，取尽结石，矫正狭窄，通畅引流，防治复发\",\n  \"options\": {}\n}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "简答题",
+      "question": "根据《肝胆管结石病微创手术治疗指南（2019版）》，肝胆管结石病微创治疗的‘二十字’基本原则是什么？",
+      "answer": "去除病灶，取尽结石，矫正狭窄，通畅引流，防治复发",
+      "options": {}
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.6060606060606061,
+      "rouge_l": 0.6060606060606061,
+      "precision": 1.0,
+      "recall": 0.43478260869565216,
+      "evidence": "肝胆管结石病微创外科治疗的基本原则仍是“去除病灶，取尽结石，矫正狭窄，通畅引流，防治复发 的 二十字 方针［2］"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.7428571428571429,
+      "back_matter_overlap_f1": 0.38095238095238093
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 5,
+      "内容完整性": 5,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 5
+    },
+    "status": "retained",
+    "exact_duplicate": true,
+    "near_duplicate": false
+  },
+  {
+    "record": "direct/document-set-17/2",
+    "request": "document-set-17",
+    "slot": 2,
+    "block_id": "document",
+    "source_start": 0,
+    "source_end": 19180,
+    "source_sha256": "5b7f6ab4d5f4cc778e4cb13cb5659b8621daf3960ab38d1186417b84c8967e31",
+    "back_matter_fraction": 0.4156412930135558,
+    "budgeted": true,
+    "planned_type": "判断题",
+    "raw_line": "{\n  \"question_type\": \"判断题\",\n  \"question\": \"根据指南，机器人手术系统在肝门部胆管狭窄整形重建方面优于普通腹腔镜手术。\",\n  \"answer\": \"正确\",\n  \"options\": {}\n}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "判断题",
+      "question": "根据指南，机器人手术系统在肝门部胆管狭窄整形重建方面优于普通腹腔镜手术。",
+      "answer": "正确",
+      "options": {}
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.475,
+      "rouge_l": 0.375,
+      "precision": 0.5588235294117647,
+      "recall": 0.41304347826086957,
+      "evidence": "机器人手术系统应用于临床 将腹腔镜手术的精准性提升到新的高度，特别适合胆管整形和（或）胆道重建手术［40］。"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.5641025641025641,
+      "back_matter_overlap_f1": 0.1896551724137931
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 5,
+      "内容完整性": 5,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 5
+    },
+    "status": "retained",
+    "exact_duplicate": true,
+    "near_duplicate": false
+  },
+  {
+    "record": "direct/document-set-17/3",
+    "request": "document-set-17",
+    "slot": 3,
+    "block_id": "document",
+    "source_start": 0,
+    "source_end": 19180,
+    "source_sha256": "5b7f6ab4d5f4cc778e4cb13cb5659b8621daf3960ab38d1186417b84c8967e31",
+    "back_matter_fraction": 0.4156412930135558,
+    "budgeted": true,
+    "planned_type": "填空题",
+    "raw_line": "{\n  \"question_type\": \"填空题\",\n  \"question\": \"肝胆管结石病微创治疗术后随访中，建议每半年进行一次门诊随访，重点了解患者是否有结石残留或______发作的临床症状。\",\n  \"answer\": \"胆管炎\",\n  \"options\": {}\n}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "填空题",
+      "question": "肝胆管结石病微创治疗术后随访中，建议每半年进行一次门诊随访，重点了解患者是否有结石残留或______发作的临床症状。",
+      "answer": "胆管炎",
+      "options": {}
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.36363636363636365,
+      "rouge_l": 0.36363636363636365,
+      "precision": 0.6666666666666666,
+      "recall": 0.25,
+      "evidence": "# 6 4 胆管切开取石术"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.5546218487394958,
+      "back_matter_overlap_f1": 0.2857142857142857
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 5,
+      "内容完整性": 5,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 5
+    },
+    "status": "retained",
+    "exact_duplicate": true,
+    "near_duplicate": false
+  },
+  {
+    "record": "direct/document-set-18/1",
+    "request": "document-set-18",
+    "slot": 1,
+    "block_id": "document",
+    "source_start": 0,
+    "source_end": 19180,
+    "source_sha256": "5b7f6ab4d5f4cc778e4cb13cb5659b8621daf3960ab38d1186417b84c8967e31",
+    "back_matter_fraction": 0.4156412930135558,
+    "budgeted": true,
+    "planned_type": "选择题",
+    "raw_line": "{\n  \"question_type\": \"选择题\",\n  \"question\": \"根据《肝胆管结石病微创手术治疗指南（2019版）》，下列哪项是肝胆管结石病微创治疗的适应证？\",\n  \"answer\": \"A\",\n  \"options\": {\n    \"A\": \"Ⅰ型、Ⅱa型和Ⅱb型肝胆管结石病\",\n    \"B\": \"所有类型的肝胆管结石病，包括Ⅱ型和Ⅲ型\",\n    \"C\": \"仅限于Ⅰ型肝胆管结石病\",\n    \"D\": \"仅限于弥漫型肝胆管结石病\"\n  }\n}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "选择题",
+      "question": "根据《肝胆管结石病微创手术治疗指南（2019版）》，下列哪项是肝胆管结石病微创治疗的适应证？",
+      "answer": "A",
+      "options": {
+        "A": "Ⅰ型、Ⅱa型和Ⅱb型肝胆管结石病",
+        "B": "所有类型的肝胆管结石病，包括Ⅱ型和Ⅲ型",
+        "C": "仅限于Ⅰ型肝胆管结石病",
+        "D": "仅限于弥漫型肝胆管结石病"
+      }
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.5454545454545454,
+      "rouge_l": 0.5454545454545454,
+      "precision": 0.46153846153846156,
+      "recall": 0.6666666666666666,
+      "evidence": "【关键词】 肝胆管结石病；"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.625,
+      "back_matter_overlap_f1": 0.4266666666666667
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 5,
+      "内容完整性": 5,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 5
+    },
+    "status": "retained",
+    "exact_duplicate": true,
+    "near_duplicate": false
+  },
+  {
+    "record": "direct/document-set-18/2",
+    "request": "document-set-18",
+    "slot": 2,
+    "block_id": "document",
+    "source_start": 0,
+    "source_end": 19180,
+    "source_sha256": "5b7f6ab4d5f4cc778e4cb13cb5659b8621daf3960ab38d1186417b84c8967e31",
+    "back_matter_fraction": 0.4156412930135558,
+    "budgeted": true,
+    "planned_type": "简答题",
+    "raw_line": "{\n  \"question_type\": \"简答题\",\n  \"question\": \"简述肝胆管结石病微创手术治疗的‘二十字’基本原则。\",\n  \"answer\": \"去除病灶，取尽结石，矫正狭窄，通畅引流，防治复发\"\n}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "简答题",
+      "question": "简述肝胆管结石病微创手术治疗的‘二十字’基本原则。",
+      "answer": "去除病灶，取尽结石，矫正狭窄，通畅引流，防治复发",
+      "options": {}
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.6060606060606061,
+      "rouge_l": 0.6060606060606061,
+      "precision": 1.0,
+      "recall": 0.43478260869565216,
+      "evidence": "肝胆管结石病微创外科治疗的基本原则仍是“去除病灶，取尽结石，矫正狭窄，通畅引流，防治复发 的 二十字 方针［2］"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.8636363636363636,
+      "back_matter_overlap_f1": 0.3582089552238806
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 5,
+      "内容完整性": 5,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 5
+    },
+    "status": "retained",
+    "exact_duplicate": true,
+    "near_duplicate": false
+  },
+  {
+    "record": "direct/document-set-18/3",
+    "request": "document-set-18",
+    "slot": 3,
+    "block_id": "document",
+    "source_start": 0,
+    "source_end": 19180,
+    "source_sha256": "5b7f6ab4d5f4cc778e4cb13cb5659b8621daf3960ab38d1186417b84c8967e31",
+    "back_matter_fraction": 0.4156412930135558,
+    "budgeted": true,
+    "planned_type": "判断题",
+    "raw_line": "{\n  \"question_type\": \"判断题\",\n  \"question\": \"肝胆管结石病微创手术治疗中，术前无需进行三维可视化评估。\",\n  \"answer\": \"错误\"\n}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "判断题",
+      "question": "肝胆管结石病微创手术治疗中，术前无需进行三维可视化评估。",
+      "answer": "错误",
+      "options": {}
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.5714285714285714,
+      "rouge_l": 0.5714285714285714,
+      "precision": 0.46153846153846156,
+      "recall": 0.75,
+      "evidence": "# 肝胆管结石病微创手术治疗指南（2019 版）"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.4,
+      "back_matter_overlap_f1": 0.3116883116883117
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 5,
+      "内容完整性": 4,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 5
+    },
+    "status": "retained",
+    "exact_duplicate": true,
+    "near_duplicate": false
+  },
+  {
+    "record": "direct/document-set-19/1",
+    "request": "document-set-19",
+    "slot": 1,
+    "block_id": "document",
+    "source_start": 0,
+    "source_end": 19180,
+    "source_sha256": "5b7f6ab4d5f4cc778e4cb13cb5659b8621daf3960ab38d1186417b84c8967e31",
+    "back_matter_fraction": 0.4156412930135558,
+    "budgeted": true,
+    "planned_type": "填空题",
+    "raw_line": "{\n  \"question_type\": \"填空题\",\n  \"question\": \"根据《肝胆管结石病微创手术治疗指南（2019版）》，肝胆管结石病微创治疗的‘二十字’基本原则是‘去除病灶，取尽结石，矫正狭窄，通畅引流，防治复发’，其中‘矫正狭窄’主要针对的是________。\",\n  \"answer\": \"肝门部胆管狭窄\",\n  \"options\": {}\n}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "填空题",
+      "question": "根据《肝胆管结石病微创手术治疗指南（2019版）》，肝胆管结石病微创治疗的‘二十字’基本原则是‘去除病灶，取尽结石，矫正狭窄，通畅引流，防治复发’，其中‘矫正狭窄’主要针对的是________。",
+      "answer": "肝门部胆管狭窄",
+      "options": {}
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.375,
+      "rouge_l": 0.375,
+      "precision": 0.42857142857142855,
+      "recall": 0.3333333333333333,
+      "evidence": "【关键词】 肝胆管结石病；"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.6721311475409836,
+      "back_matter_overlap_f1": 0.31683168316831684
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 5,
+      "内容完整性": 5,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 5
+    },
+    "status": "retained",
+    "exact_duplicate": true,
+    "near_duplicate": false
+  },
+  {
+    "record": "direct/document-set-19/2",
+    "request": "document-set-19",
+    "slot": 2,
+    "block_id": "document",
+    "source_start": 0,
+    "source_end": 19180,
+    "source_sha256": "5b7f6ab4d5f4cc778e4cb13cb5659b8621daf3960ab38d1186417b84c8967e31",
+    "back_matter_fraction": 0.4156412930135558,
+    "budgeted": true,
+    "planned_type": "选择题",
+    "raw_line": "{\n  \"question_type\": \"选择题\",\n  \"question\": \"下列关于肝胆管结石病微创手术治疗的描述，哪一项符合指南中的推荐意见？\\nA. 腹腔镜手术适用于所有类型的肝胆管结石病患者，无需术前影像学评估\\nB. 机器人手术系统在胆管整形和胆肠吻合术中具有明显优势，尤其适合精细操作\\nC. 胆管切开取石术仅适用于肝内胆管结石患者，不适用于肝外胆管结石患者\\nD. 术后随访无需进行影像学检查，仅通过症状观察即可判断疗效\",\n  \"options\": {\n    \"A\": \"错误\",\n    \"B\": \"正确\",\n    \"C\": \"错误\",\n    \"D\": \"错误\"\n  },\n  \"answer\": \"B\"\n}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "选择题",
+      "question": "下列关于肝胆管结石病微创手术治疗的描述，哪一项符合指南中的推荐意见？\nA. 腹腔镜手术适用于所有类型的肝胆管结石病患者，无需术前影像学评估\nB. 机器人手术系统在胆管整形和胆肠吻合术中具有明显优势，尤其适合精细操作\nC. 胆管切开取石术仅适用于肝内胆管结石患者，不适用于肝外胆管结石患者\nD. 术后随访无需进行影像学检查，仅通过症状观察即可判断疗效",
+      "options": {
+        "A": "错误",
+        "B": "正确",
+        "C": "错误",
+        "D": "错误"
+      },
+      "answer": "B"
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.05,
+      "rouge_l": 0.05,
+      "precision": 0.5,
+      "recall": 0.02631578947368421,
+      "evidence": "推荐意见 8：单纯胆管切开取石术可作为部分患者的确定性手术方式，术中应力争取尽结石。"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.4605263157894737,
+      "back_matter_overlap_f1": 0.23076923076923078
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 5,
+      "内容完整性": 5,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 5
+    },
+    "status": "retained",
+    "exact_duplicate": false,
+    "near_duplicate": false
+  },
+  {
+    "record": "direct/document-set-19/3",
+    "request": "document-set-19",
+    "slot": 3,
+    "block_id": "document",
+    "source_start": 0,
+    "source_end": 19180,
+    "source_sha256": "5b7f6ab4d5f4cc778e4cb13cb5659b8621daf3960ab38d1186417b84c8967e31",
+    "back_matter_fraction": 0.4156412930135558,
+    "budgeted": true,
+    "planned_type": "简答题",
+    "raw_line": "{\n  \"question_type\": \"简答题\",\n  \"question\": \"简要说明肝胆管结石病微创手术治疗中术前三维可视化评估的主要作用。\",\n  \"answer\": \"术前三维可视化评估可清晰显示结石位置、大小、形态及胆管树结构，与门静脉、肝动脉等脉管系统的空间关系，有助于制定个体化手术方案，降低术后结石残留和复发率。\"\n}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "简答题",
+      "question": "简要说明肝胆管结石病微创手术治疗中术前三维可视化评估的主要作用。",
+      "answer": "术前三维可视化评估可清晰显示结石位置、大小、形态及胆管树结构，与门静脉、肝动脉等脉管系统的空间关系，有助于制定个体化手术方案，降低术后结石残留和复发率。",
+      "options": {}
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.45185185185185184,
+      "rouge_l": 0.37777777777777777,
+      "precision": 0.8840579710144928,
+      "recall": 0.3034825870646766,
+      "evidence": "肝胆管结石病的影像学检查诊断方法主要有超 和 等检查 能基本明确结石分布 定位 胆管狭窄的定位以及胆管树的形态特征 随着影像诊断新技术的发展 以肝脏 胆道三维可视化和 打印技术为代表的数字医学技术 为肝胆管结石病的术前评估提供了更精准的方法 三维可视化模型清晰，立体全景显示结石在肝胆管的位置 大小 形态 分布及伴随的胆管状态 与门静脉 肝动脉 肝静脉的空间立体关系 有无解剖变异应用于临床后可降低肝胆管结石病的术后结石残留率和结石复发率［25］"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.5256410256410257,
+      "back_matter_overlap_f1": 0.24875621890547264
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 5,
+      "内容完整性": 5,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 5
+    },
+    "status": "retained",
+    "exact_duplicate": false,
+    "near_duplicate": false
+  },
+  {
+    "record": "direct/document-set-20/1",
+    "request": "document-set-20",
+    "slot": 1,
+    "block_id": "document",
+    "source_start": 0,
+    "source_end": 19180,
+    "source_sha256": "5b7f6ab4d5f4cc778e4cb13cb5659b8621daf3960ab38d1186417b84c8967e31",
+    "back_matter_fraction": 0.4156412930135558,
+    "budgeted": true,
+    "planned_type": "判断题",
+    "raw_line": "{\n  \"question_type\": \"判断题\",\n  \"question\": \"肝胆管结石病微创手术治疗的适应证包括Ⅰ型、Ⅱa型和Ⅱb型肝胆管结石病，其中Ⅰ型是其良好适应证。\",\n  \"answer\": \"正确\",\n  \"options\": {}\n}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "判断题",
+      "question": "肝胆管结石病微创手术治疗的适应证包括Ⅰ型、Ⅱa型和Ⅱb型肝胆管结石病，其中Ⅰ型是其良好适应证。",
+      "answer": "正确",
+      "options": {}
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.9090909090909091,
+      "rouge_l": 0.9090909090909091,
+      "precision": 0.9523809523809523,
+      "recall": 0.8695652173913043,
+      "evidence": "推荐意见 2：肝胆管结石病微创手术治疗的适应证是Ⅰ型、Ⅱa 型和Ⅱb 型肝胆管结石病，其中Ⅰ型是其良好适应证。"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.6307692307692307,
+      "back_matter_overlap_f1": 0.22018348623853212
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 5,
+      "内容完整性": 5,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 5
+    },
+    "status": "retained",
+    "exact_duplicate": true,
+    "near_duplicate": false
+  },
+  {
+    "record": "direct/document-set-20/2",
+    "request": "document-set-20",
+    "slot": 2,
+    "block_id": "document",
+    "source_start": 0,
+    "source_end": 19180,
+    "source_sha256": "5b7f6ab4d5f4cc778e4cb13cb5659b8621daf3960ab38d1186417b84c8967e31",
+    "back_matter_fraction": 0.4156412930135558,
+    "budgeted": true,
+    "planned_type": "填空题",
+    "raw_line": "{\n  \"question_type\": \"填空题\",\n  \"question\": \"根据指南，肝胆管结石病微创治疗的‘二十字’方针是去除病灶，取尽结石，矫正狭窄，通畅引流，防治复发，其中以____为主导的联合手术方式是主要治疗手段。\",\n  \"answer\": \"肝切除和（或）胆道取石术\",\n  \"options\": {}\n}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "填空题",
+      "question": "根据指南，肝胆管结石病微创治疗的‘二十字’方针是去除病灶，取尽结石，矫正狭窄，通畅引流，防治复发，其中以____为主导的联合手术方式是主要治疗手段。",
+      "answer": "肝切除和（或）胆道取石术",
+      "options": {}
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.5555555555555556,
+      "rouge_l": 0.4444444444444444,
+      "precision": 0.5,
+      "recall": 0.625,
+      "evidence": "# 6 4 胆管切开取石术"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.6495726495726496,
+      "back_matter_overlap_f1": 0.2916666666666667
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 5,
+      "内容完整性": 5,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 5
+    },
+    "status": "retained",
+    "exact_duplicate": true,
+    "near_duplicate": false
+  },
+  {
+    "record": "direct/document-set-20/3",
+    "request": "document-set-20",
+    "slot": 3,
+    "block_id": "document",
+    "source_start": 0,
+    "source_end": 19180,
+    "source_sha256": "5b7f6ab4d5f4cc778e4cb13cb5659b8621daf3960ab38d1186417b84c8967e31",
+    "back_matter_fraction": 0.4156412930135558,
+    "budgeted": true,
+    "planned_type": "选择题",
+    "raw_line": "{\n  \"question_type\": \"选择题\",\n  \"question\": \"下列关于胆管整形和（或）胆肠吻合术的适应证描述，正确的是：\",\n  \"options\": {\n    \"A\": \"适用于所有肝胆管结石病患者，无论是否合并胆管狭窄\",\n    \"B\": \"主要适应证为合并肝门部胆管狭窄且肝内病灶和上游胆管狭窄已去除的患者\",\n    \"C\": \"仅适用于复发性肝胆管结石病患者，且必须行开腹手术\",\n    \"D\": \"仅在患者肝功能Child-Pugh C级时才可考虑进行\"\n  },\n  \"answer\": \"B\"\n}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "选择题",
+      "question": "下列关于胆管整形和（或）胆肠吻合术的适应证描述，正确的是：",
+      "options": {
+        "A": "适用于所有肝胆管结石病患者，无论是否合并胆管狭窄",
+        "B": "主要适应证为合并肝门部胆管狭窄且肝内病灶和上游胆管狭窄已去除的患者",
+        "C": "仅适用于复发性肝胆管结石病患者，且必须行开腹手术",
+        "D": "仅在患者肝功能Child-Pugh C级时才可考虑进行"
+      },
+      "answer": "B"
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.49624060150375937,
+      "rouge_l": 0.49624060150375937,
+      "precision": 1.0,
+      "recall": 0.33,
+      "evidence": "推荐意见 9：胆管整形和（或）胆管空肠吻合术可在腹腔镜或机器人辅助腹腔镜下完成，其主要适应证为合并肝门部胆管狭窄且肝内病灶和上游胆管狭窄已去除的肝胆管结石病患者，也可作为部分复发性肝胆管结石病患者的确定性手术方式。"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.5949367088607594,
+      "back_matter_overlap_f1": 0.14814814814814814
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 5,
+      "内容完整性": 5,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 5
+    },
+    "status": "retained",
+    "exact_duplicate": false,
+    "near_duplicate": true
+  }
+]

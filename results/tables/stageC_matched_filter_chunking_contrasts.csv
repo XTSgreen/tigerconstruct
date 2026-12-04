@@ -1,0 +1,17 @@
+﻿shared_filter_state,metric,semantic,fixed_2000,semantic_minus_fixed
+both_filters,retained,30,34,-4
+both_filters,schema_validity_per_slot,0.95,0.95,0.0
+both_filters,retained_exact_dup_rate,0.0,0.0,0.0
+both_filters,retained_near_dup_rate,0.0,0.029411764705882353,-0.029411764705882353
+both_filters,contamination_retained,0.0,0.0,0.0
+both_filters,lexical_f1_retained,0.46096674615941624,0.418583058695135,0.04238368746428123
+both_filters,rouge_l_retained,0.4061173302146133,0.3628390657216033,0.04327826449301003
+both_filters,lexical_f1_yield,0.2304833730797081,0.23719706659390985,-0.006713693514201757
+neither_filter,retained,57,57,0
+neither_filter,schema_validity_per_slot,0.95,0.95,0.0
+neither_filter,retained_exact_dup_rate,0.0,0.0,0.0
+neither_filter,retained_near_dup_rate,0.0,0.017543859649122806,-0.017543859649122806
+neither_filter,contamination_retained,0.03508771929824561,0.017543859649122806,0.017543859649122806
+neither_filter,lexical_f1_retained,0.3319871701672832,0.3676394046769483,-0.03565223450966509
+neither_filter,rouge_l_retained,0.28508354918466483,0.3175894333078663,-0.03250588412320149
+neither_filter,lexical_f1_yield,0.31538781165891905,0.34925743444310103,-0.033869622784181985

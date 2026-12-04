@@ -1,0 +1,1 @@
+"""StrongConstruct core package."""

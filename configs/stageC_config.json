@@ -1,0 +1,24 @@
+{
+  "seed": 42,
+  "judge_batch_size": 4,
+  "bootstrap_replicates": 2000,
+  "ablation_items_per_arm": 60,
+  "window_chars": 2000,
+  "score_keep_min": 3,
+  "duplicate_similarity": 0.9,
+  "model": {
+    "load_in_4bit": true,
+    "bnb_4bit_quant_type": "nf4",
+    "bnb_4bit_compute_dtype": "bfloat16",
+    "bnb_4bit_use_double_quant": true,
+    "attn_implementation": "sdpa",
+    "enable_thinking": false,
+    "temperature": 0
+  },
+  "generation_batch_size": 3,
+  "generation_max_new_tokens": 480,
+  "back_matter_f1_min": 0.3,
+  "back_matter_f1_margin": 0.15,
+  "judge_max_batch_tokens": 6500,
+  "audit_low_lexical_precision": 0.2
+}

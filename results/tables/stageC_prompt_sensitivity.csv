@@ -1,0 +1,3 @@
+﻿variant,n_items,paired_cells,max_abs_dimension_mean_drift,mean_abs_drift_across_dimensions,mean_abs_item_cell_drift,changed_cells,changed_cell_rate,max_abs_type_dimension_mean_drift
+paraphrase_1,60,300,0.08333333333333333,0.06666666666666667,0.06666666666666667,18,0.06,0.26666666666666666
+paraphrase_2,60,300,0.3,0.10666666666666666,0.14666666666666667,44,0.14666666666666667,0.5333333333333333

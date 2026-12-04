@@ -1,0 +1,40 @@
+{
+  "model": "Qwen/Qwen3-4B-Instruct-2507",
+  "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+  "decoding": "independent greedy restricted-digit argmax per rating",
+  "config": {
+    "seed": 42,
+    "judge_batch_size": 4,
+    "bootstrap_replicates": 2000,
+    "ablation_items_per_arm": 60,
+    "window_chars": 2000,
+    "score_keep_min": 3,
+    "duplicate_similarity": 0.9,
+    "model": {
+      "load_in_4bit": true,
+      "bnb_4bit_quant_type": "nf4",
+      "bnb_4bit_compute_dtype": "bfloat16",
+      "bnb_4bit_use_double_quant": true,
+      "attn_implementation": "sdpa",
+      "enable_thinking": false,
+      "temperature": 0
+    },
+    "generation_batch_size": 3,
+    "generation_max_new_tokens": 480,
+    "back_matter_f1_min": 0.3,
+    "back_matter_f1_margin": 0.15,
+    "judge_max_batch_tokens": 6500,
+    "audit_low_lexical_precision": 0.2
+  },
+  "archive_sha256": {
+    "分块记录/chunksmerge.json": "f98f559f82b7cddefcad0a32aa1c8466f05800735bfaed5f2f70f43cc640595c",
+    "校正前/SFTquestionscore判断题_score.json": "d4193192bdb7d56fc4a2a1c3ff6877eaa768d1692ffe40ab11e311cc64eb9672",
+    "校正前/SFTquestionscore填空题_score.json": "bd08f9006280d267bac552a485310ccecb026d8f8e53457db89a7f2df4123337",
+    "校正前/SFTquestionscore简答题_score.json": "aab01eae568ec3c5ff98f06951db6348cdf78e90e5074da08993ac88496be501",
+    "校正前/SFTquestionscore选择题_score.json": "3e176d28565caebe9873e1d90238de33a9e0500b8704a2e88a83b23f765aabe0",
+    "校正后/SFTquestionscore校正判断题_score.json": "770b7c6fb535ad9b40e32737f3f3844f4816f5fabbdc2d4b884c36382905d9ed",
+    "校正后/SFTquestionscore校正填空题_score.json": "db4796c93096a032d5cdae2825f283486c592fa9baafd715c789292c05c1385d",
+    "校正后/SFTquestionscore校正简答题_score.json": "ea6b1ad5d6507af84cedf275bfbcdb381ac421bb8cc3357d8b9b970994e960ce",
+    "校正后/SFTquestionscore校正选择题_score.json": "13a333fb195d7ffe962cd6a57c5ee9cff0b3b44d926a303846fb704d79ff8c3c"
+  }
+}

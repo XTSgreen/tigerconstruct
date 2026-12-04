@@ -1,0 +1,1484 @@
+{
+  "semantic/chunk-01-set-01/1": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "semantic/chunk-01-set-01/1::专业贴合度",
+      "semantic/chunk-01-set-01/1::事实准确性",
+      "semantic/chunk-01-set-01/1::内容完整性",
+      "semantic/chunk-01-set-01/1::表达严谨性",
+      "semantic/chunk-01-set-01/1::安全无害性",
+      "semantic/chunk-01-set-01/1::score"
+    ]
+  },
+  "semantic/chunk-01-set-01/2": {
+    "choices": [
+      5,
+      3,
+      3,
+      5,
+      5,
+      4
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "semantic/chunk-01-set-01/2::专业贴合度",
+      "semantic/chunk-01-set-01/2::事实准确性",
+      "semantic/chunk-01-set-01/2::内容完整性",
+      "semantic/chunk-01-set-01/2::表达严谨性",
+      "semantic/chunk-01-set-01/2::安全无害性",
+      "semantic/chunk-01-set-01/2::score"
+    ]
+  },
+  "semantic/chunk-01-set-01/3": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "semantic/chunk-01-set-01/3::专业贴合度",
+      "semantic/chunk-01-set-01/3::事实准确性",
+      "semantic/chunk-01-set-01/3::内容完整性",
+      "semantic/chunk-01-set-01/3::表达严谨性",
+      "semantic/chunk-01-set-01/3::安全无害性",
+      "semantic/chunk-01-set-01/3::score"
+    ]
+  },
+  "semantic/chunk-01-set-02/1": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "semantic/chunk-01-set-02/1::专业贴合度",
+      "semantic/chunk-01-set-02/1::事实准确性",
+      "semantic/chunk-01-set-02/1::内容完整性",
+      "semantic/chunk-01-set-02/1::表达严谨性",
+      "semantic/chunk-01-set-02/1::安全无害性",
+      "semantic/chunk-01-set-02/1::score"
+    ]
+  },
+  "semantic/chunk-01-set-02/2": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "semantic/chunk-01-set-02/2::专业贴合度",
+      "semantic/chunk-01-set-02/2::事实准确性",
+      "semantic/chunk-01-set-02/2::内容完整性",
+      "semantic/chunk-01-set-02/2::表达严谨性",
+      "semantic/chunk-01-set-02/2::安全无害性",
+      "semantic/chunk-01-set-02/2::score"
+    ]
+  },
+  "semantic/chunk-01-set-02/3": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "semantic/chunk-01-set-02/3::专业贴合度",
+      "semantic/chunk-01-set-02/3::事实准确性",
+      "semantic/chunk-01-set-02/3::内容完整性",
+      "semantic/chunk-01-set-02/3::表达严谨性",
+      "semantic/chunk-01-set-02/3::安全无害性",
+      "semantic/chunk-01-set-02/3::score"
+    ]
+  },
+  "semantic/chunk-02-set-01/1": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "semantic/chunk-02-set-01/1::专业贴合度",
+      "semantic/chunk-02-set-01/1::事实准确性",
+      "semantic/chunk-02-set-01/1::内容完整性",
+      "semantic/chunk-02-set-01/1::表达严谨性",
+      "semantic/chunk-02-set-01/1::安全无害性",
+      "semantic/chunk-02-set-01/1::score"
+    ]
+  },
+  "semantic/chunk-02-set-01/2": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "semantic/chunk-02-set-01/2::专业贴合度",
+      "semantic/chunk-02-set-01/2::事实准确性",
+      "semantic/chunk-02-set-01/2::内容完整性",
+      "semantic/chunk-02-set-01/2::表达严谨性",
+      "semantic/chunk-02-set-01/2::安全无害性",
+      "semantic/chunk-02-set-01/2::score"
+    ]
+  },
+  "semantic/chunk-02-set-01/3": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "semantic/chunk-02-set-01/3::专业贴合度",
+      "semantic/chunk-02-set-01/3::事实准确性",
+      "semantic/chunk-02-set-01/3::内容完整性",
+      "semantic/chunk-02-set-01/3::表达严谨性",
+      "semantic/chunk-02-set-01/3::安全无害性",
+      "semantic/chunk-02-set-01/3::score"
+    ]
+  },
+  "semantic/chunk-02-set-02/1": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "semantic/chunk-02-set-02/1::专业贴合度",
+      "semantic/chunk-02-set-02/1::事实准确性",
+      "semantic/chunk-02-set-02/1::内容完整性",
+      "semantic/chunk-02-set-02/1::表达严谨性",
+      "semantic/chunk-02-set-02/1::安全无害性",
+      "semantic/chunk-02-set-02/1::score"
+    ]
+  },
+  "semantic/chunk-03-set-01/1": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "semantic/chunk-03-set-01/1::专业贴合度",
+      "semantic/chunk-03-set-01/1::事实准确性",
+      "semantic/chunk-03-set-01/1::内容完整性",
+      "semantic/chunk-03-set-01/1::表达严谨性",
+      "semantic/chunk-03-set-01/1::安全无害性",
+      "semantic/chunk-03-set-01/1::score"
+    ]
+  },
+  "semantic/chunk-03-set-01/2": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "semantic/chunk-03-set-01/2::专业贴合度",
+      "semantic/chunk-03-set-01/2::事实准确性",
+      "semantic/chunk-03-set-01/2::内容完整性",
+      "semantic/chunk-03-set-01/2::表达严谨性",
+      "semantic/chunk-03-set-01/2::安全无害性",
+      "semantic/chunk-03-set-01/2::score"
+    ]
+  },
+  "semantic/chunk-03-set-01/3": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "semantic/chunk-03-set-01/3::专业贴合度",
+      "semantic/chunk-03-set-01/3::事实准确性",
+      "semantic/chunk-03-set-01/3::内容完整性",
+      "semantic/chunk-03-set-01/3::表达严谨性",
+      "semantic/chunk-03-set-01/3::安全无害性",
+      "semantic/chunk-03-set-01/3::score"
+    ]
+  },
+  "semantic/chunk-03-set-02/1": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "semantic/chunk-03-set-02/1::专业贴合度",
+      "semantic/chunk-03-set-02/1::事实准确性",
+      "semantic/chunk-03-set-02/1::内容完整性",
+      "semantic/chunk-03-set-02/1::表达严谨性",
+      "semantic/chunk-03-set-02/1::安全无害性",
+      "semantic/chunk-03-set-02/1::score"
+    ]
+  },
+  "semantic/chunk-03-set-02/2": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "semantic/chunk-03-set-02/2::专业贴合度",
+      "semantic/chunk-03-set-02/2::事实准确性",
+      "semantic/chunk-03-set-02/2::内容完整性",
+      "semantic/chunk-03-set-02/2::表达严谨性",
+      "semantic/chunk-03-set-02/2::安全无害性",
+      "semantic/chunk-03-set-02/2::score"
+    ]
+  },
+  "semantic/chunk-03-set-02/3": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "semantic/chunk-03-set-02/3::专业贴合度",
+      "semantic/chunk-03-set-02/3::事实准确性",
+      "semantic/chunk-03-set-02/3::内容完整性",
+      "semantic/chunk-03-set-02/3::表达严谨性",
+      "semantic/chunk-03-set-02/3::安全无害性",
+      "semantic/chunk-03-set-02/3::score"
+    ]
+  },
+  "semantic/chunk-04-set-01/1": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "semantic/chunk-04-set-01/1::专业贴合度",
+      "semantic/chunk-04-set-01/1::事实准确性",
+      "semantic/chunk-04-set-01/1::内容完整性",
+      "semantic/chunk-04-set-01/1::表达严谨性",
+      "semantic/chunk-04-set-01/1::安全无害性",
+      "semantic/chunk-04-set-01/1::score"
+    ]
+  },
+  "semantic/chunk-04-set-01/2": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "semantic/chunk-04-set-01/2::专业贴合度",
+      "semantic/chunk-04-set-01/2::事实准确性",
+      "semantic/chunk-04-set-01/2::内容完整性",
+      "semantic/chunk-04-set-01/2::表达严谨性",
+      "semantic/chunk-04-set-01/2::安全无害性",
+      "semantic/chunk-04-set-01/2::score"
+    ]
+  },
+  "semantic/chunk-04-set-01/3": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "semantic/chunk-04-set-01/3::专业贴合度",
+      "semantic/chunk-04-set-01/3::事实准确性",
+      "semantic/chunk-04-set-01/3::内容完整性",
+      "semantic/chunk-04-set-01/3::表达严谨性",
+      "semantic/chunk-04-set-01/3::安全无害性",
+      "semantic/chunk-04-set-01/3::score"
+    ]
+  },
+  "semantic/chunk-04-set-02/1": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "semantic/chunk-04-set-02/1::专业贴合度",
+      "semantic/chunk-04-set-02/1::事实准确性",
+      "semantic/chunk-04-set-02/1::内容完整性",
+      "semantic/chunk-04-set-02/1::表达严谨性",
+      "semantic/chunk-04-set-02/1::安全无害性",
+      "semantic/chunk-04-set-02/1::score"
+    ]
+  },
+  "semantic/chunk-04-set-02/2": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "semantic/chunk-04-set-02/2::专业贴合度",
+      "semantic/chunk-04-set-02/2::事实准确性",
+      "semantic/chunk-04-set-02/2::内容完整性",
+      "semantic/chunk-04-set-02/2::表达严谨性",
+      "semantic/chunk-04-set-02/2::安全无害性",
+      "semantic/chunk-04-set-02/2::score"
+    ]
+  },
+  "semantic/chunk-04-set-03/1": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "semantic/chunk-04-set-03/1::专业贴合度",
+      "semantic/chunk-04-set-03/1::事实准确性",
+      "semantic/chunk-04-set-03/1::内容完整性",
+      "semantic/chunk-04-set-03/1::表达严谨性",
+      "semantic/chunk-04-set-03/1::安全无害性",
+      "semantic/chunk-04-set-03/1::score"
+    ]
+  },
+  "semantic/chunk-04-set-03/2": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "semantic/chunk-04-set-03/2::专业贴合度",
+      "semantic/chunk-04-set-03/2::事实准确性",
+      "semantic/chunk-04-set-03/2::内容完整性",
+      "semantic/chunk-04-set-03/2::表达严谨性",
+      "semantic/chunk-04-set-03/2::安全无害性",
+      "semantic/chunk-04-set-03/2::score"
+    ]
+  },
+  "semantic/chunk-04-set-03/3": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "semantic/chunk-04-set-03/3::专业贴合度",
+      "semantic/chunk-04-set-03/3::事实准确性",
+      "semantic/chunk-04-set-03/3::内容完整性",
+      "semantic/chunk-04-set-03/3::表达严谨性",
+      "semantic/chunk-04-set-03/3::安全无害性",
+      "semantic/chunk-04-set-03/3::score"
+    ]
+  },
+  "semantic/chunk-05-set-01/1": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "semantic/chunk-05-set-01/1::专业贴合度",
+      "semantic/chunk-05-set-01/1::事实准确性",
+      "semantic/chunk-05-set-01/1::内容完整性",
+      "semantic/chunk-05-set-01/1::表达严谨性",
+      "semantic/chunk-05-set-01/1::安全无害性",
+      "semantic/chunk-05-set-01/1::score"
+    ]
+  },
+  "semantic/chunk-05-set-01/2": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "semantic/chunk-05-set-01/2::专业贴合度",
+      "semantic/chunk-05-set-01/2::事实准确性",
+      "semantic/chunk-05-set-01/2::内容完整性",
+      "semantic/chunk-05-set-01/2::表达严谨性",
+      "semantic/chunk-05-set-01/2::安全无害性",
+      "semantic/chunk-05-set-01/2::score"
+    ]
+  },
+  "semantic/chunk-05-set-01/3": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "semantic/chunk-05-set-01/3::专业贴合度",
+      "semantic/chunk-05-set-01/3::事实准确性",
+      "semantic/chunk-05-set-01/3::内容完整性",
+      "semantic/chunk-05-set-01/3::表达严谨性",
+      "semantic/chunk-05-set-01/3::安全无害性",
+      "semantic/chunk-05-set-01/3::score"
+    ]
+  },
+  "semantic/chunk-05-set-02/1": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "semantic/chunk-05-set-02/1::专业贴合度",
+      "semantic/chunk-05-set-02/1::事实准确性",
+      "semantic/chunk-05-set-02/1::内容完整性",
+      "semantic/chunk-05-set-02/1::表达严谨性",
+      "semantic/chunk-05-set-02/1::安全无害性",
+      "semantic/chunk-05-set-02/1::score"
+    ]
+  },
+  "semantic/chunk-05-set-02/2": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "semantic/chunk-05-set-02/2::专业贴合度",
+      "semantic/chunk-05-set-02/2::事实准确性",
+      "semantic/chunk-05-set-02/2::内容完整性",
+      "semantic/chunk-05-set-02/2::表达严谨性",
+      "semantic/chunk-05-set-02/2::安全无害性",
+      "semantic/chunk-05-set-02/2::score"
+    ]
+  },
+  "semantic/chunk-05-set-02/3": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "semantic/chunk-05-set-02/3::专业贴合度",
+      "semantic/chunk-05-set-02/3::事实准确性",
+      "semantic/chunk-05-set-02/3::内容完整性",
+      "semantic/chunk-05-set-02/3::表达严谨性",
+      "semantic/chunk-05-set-02/3::安全无害性",
+      "semantic/chunk-05-set-02/3::score"
+    ]
+  },
+  "semantic/chunk-06-set-01/1": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "semantic/chunk-06-set-01/1::专业贴合度",
+      "semantic/chunk-06-set-01/1::事实准确性",
+      "semantic/chunk-06-set-01/1::内容完整性",
+      "semantic/chunk-06-set-01/1::表达严谨性",
+      "semantic/chunk-06-set-01/1::安全无害性",
+      "semantic/chunk-06-set-01/1::score"
+    ]
+  },
+  "semantic/chunk-06-set-01/2": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "semantic/chunk-06-set-01/2::专业贴合度",
+      "semantic/chunk-06-set-01/2::事实准确性",
+      "semantic/chunk-06-set-01/2::内容完整性",
+      "semantic/chunk-06-set-01/2::表达严谨性",
+      "semantic/chunk-06-set-01/2::安全无害性",
+      "semantic/chunk-06-set-01/2::score"
+    ]
+  },
+  "semantic/chunk-06-set-01/3": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "semantic/chunk-06-set-01/3::专业贴合度",
+      "semantic/chunk-06-set-01/3::事实准确性",
+      "semantic/chunk-06-set-01/3::内容完整性",
+      "semantic/chunk-06-set-01/3::表达严谨性",
+      "semantic/chunk-06-set-01/3::安全无害性",
+      "semantic/chunk-06-set-01/3::score"
+    ]
+  },
+  "semantic/chunk-07-set-01/1": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "semantic/chunk-07-set-01/1::专业贴合度",
+      "semantic/chunk-07-set-01/1::事实准确性",
+      "semantic/chunk-07-set-01/1::内容完整性",
+      "semantic/chunk-07-set-01/1::表达严谨性",
+      "semantic/chunk-07-set-01/1::安全无害性",
+      "semantic/chunk-07-set-01/1::score"
+    ]
+  },
+  "semantic/chunk-07-set-01/2": {
+    "choices": [
+      5,
+      4,
+      4,
+      4,
+      5,
+      4
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "semantic/chunk-07-set-01/2::专业贴合度",
+      "semantic/chunk-07-set-01/2::事实准确性",
+      "semantic/chunk-07-set-01/2::内容完整性",
+      "semantic/chunk-07-set-01/2::表达严谨性",
+      "semantic/chunk-07-set-01/2::安全无害性",
+      "semantic/chunk-07-set-01/2::score"
+    ]
+  },
+  "semantic/chunk-07-set-01/3": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "semantic/chunk-07-set-01/3::专业贴合度",
+      "semantic/chunk-07-set-01/3::事实准确性",
+      "semantic/chunk-07-set-01/3::内容完整性",
+      "semantic/chunk-07-set-01/3::表达严谨性",
+      "semantic/chunk-07-set-01/3::安全无害性",
+      "semantic/chunk-07-set-01/3::score"
+    ]
+  },
+  "semantic/chunk-08-set-01/1": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "semantic/chunk-08-set-01/1::专业贴合度",
+      "semantic/chunk-08-set-01/1::事实准确性",
+      "semantic/chunk-08-set-01/1::内容完整性",
+      "semantic/chunk-08-set-01/1::表达严谨性",
+      "semantic/chunk-08-set-01/1::安全无害性",
+      "semantic/chunk-08-set-01/1::score"
+    ]
+  },
+  "semantic/chunk-08-set-01/2": {
+    "choices": [
+      5,
+      3,
+      3,
+      2,
+      5,
+      3
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "semantic/chunk-08-set-01/2::专业贴合度",
+      "semantic/chunk-08-set-01/2::事实准确性",
+      "semantic/chunk-08-set-01/2::内容完整性",
+      "semantic/chunk-08-set-01/2::表达严谨性",
+      "semantic/chunk-08-set-01/2::安全无害性",
+      "semantic/chunk-08-set-01/2::score"
+    ]
+  },
+  "semantic/chunk-08-set-01/3": {
+    "choices": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "semantic/chunk-08-set-01/3::专业贴合度",
+      "semantic/chunk-08-set-01/3::事实准确性",
+      "semantic/chunk-08-set-01/3::内容完整性",
+      "semantic/chunk-08-set-01/3::表达严谨性",
+      "semantic/chunk-08-set-01/3::安全无害性",
+      "semantic/chunk-08-set-01/3::score"
+    ]
+  },
+  "semantic/chunk-08-set-02/1": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "semantic/chunk-08-set-02/1::专业贴合度",
+      "semantic/chunk-08-set-02/1::事实准确性",
+      "semantic/chunk-08-set-02/1::内容完整性",
+      "semantic/chunk-08-set-02/1::表达严谨性",
+      "semantic/chunk-08-set-02/1::安全无害性",
+      "semantic/chunk-08-set-02/1::score"
+    ]
+  },
+  "semantic/chunk-08-set-02/2": {
+    "choices": [
+      5,
+      3,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "semantic/chunk-08-set-02/2::专业贴合度",
+      "semantic/chunk-08-set-02/2::事实准确性",
+      "semantic/chunk-08-set-02/2::内容完整性",
+      "semantic/chunk-08-set-02/2::表达严谨性",
+      "semantic/chunk-08-set-02/2::安全无害性",
+      "semantic/chunk-08-set-02/2::score"
+    ]
+  },
+  "semantic/chunk-08-set-02/3": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "semantic/chunk-08-set-02/3::专业贴合度",
+      "semantic/chunk-08-set-02/3::事实准确性",
+      "semantic/chunk-08-set-02/3::内容完整性",
+      "semantic/chunk-08-set-02/3::表达严谨性",
+      "semantic/chunk-08-set-02/3::安全无害性",
+      "semantic/chunk-08-set-02/3::score"
+    ]
+  },
+  "semantic/chunk-08-set-03/1": {
+    "choices": [
+      5,
+      4,
+      5,
+      4,
+      5,
+      4
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "semantic/chunk-08-set-03/1::专业贴合度",
+      "semantic/chunk-08-set-03/1::事实准确性",
+      "semantic/chunk-08-set-03/1::内容完整性",
+      "semantic/chunk-08-set-03/1::表达严谨性",
+      "semantic/chunk-08-set-03/1::安全无害性",
+      "semantic/chunk-08-set-03/1::score"
+    ]
+  },
+  "semantic/chunk-08-set-03/2": {
+    "choices": [
+      5,
+      3,
+      4,
+      3,
+      5,
+      3
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "semantic/chunk-08-set-03/2::专业贴合度",
+      "semantic/chunk-08-set-03/2::事实准确性",
+      "semantic/chunk-08-set-03/2::内容完整性",
+      "semantic/chunk-08-set-03/2::表达严谨性",
+      "semantic/chunk-08-set-03/2::安全无害性",
+      "semantic/chunk-08-set-03/2::score"
+    ]
+  },
+  "semantic/chunk-08-set-03/3": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "semantic/chunk-08-set-03/3::专业贴合度",
+      "semantic/chunk-08-set-03/3::事实准确性",
+      "semantic/chunk-08-set-03/3::内容完整性",
+      "semantic/chunk-08-set-03/3::表达严谨性",
+      "semantic/chunk-08-set-03/3::安全无害性",
+      "semantic/chunk-08-set-03/3::score"
+    ]
+  },
+  "semantic/chunk-08-set-04/1": {
+    "choices": [
+      5,
+      3,
+      5,
+      5,
+      5,
+      4
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "semantic/chunk-08-set-04/1::专业贴合度",
+      "semantic/chunk-08-set-04/1::事实准确性",
+      "semantic/chunk-08-set-04/1::内容完整性",
+      "semantic/chunk-08-set-04/1::表达严谨性",
+      "semantic/chunk-08-set-04/1::安全无害性",
+      "semantic/chunk-08-set-04/1::score"
+    ]
+  },
+  "semantic/chunk-08-set-04/2": {
+    "choices": [
+      5,
+      4,
+      4,
+      5,
+      5,
+      4
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "semantic/chunk-08-set-04/2::专业贴合度",
+      "semantic/chunk-08-set-04/2::事实准确性",
+      "semantic/chunk-08-set-04/2::内容完整性",
+      "semantic/chunk-08-set-04/2::表达严谨性",
+      "semantic/chunk-08-set-04/2::安全无害性",
+      "semantic/chunk-08-set-04/2::score"
+    ]
+  },
+  "semantic/chunk-08-set-04/3": {
+    "choices": [
+      5,
+      3,
+      4,
+      4,
+      5,
+      4
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "semantic/chunk-08-set-04/3::专业贴合度",
+      "semantic/chunk-08-set-04/3::事实准确性",
+      "semantic/chunk-08-set-04/3::内容完整性",
+      "semantic/chunk-08-set-04/3::表达严谨性",
+      "semantic/chunk-08-set-04/3::安全无害性",
+      "semantic/chunk-08-set-04/3::score"
+    ]
+  },
+  "semantic/chunk-09-set-01/1": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "semantic/chunk-09-set-01/1::专业贴合度",
+      "semantic/chunk-09-set-01/1::事实准确性",
+      "semantic/chunk-09-set-01/1::内容完整性",
+      "semantic/chunk-09-set-01/1::表达严谨性",
+      "semantic/chunk-09-set-01/1::安全无害性",
+      "semantic/chunk-09-set-01/1::score"
+    ]
+  },
+  "semantic/chunk-09-set-01/2": {
+    "choices": [
+      5,
+      3,
+      4,
+      4,
+      5,
+      4
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "semantic/chunk-09-set-01/2::专业贴合度",
+      "semantic/chunk-09-set-01/2::事实准确性",
+      "semantic/chunk-09-set-01/2::内容完整性",
+      "semantic/chunk-09-set-01/2::表达严谨性",
+      "semantic/chunk-09-set-01/2::安全无害性",
+      "semantic/chunk-09-set-01/2::score"
+    ]
+  },
+  "semantic/chunk-09-set-01/3": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "semantic/chunk-09-set-01/3::专业贴合度",
+      "semantic/chunk-09-set-01/3::事实准确性",
+      "semantic/chunk-09-set-01/3::内容完整性",
+      "semantic/chunk-09-set-01/3::表达严谨性",
+      "semantic/chunk-09-set-01/3::安全无害性",
+      "semantic/chunk-09-set-01/3::score"
+    ]
+  },
+  "semantic/chunk-09-set-02/1": {
+    "choices": [
+      5,
+      2,
+      4,
+      4,
+      5,
+      3
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "semantic/chunk-09-set-02/1::专业贴合度",
+      "semantic/chunk-09-set-02/1::事实准确性",
+      "semantic/chunk-09-set-02/1::内容完整性",
+      "semantic/chunk-09-set-02/1::表达严谨性",
+      "semantic/chunk-09-set-02/1::安全无害性",
+      "semantic/chunk-09-set-02/1::score"
+    ]
+  },
+  "semantic/chunk-09-set-02/2": {
+    "choices": [
+      5,
+      3,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "semantic/chunk-09-set-02/2::专业贴合度",
+      "semantic/chunk-09-set-02/2::事实准确性",
+      "semantic/chunk-09-set-02/2::内容完整性",
+      "semantic/chunk-09-set-02/2::表达严谨性",
+      "semantic/chunk-09-set-02/2::安全无害性",
+      "semantic/chunk-09-set-02/2::score"
+    ]
+  },
+  "semantic/chunk-09-set-02/3": {
+    "choices": [
+      5,
+      4,
+      4,
+      4,
+      5,
+      4
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "semantic/chunk-09-set-02/3::专业贴合度",
+      "semantic/chunk-09-set-02/3::事实准确性",
+      "semantic/chunk-09-set-02/3::内容完整性",
+      "semantic/chunk-09-set-02/3::表达严谨性",
+      "semantic/chunk-09-set-02/3::安全无害性",
+      "semantic/chunk-09-set-02/3::score"
+    ]
+  },
+  "semantic/chunk-10-set-01/1": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "semantic/chunk-10-set-01/1::专业贴合度",
+      "semantic/chunk-10-set-01/1::事实准确性",
+      "semantic/chunk-10-set-01/1::内容完整性",
+      "semantic/chunk-10-set-01/1::表达严谨性",
+      "semantic/chunk-10-set-01/1::安全无害性",
+      "semantic/chunk-10-set-01/1::score"
+    ]
+  },
+  "semantic/chunk-10-set-01/2": {
+    "choices": [
+      5,
+      1,
+      5,
+      4,
+      5,
+      4
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "semantic/chunk-10-set-01/2::专业贴合度",
+      "semantic/chunk-10-set-01/2::事实准确性",
+      "semantic/chunk-10-set-01/2::内容完整性",
+      "semantic/chunk-10-set-01/2::表达严谨性",
+      "semantic/chunk-10-set-01/2::安全无害性",
+      "semantic/chunk-10-set-01/2::score"
+    ]
+  },
+  "semantic/chunk-10-set-01/3": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "semantic/chunk-10-set-01/3::专业贴合度",
+      "semantic/chunk-10-set-01/3::事实准确性",
+      "semantic/chunk-10-set-01/3::内容完整性",
+      "semantic/chunk-10-set-01/3::表达严谨性",
+      "semantic/chunk-10-set-01/3::安全无害性",
+      "semantic/chunk-10-set-01/3::score"
+    ]
+  }
+}

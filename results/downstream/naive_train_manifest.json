@@ -1,0 +1,19 @@
+{
+  "signature": "e219e6f962295bf91698eff24ceb79643c8f161e5da23e314d0dafbf5a7842ae",
+  "sha256": "daf711f7154f3d46a6301266643b0376d6d2ccc81e76984207bcd68ac3460c58",
+  "count": 204,
+  "model": {
+    "id": "Qwen/Qwen3-4B-Instruct-2507",
+    "revision": "cdbee75f17c01a7cc42f958dc650907174af0554"
+  },
+  "source_file": "分块记录/chunksmerge.json",
+  "source_sha256": "f98f559f82b7cddefcad0a32aa1c8466f05800735bfaed5f2f70f43cc640595c",
+  "window_chars": 2000,
+  "window_count": 10,
+  "windowing": "Concatenate original texts by chunk ID with one newline at each boundary. Slice non-overlapping windows by Python Unicode code point, retaining the final short window. Use equal-width anchors to allocate all 204 items.",
+  "generated_count": 204,
+  "verbatim_fallback_count": 0,
+  "distinct_normalized_stems": 199,
+  "max_new_tokens": 96,
+  "effective_batch_size": 6
+}

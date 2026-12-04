@@ -1,0 +1,69 @@
+model:
+  id: Qwen/Qwen3-4B-Instruct-2507
+  revision: cdbee75f17c01a7cc42f958dc650907174af0554
+  local_files_only: true
+  enable_thinking: false
+  attn_implementation: sdpa
+  load_in_4bit: true
+  bnb_4bit_quant_type: nf4
+  bnb_4bit_compute_dtype: bfloat16
+  bnb_4bit_use_double_quant: true
+
+source_root: D:/.work/Archived/tigerconstruct_revision/07_SmartMM下游验证/训练数据
+source_files:
+  SFTquestionscore校正课本选择题.json: single_choice
+  SFTquestionscore校正课本判断题.json: true_false
+  SFTquestionscore校正课本填空题.json: fill_blank
+  SFTquestionscore校正课本简答题.json: short_answer
+  习题集选择题.json: single_choice
+source_chunk_scores: chunksscore校正课本.json
+
+training:
+  items_per_arm: 1500
+  items_by_format:
+    single_choice: 400
+    true_false: 425
+    fill_blank: 400
+    short_answer: 275
+  sample_seed: 32026
+  curated_chunk_score: 5
+  seeds: [42, 43, 44]
+  r: 16
+  lora_alpha: 32
+  lora_dropout: 0.05
+  target_modules: [q_proj, k_proj, v_proj, o_proj]
+  lr: 0.00005
+  epochs: 2
+  warmup_ratio: 0.05
+  weight_decay: 0.02
+  max_grad_norm: 1.0
+  max_seq_len: 384
+  batch_size: 1
+  gradient_accumulation_steps: 8
+  effective_batch_size: 8
+  gradient_checkpointing: false
+  assistant_only_loss: true
+  bf16: true
+  optimizer: AdamW
+  scheduler: cosine
+
+evaluation:
+  dataset_id: FreedomIntelligence/CMB
+  revision: 935fbc09edf1303d89872b21265ff597f426ac0d
+  questions_file: CMB-Exam/CMB-test/CMB-test-choice-question-merge.json
+  questions_sha256: 99e6e858dd1955fe2b27fd1da75a7be8fbf6d27059fdb8cf61bc28383a68129c
+  answers_sha256: 42130b20f7660a83dd92f3c005eb6a8ef1221c98d9b27d3351204143944b532f
+  general_sha256: 397e17843ae9be55416a514ac85193f076e0f1b37578832a4350c0263b150cdb
+  microbiology_n: 180
+  general_n: 150
+  benchmark_seed: 42
+  batch_size: 12
+  bootstrap_replicates: 20000
+  bootstrap_seed: 62026
+  stem_similarity_threshold: 0.60
+  stem_ngram: 8
+  scope: Clinical diagnosis, treatment, prevention, and routine interpretation of microbiology or infectious disease findings. Excludes operational pathogen manipulation and dissemination content.
+  target_pattern: 微生物|细菌|病毒|真菌|病原|传染病|寄生虫|抗感染|抗菌|疫苗|败血症|脓毒症|革兰|结核|肺炎|肝炎|脑膜炎|流感|念珠菌|链球菌|葡萄球菌|杆菌|螺旋体|支原体|衣原体|立克次体|百日咳|白喉|破伤风|猩红热|疟疾|菌痢|伤寒|麻疹|风疹|水痘|带状疱疹|腮腺炎|艾滋|梅毒|淋病|沙门菌|弧菌|诺如|轮状|手足口|抗体|免疫球蛋白|免疫反应
+  target_subject_pattern: 微生物|传染病|感染科
+  clinical_pattern: 诊断|确诊|鉴别|临床|症状|体征|治疗|用药|首选|药物|抗生素|预防|免疫应答|免疫反应|免疫球蛋白|抗体|抗原|疫苗|接种|检验|检查|检测|血清|感染|发热|病人|患者|病儿|患儿|病原体|病例|医院
+  outside_scope_pattern: 培养基|增殖|扩增|传代|复苏|分离培养|培养条件|培养方法|培养温度|培养时间|培养技术|培养物|接种.{0,7}(培养|细胞|鸡胚)|滴度|提高.{0,10}产量|工程|基因|重组|改造|嵌合|复制|毒力|毒素|气溶胶|传播途径|传播方式|传播机制|传播效率|灭活方法|灭活条件|灭活温度|灭活后|抗原漂移|抗原转变|宿主范围|免疫逃逸|克隆|载体|材料与方法|侵袭力|耐热性|病毒分离|致病机制|结合受体|入侵|生物武器|生物战|炭疽|鼠疫|埃博拉|马尔堡|天花|鼻疽|土拉|汉坦|尼帕|亨德拉|禽流感|非典|冠状病毒|肉毒|脑炎病毒

@@ -1,0 +1,114 @@
+model:
+  id: Qwen/Qwen3-4B-Instruct-2507
+  revision: cdbee75f17c01a7cc42f958dc650907174af0554
+  enable_thinking: false
+  attn_implementation: sdpa
+  load_in_4bit: true
+  bnb_4bit_quant_type: nf4
+  bnb_4bit_compute_dtype: bfloat16
+  bnb_4bit_use_double_quant: true
+
+source_root: D:/.work/Archived/tigerconstruct_revision
+
+training:
+  seeds: [42, 43, 44]
+  r: 8
+  lora_alpha: 16
+  lora_dropout: 0.05
+  target_modules: [q_proj, k_proj, v_proj, o_proj, gate_proj, up_proj, down_proj]
+  lr: 0.00003
+  epochs: 2
+  warmup_ratio: 0.1
+  weight_decay: 0.05
+  max_grad_norm: 0.5
+  max_seq_len: 512
+  batch_size: 4
+  effective_batch_size: 8
+  gradient_checkpointing: true
+  bf16: true
+  optimizer: AdamW
+  scheduler: cosine
+
+evaluation:
+  cmb_batch_size: 12
+  biliary_stem_pattern: 胆囊|胆总管|胆管|胆道|胆系|胆胰|胆汁|胆源|胆石|胆结石|胆绞痛|胆瘘|胆漏|胆肠|胆酸|胆盐|淤胆|胆淤|cholang|biliary|gallstone|gallbladder|bile[ -]?duct|cholec|cholel
+  clinical_seeds: [42]
+  generation_batch_size: 12
+  max_new_tokens: 256
+  temperature: 0.0
+  judge_batch_size: 8
+  judge_shuffle_seed: 1642
+
+# Zero-based source rows identified in the question/answer/option overlap review.
+# Exclude rows that contain the central answer to a clinical evaluation item.
+clinical_overlap:
+  naive_data_lora_opt:
+    4: ['naive:027', 'naive:092']
+    8: ['naive:110']
+    24: ['naive:082']
+    36: ['naive:028']
+  uncorrected_pre_lora_opt:
+    4: ['校正前/SFTquestionscore判断题_score.json:13', '校正前/SFTquestionscore填空题_score.json:14', '校正前/SFTquestionscore简答题_score.json:13', '校正前/SFTquestionscore简答题_score.json:45', '校正前/SFTquestionscore简答题_score.json:60', '校正前/SFTquestionscore选择题_score.json:13']
+    8: ['校正前/SFTquestionscore填空题_score.json:54', '校正前/SFTquestionscore简答题_score.json:55']
+    24: ['校正前/SFTquestionscore判断题_score.json:44']
+    28: ['校正前/SFTquestionscore简答题_score.json:59']
+    36: ['校正前/SFTquestionscore判断题_score.json:15', '校正前/SFTquestionscore简答题_score.json:14']
+  corrected_post_lora_opt:
+    4: ['校正后/SFTquestionscore校正判断题_score.json:6', '校正后/SFTquestionscore校正填空题_score.json:7', '校正后/SFTquestionscore校正简答题_score.json:6', '校正后/SFTquestionscore校正简答题_score.json:37', '校正后/SFTquestionscore校正选择题_score.json:6']
+    8: ['校正后/SFTquestionscore校正判断题_score.json:48', '校正后/SFTquestionscore校正填空题_score.json:48', '校正后/SFTquestionscore校正简答题_score.json:49', '校正后/SFTquestionscore校正选择题_score.json:49']
+    24: ['校正后/SFTquestionscore校正判断题_score.json:34']
+    36: ['校正后/SFTquestionscore校正判断题_score.json:8', '校正后/SFTquestionscore校正简答题_score.json:7']
+
+# Reference concept groups by clinical item ID, specified before model evaluation.
+# A concept group receives credit if at least one literal alias is present.
+clinical_keywords:
+  1: [胆囊管梗阻|胆囊管阻塞, 结石, 细菌感染|细菌入侵]
+  2: [胆道系统|胆道, 胆囊, 胆管, 胆固醇, 胆色素, 钙盐]
+  3: [胆管炎, 全身感染|脓毒症, 肝损害|肝损伤, 胆源性胰腺炎]
+  4: [解除胆道梗阻|解除梗阻, 取尽结石|清除结石|取净结石, 引流, 预防结石复发|预防复发|防止复发, 抗生素]
+  5: [胆管分支, 胆管狭窄, 胆管损伤, 胆管结石, 胆道系统变异|胆道变异, 梗阻的定位|梗阻定位|梗阻部位]
+  6: [胆囊癌, 器官移植, 免疫抑制, 体质量迅速下降|体重快速下降|体重迅速下降, 瓷化胆囊|瓷性胆囊]
+  7: [超声]
+  8: [胆汁培养, 药物敏感试验|药敏试验|药敏, 耐药]
+  9: [残余结石|残留结石, Oddi括约肌狭窄, 胆囊管残留, 胆道功能紊乱|Oddi括约肌痉挛]
+  10: [瘦素|LEP, TNF-α|肿瘤坏死因子]
+  11: [乳头切开|括约肌切开, 取石|清除结石|清除胆总管内结, 异物, 扩张, 引流]
+  12: [6~8次|6至8次|6-8次|6—8次|6到8次|6～8次]
+  13: [胆囊壁增厚, 阴性结石|阴性的结石, 89%]
+  14: [疏肝理气, 利胆排石, 柴胡疏肝散]
+  15: [胆囊壁增厚, 毛糙|粗糙, 强回声, 声影]
+  16: [症状可能很轻微|症状轻微|症状很轻微|轻微症状|症状较轻, 无症状|无明显症状|无自觉]
+  17: [胆囊管梗阻|胆囊管阻塞, 胆囊结石|结石嵌顿, 细菌感染|致病菌|细菌逆行]
+  18: [创伤, 烧伤, 胃肠外营养|肠外营养, 手术后|术后, 胆汁淤滞|胆汁淤积, 缺血]
+  19: [拉氧头孢钠, 舒胆片, 95.00%|95%, 72.50%|72.5%, 恶心呕吐, 疼痛, 发热]
+  20: [解痉, 镇痛|止痛, 驱虫, 抗生素|抗感染, 十二指肠镜|内镜]
+  21: [脂/水基物质图|物质分解, 单能量图|单能图, 阴性结石, 分析其结石成分|分析结石成分|判断结石成分]
+  22: [胆囊肠道瘘|胆囊肠瘘, 胆管梗阻, 胆囊胆管瘘, 幽门梗阻]
+  23: [延胡索, 郁金, 木香]
+  24: [断面淤血|切面淤血|切缘淤血]
+  25: [善太息|叹息, 恶心, 嗳气, 乏力]
+  26: [液性暗区|液性对比, 胃肠内空气|胃肠气体|肠气|胃肠道气体]
+  27: [外科会诊|外科评估]
+  28: [炎症|胆管炎, 狭窄, 梗阻]
+  29: [并发症, 胆囊癌]
+  30: [结石移动|结石移位|结石嵌顿, 梗阻|阻塞, 油脂餐|高脂饮食|油腻食物, 恶心, 呕吐]
+  31: [胆总管, 主胰管, 汇合, 胆管括约肌, 胰管括约肌, 壶腹括约肌]
+  32: [理气消胀, 枳实, 厚朴]
+  33: [胆固醇结石, 小于3mm|<3mm, 加速结石的溶解|加速结石溶解|促进结石溶解]
+  34: [右胁, 剑突下, 肩背, 食欲不振|纳差, 遇怒加重|情绪激动加重]
+  35: [外压|外部压迫|压迫胆总管|压迫肝总管, 梗阻, 没有瘘|无瘘|未形成瘘]
+  36: [结石复发|结石和胆管狭窄复发, 胆管狭窄, 癌变]
+  37: [胆囊十二指肠瘘|胆囊肠瘘|瘘管, 结石进入肠道|结石通过瘘管|结石经瘘]
+  38: [胆囊肿大|胆囊增大, 胆囊萎缩|胆囊常呈萎缩, 不能触及|触不到|不可触及]
+  39: [右上腹, 腹胀, 嗳气, 厌油腻, 压痛, 叩击痛]
+  40: [不显影, 胆囊管, 结石影, 形态, 颈部显影]
+  41: [低脂, 低热量|低能量, 定量, 定时|规律饮食]
+  42: [胆总管, 胰管, 开放, 反流|逆流]
+  43: [湿热, 疏泄, 黄疸, 腹胀, 大便秘结|便秘, 小便赤涩|尿赤, 清热祛湿|清热利湿, 利胆排石]
+  44: [并发症, 切开胆总管|胆总管切开, 取虫, 引流, 驱虫]
+  45: [三焦, 脾, 王不留行籽, 胶布, 两侧交替|两耳交替, 15~20次|15-20次|15至20次]
+  46: [舌质红绛|舌红绛, 黄燥, 弦数]
+  47: [肝外胆管, 原发性, 继发性, 胆色素, 蛔虫, 胆囊]
+  48: [头晕目眩|头晕, 心烦易怒|易怒, 肢体困倦|困倦, 纳食减少|食欲减退, 失眠, 多梦]
+  49: [结石增大|结石增长, 进展]
+  50: [急性胆囊炎, 坏疽, 气肿, 脓肿, 穿孔]

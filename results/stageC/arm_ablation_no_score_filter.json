@@ -1,0 +1,2815 @@
+[
+  {
+    "record": "semantic/chunk-01-set-01/1",
+    "request": "chunk-01-set-01",
+    "slot": 1,
+    "block_id": "chunk-01",
+    "source_start": 0,
+    "source_end": 2479,
+    "source_sha256": "f12a2140ca7b556f2e641eaf522db5a20a3b9f40a7dc91c90c4bd2655ac984d8",
+    "back_matter_fraction": 0.0,
+    "budgeted": true,
+    "planned_type": "简答题",
+    "raw_line": "{\"question_type\":\"简答题\",\"question\":\"肝胆管结石病在我国的高发区域有哪些？\",\"answer\":\"我国西南、华南、长江流域和东南沿海地区。\"}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "简答题",
+      "question": "肝胆管结石病在我国的高发区域有哪些？",
+      "answer": "我国西南、华南、长江流域和东南沿海地区。",
+      "options": {}
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.576271186440678,
+      "rouge_l": 0.576271186440678,
+      "precision": 1.0,
+      "recall": 0.40476190476190477,
+      "evidence": "肝胆管结石病多见于东南亚地区 以我国西南华南 长江流域和东南沿海地区为代表的部分区域高发。"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.7368421052631579,
+      "back_matter_overlap_f1": 0.2619047619047619
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 5,
+      "内容完整性": 5,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 5
+    },
+    "status": "retained",
+    "exact_duplicate": false,
+    "near_duplicate": false
+  },
+  {
+    "record": "semantic/chunk-01-set-01/2",
+    "request": "chunk-01-set-01",
+    "slot": 2,
+    "block_id": "chunk-01",
+    "source_start": 0,
+    "source_end": 2479,
+    "source_sha256": "f12a2140ca7b556f2e641eaf522db5a20a3b9f40a7dc91c90c4bd2655ac984d8",
+    "back_matter_fraction": 0.0,
+    "budgeted": true,
+    "planned_type": "判断题",
+    "raw_line": "{\"question_type\":\"判断题\",\"question\":\"腹腔镜治疗肝胆管结石病的专家共识（2013版）已能涵盖当前微创治疗领域的最新进展。\",\"answer\":\"错误\"}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "判断题",
+      "question": "腹腔镜治疗肝胆管结石病的专家共识（2013版）已能涵盖当前微创治疗领域的最新进展。",
+      "answer": "错误",
+      "options": {}
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.4642857142857143,
+      "rouge_l": 0.35714285714285715,
+      "precision": 0.37142857142857144,
+      "recall": 0.6190476190476191,
+      "evidence": "·指南与共识· # 肝胆管结石病微创手术治疗指南（2019 版）"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.36024844720496896,
+      "back_matter_overlap_f1": 0.3157894736842105
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 3,
+      "内容完整性": 3,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 4
+    },
+    "status": "retained",
+    "exact_duplicate": false,
+    "near_duplicate": false
+  },
+  {
+    "record": "semantic/chunk-01-set-01/3",
+    "request": "chunk-01-set-01",
+    "slot": 3,
+    "block_id": "chunk-01",
+    "source_start": 0,
+    "source_end": 2479,
+    "source_sha256": "f12a2140ca7b556f2e641eaf522db5a20a3b9f40a7dc91c90c4bd2655ac984d8",
+    "back_matter_fraction": 0.0,
+    "budgeted": true,
+    "planned_type": "填空题",
+    "raw_line": "{\"question_type\":\"填空题\",\"question\":\"根据指南，肝胆管结石病微创手术治疗指南（2019版）将原专家共识更名为____。\",\"answer\":\"肝胆管结石病微创手术治疗指南（2019版）\"}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "填空题",
+      "question": "根据指南，肝胆管结石病微创手术治疗指南（2019版）将原专家共识更名为____。",
+      "answer": "肝胆管结石病微创手术治疗指南（2019版）",
+      "options": {}
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 1.0,
+      "rouge_l": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "evidence": "# 肝胆管结石病微创手术治疗指南（2019 版）"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.6060606060606061,
+      "back_matter_overlap_f1": 0.4857142857142857
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 5,
+      "内容完整性": 5,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 5
+    },
+    "status": "retained",
+    "exact_duplicate": false,
+    "near_duplicate": false
+  },
+  {
+    "record": "semantic/chunk-01-set-02/1",
+    "request": "chunk-01-set-02",
+    "slot": 1,
+    "block_id": "chunk-01",
+    "source_start": 0,
+    "source_end": 2479,
+    "source_sha256": "f12a2140ca7b556f2e641eaf522db5a20a3b9f40a7dc91c90c4bd2655ac984d8",
+    "back_matter_fraction": 0.0,
+    "budgeted": true,
+    "planned_type": "选择题",
+    "raw_line": "{\n  \"question_type\": \"选择题\",\n  \"question\": \"根据《肝胆管结石病微创手术治疗指南（2019版）》，下列哪项是推动肝胆管结石病微创治疗发展的重要因素？\",\n  \"answer\": \"D\",\n  \"options\": {\"A\": \"传统开腹手术技术的普及\", \"B\": \"缺乏明确的诊断与治疗规范\", \"C\": \"欧美国家对该病的高发病率\", \"D\": \"精准外科、数字医学和加速康复外科理念的融入\"}\n}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "选择题",
+      "question": "根据《肝胆管结石病微创手术治疗指南（2019版）》，下列哪项是推动肝胆管结石病微创治疗发展的重要因素？",
+      "answer": "D",
+      "options": {
+        "A": "传统开腹手术技术的普及",
+        "B": "缺乏明确的诊断与治疗规范",
+        "C": "欧美国家对该病的高发病率",
+        "D": "精准外科、数字医学和加速康复外科理念的融入"
+      }
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.1935483870967742,
+      "rouge_l": 0.12903225806451613,
+      "precision": 0.3,
+      "recall": 0.14285714285714285,
+      "evidence": "中国研究型医院学会肝胆胰外科专业委员会 国家卫生健康委员会公益性行业科研专项专家委员会"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.4166666666666667,
+      "back_matter_overlap_f1": 0.367816091954023
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 5,
+      "内容完整性": 5,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 5
+    },
+    "status": "retained",
+    "exact_duplicate": false,
+    "near_duplicate": false
+  },
+  {
+    "record": "semantic/chunk-01-set-02/2",
+    "request": "chunk-01-set-02",
+    "slot": 2,
+    "block_id": "chunk-01",
+    "source_start": 0,
+    "source_end": 2479,
+    "source_sha256": "f12a2140ca7b556f2e641eaf522db5a20a3b9f40a7dc91c90c4bd2655ac984d8",
+    "back_matter_fraction": 0.0,
+    "budgeted": true,
+    "planned_type": "简答题",
+    "raw_line": "{\n  \"question_type\": \"简答题\",\n  \"question\": \"该指南将原专家共识升级为指南的主要原因是什么？\",\n  \"answer\": \"因为原共识无法涵盖微创治疗领域的最新进展，且中国在该领域的诊断与治疗经验处于国际领先水平，可提供循证依据。\"\n}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "简答题",
+      "question": "该指南将原专家共识升级为指南的主要原因是什么？",
+      "answer": "因为原共识无法涵盖微创治疗领域的最新进展，且中国在该领域的诊断与治疗经验处于国际领先水平，可提供循证依据。",
+      "options": {}
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.19718309859154928,
+      "rouge_l": 0.16901408450704225,
+      "precision": 0.14,
+      "recall": 0.3333333333333333,
+      "evidence": "·指南与共识· # 肝胆管结石病微创手术治疗指南（2019 版）"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.24897959183673468,
+      "back_matter_overlap_f1": 0.17341040462427745
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 5,
+      "内容完整性": 5,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 5
+    },
+    "status": "retained",
+    "exact_duplicate": false,
+    "near_duplicate": false
+  },
+  {
+    "record": "semantic/chunk-01-set-02/3",
+    "request": "chunk-01-set-02",
+    "slot": 3,
+    "block_id": "chunk-01",
+    "source_start": 0,
+    "source_end": 2479,
+    "source_sha256": "f12a2140ca7b556f2e641eaf522db5a20a3b9f40a7dc91c90c4bd2655ac984d8",
+    "back_matter_fraction": 0.0,
+    "budgeted": true,
+    "planned_type": "判断题",
+    "raw_line": "{\n  \"question_type\": \"判断题\",\n  \"question\": \"肝胆管结石病微创手术治疗指南（2019版）依据GRADE系统对证据质量进行分级，并结合专家经验提出推荐意见。\",\n  \"answer\": \"正确\"\n}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "判断题",
+      "question": "肝胆管结石病微创手术治疗指南（2019版）依据GRADE系统对证据质量进行分级，并结合专家经验提出推荐意见。",
+      "answer": "正确",
+      "options": {}
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.5423728813559322,
+      "rouge_l": 0.5423728813559322,
+      "precision": 0.37209302325581395,
+      "recall": 1.0,
+      "evidence": "# 肝胆管结石病微创手术治疗指南（2019 版）"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.36470588235294116,
+      "back_matter_overlap_f1": 0.2882882882882883
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 5,
+      "内容完整性": 5,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 5
+    },
+    "status": "retained",
+    "exact_duplicate": false,
+    "near_duplicate": false
+  },
+  {
+    "record": "semantic/chunk-02-set-01/1",
+    "request": "chunk-02-set-01",
+    "slot": 1,
+    "block_id": "chunk-02",
+    "source_start": 2480,
+    "source_end": 4492,
+    "source_sha256": "59a1c2b4263be7cf24dc9908bd8ab04a5c899f060f8b84ec2de16aea7ea5c291",
+    "back_matter_fraction": 0.0,
+    "budgeted": true,
+    "planned_type": "填空题",
+    "raw_line": "{\"question_type\":\"填空题\",\"question\":\"肝胆管结石病微创外科治疗的基本原则是“去除病灶，取尽结石，矫正狭窄，通畅引流，防治复发”的____字方针。\",\"answer\":\"二十\"}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "填空题",
+      "question": "肝胆管结石病微创外科治疗的基本原则是“去除病灶，取尽结石，矫正狭窄，通畅引流，防治复发”的____字方针。",
+      "answer": "二十",
+      "options": {}
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.0975609756097561,
+      "rouge_l": 0.0975609756097561,
+      "precision": 1.0,
+      "recall": 0.05128205128205128,
+      "evidence": "推荐意见 1：肝胆管结石病的微创手术治疗需遵循开腹手术的“二十字”原则，选择以胆道取石及"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.9777777777777777,
+      "back_matter_overlap_f1": 0.2898550724637681
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 5,
+      "内容完整性": 5,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 5
+    },
+    "status": "retained",
+    "exact_duplicate": false,
+    "near_duplicate": false
+  },
+  {
+    "record": "semantic/chunk-02-set-01/2",
+    "request": "chunk-02-set-01",
+    "slot": 2,
+    "block_id": "chunk-02",
+    "source_start": 2480,
+    "source_end": 4492,
+    "source_sha256": "59a1c2b4263be7cf24dc9908bd8ab04a5c899f060f8b84ec2de16aea7ea5c291",
+    "back_matter_fraction": 0.0,
+    "budgeted": true,
+    "planned_type": "选择题",
+    "raw_line": "{\"question_type\":\"选择题\",\"question\":\"根据材料，下列关于肝胆管结石病微创手术适应证的描述，正确的是：\",\"options\":{\"A\":\"Ⅰ型、Ⅱa型和Ⅱb型肝胆管结石病均为适应证，其中Ⅰ型是良好适应证\",\"B\":\"仅Ⅱa型和Ⅱb型为适应证，Ⅰ型不推荐\",\"C\":\"Ⅱb型为适应证，但Ⅰ型和Ⅱa型不推荐\",\"D\":\"所有肝胆管结石病类型均不推荐微创手术\"},\"answer\":\"A\"}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "选择题",
+      "question": "根据材料，下列关于肝胆管结石病微创手术适应证的描述，正确的是：",
+      "options": {
+        "A": "Ⅰ型、Ⅱa型和Ⅱb型肝胆管结石病均为适应证，其中Ⅰ型是良好适应证",
+        "B": "仅Ⅱa型和Ⅱb型为适应证，Ⅰ型不推荐",
+        "C": "Ⅱb型为适应证，但Ⅰ型和Ⅱa型不推荐",
+        "D": "所有肝胆管结石病类型均不推荐微创手术"
+      },
+      "answer": "A"
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.7027027027027027,
+      "rouge_l": 0.6216216216216216,
+      "precision": 0.9285714285714286,
+      "recall": 0.5652173913043478,
+      "evidence": "推荐意见 2：肝胆管结石病微创手术治疗的适应证是Ⅰ型、Ⅱa 型和Ⅱb 型肝胆管结石病，其中Ⅰ型是其良好适应证。"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.7450980392156863,
+      "back_matter_overlap_f1": 0.24691358024691357
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 5,
+      "内容完整性": 5,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 5
+    },
+    "status": "retained",
+    "exact_duplicate": false,
+    "near_duplicate": false
+  },
+  {
+    "record": "semantic/chunk-02-set-01/3",
+    "request": "chunk-02-set-01",
+    "slot": 3,
+    "block_id": "chunk-02",
+    "source_start": 2480,
+    "source_end": 4492,
+    "source_sha256": "59a1c2b4263be7cf24dc9908bd8ab04a5c899f060f8b84ec2de16aea7ea5c291",
+    "back_matter_fraction": 0.0,
+    "budgeted": true,
+    "planned_type": "简答题",
+    "raw_line": "{\"question_type\":\"简答题\",\"question\":\"机器人辅助腹腔镜手术在肝胆管结石病微创治疗中的优势是什么？\",\"answer\":\"机器人手术系统克服了传统腹腔镜在视野及器械操作灵活性方面的限制，显著提高了微创手术的精度，适合于肝门部胆管整形重建等精细操作。\"}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "简答题",
+      "question": "机器人辅助腹腔镜手术在肝胆管结石病微创治疗中的优势是什么？",
+      "answer": "机器人手术系统克服了传统腹腔镜在视野及器械操作灵活性方面的限制，显著提高了微创手术的精度，适合于肝门部胆管整形重建等精细操作。",
+      "options": {}
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.6417112299465241,
+      "rouge_l": 0.6417112299465241,
+      "precision": 1.0,
+      "recall": 0.47244094488188976,
+      "evidence": "机器人手术系统克服了传统腹腔镜在视野及器械操作灵活性等方面的限制 显著提高了微创手术的精度 适合于肝门部胆管整形重建等精细操作 有研究结果表明 机器人手术系统在肝门部胆管狭窄整形及重建等方面优于普通腹腔镜手术 其在复杂肝胆管结石病微创治疗领域具有广阔的应用前景［19－21］。"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.7534883720930232,
+      "back_matter_overlap_f1": 0.2753623188405797
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 5,
+      "内容完整性": 5,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 5
+    },
+    "status": "retained",
+    "exact_duplicate": false,
+    "near_duplicate": false
+  },
+  {
+    "record": "semantic/chunk-02-set-02/1",
+    "request": "chunk-02-set-02",
+    "slot": 1,
+    "block_id": "chunk-02",
+    "source_start": 2480,
+    "source_end": 4492,
+    "source_sha256": "59a1c2b4263be7cf24dc9908bd8ab04a5c899f060f8b84ec2de16aea7ea5c291",
+    "back_matter_fraction": 0.0,
+    "budgeted": true,
+    "planned_type": "判断题",
+    "raw_line": "{\"question_type\":\"判断题\",\"question\":\"肝胆管结石病微创外科治疗的基本原则是“去除病灶，取尽结石，矫正狭窄，通畅引流，防治复发”二十字方针。\",\"answer\":\"正确\"}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "判断题",
+      "question": "肝胆管结石病微创外科治疗的基本原则是“去除病灶，取尽结石，矫正狭窄，通畅引流，防治复发”二十字方针。",
+      "answer": "正确",
+      "options": {}
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.9662921348314607,
+      "rouge_l": 0.9662921348314607,
+      "precision": 1.0,
+      "recall": 0.9347826086956522,
+      "evidence": "肝胆管结石病微创外科治疗的基本原则仍是“去除病灶，取尽结石，矫正狭窄，通畅引流，防治复发 的 二十字 方针［2］"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.6666666666666666,
+      "back_matter_overlap_f1": 0.20437956204379562
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 5,
+      "内容完整性": 5,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 5
+    },
+    "status": "retained",
+    "exact_duplicate": false,
+    "near_duplicate": false
+  },
+  {
+    "record": "semantic/chunk-02-set-02/2",
+    "request": "chunk-02-set-02",
+    "slot": 2,
+    "block_id": "chunk-02",
+    "source_start": 2480,
+    "source_end": 4492,
+    "source_sha256": "59a1c2b4263be7cf24dc9908bd8ab04a5c899f060f8b84ec2de16aea7ea5c291",
+    "back_matter_fraction": 0.0,
+    "budgeted": true,
+    "planned_type": "填空题",
+    "raw_line": null,
+    "json_object_valid": false,
+    "response_format_flags": [],
+    "valid": false,
+    "item": null,
+    "type_matches": null,
+    "lexical": null,
+    "contamination": null,
+    "status": "missing",
+    "exact_duplicate": null,
+    "near_duplicate": null
+  },
+  {
+    "record": "semantic/chunk-02-set-02/3",
+    "request": "chunk-02-set-02",
+    "slot": 3,
+    "block_id": "chunk-02",
+    "source_start": 2480,
+    "source_end": 4492,
+    "source_sha256": "59a1c2b4263be7cf24dc9908bd8ab04a5c899f060f8b84ec2de16aea7ea5c291",
+    "back_matter_fraction": 0.0,
+    "budgeted": true,
+    "planned_type": "选择题",
+    "raw_line": null,
+    "json_object_valid": false,
+    "response_format_flags": [],
+    "valid": false,
+    "item": null,
+    "type_matches": null,
+    "lexical": null,
+    "contamination": null,
+    "status": "missing",
+    "exact_duplicate": null,
+    "near_duplicate": null
+  },
+  {
+    "record": "semantic/chunk-03-set-01/1",
+    "request": "chunk-03-set-01",
+    "slot": 1,
+    "block_id": "chunk-03",
+    "source_start": 4493,
+    "source_end": 6044,
+    "source_sha256": "b9a6c12bbc3a5d758f9d507adda82e1b8e804e957ccde15348230c1baa6f2237",
+    "back_matter_fraction": 0.0,
+    "budgeted": true,
+    "planned_type": "简答题",
+    "raw_line": "{\n  \"question_type\": \"简答题\",\n  \"question\": \"简要说明三维可视化技术在肝胆管结石病术前评估中的主要作用。\",\n  \"answer\": \"三维可视化技术能够清晰显示结石的位置、大小、形态及分布，明确胆管狭窄和胆管树的形态特征，同时展示其与门静脉、肝动脉、肝静脉的空间关系及解剖变异，有助于降低术后结石残留和复发率，并为手术方案的个体化设计提供依据。\",\n  \"options\": {}\n}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "简答题",
+      "question": "简要说明三维可视化技术在肝胆管结石病术前评估中的主要作用。",
+      "answer": "三维可视化技术能够清晰显示结石的位置、大小、形态及分布，明确胆管狭窄和胆管树的形态特征，同时展示其与门静脉、肝动脉、肝静脉的空间关系及解剖变异，有助于降低术后结石残留和复发率，并为手术方案的个体化设计提供依据。",
+      "options": {}
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.5521885521885522,
+      "rouge_l": 0.3838383838383838,
+      "precision": 0.8541666666666666,
+      "recall": 0.4079601990049751,
+      "evidence": "肝胆管结石病的影像学检查诊断方法主要有超 和 等检查 能基本明确结石分布 定位 胆管狭窄的定位以及胆管树的形态特征 随着影像诊断新技术的发展 以肝脏 胆道三维可视化和 打印技术为代表的数字医学技术 为肝胆管结石病的术前评估提供了更精准的方法 三维可视化模型清晰，立体全景显示结石在肝胆管的位置 大小 形态 分布及伴随的胆管状态 与门静脉 肝动脉 肝静脉的空间立体关系 有无解剖变异应用于临床后可降低肝胆管结石病的术后结石残留率和结石复发率［25］"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.6338461538461538,
+      "back_matter_overlap_f1": 0.2222222222222222
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 5,
+      "内容完整性": 5,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 5
+    },
+    "status": "retained",
+    "exact_duplicate": false,
+    "near_duplicate": false
+  },
+  {
+    "record": "semantic/chunk-03-set-01/2",
+    "request": "chunk-03-set-01",
+    "slot": 2,
+    "block_id": "chunk-03",
+    "source_start": 4493,
+    "source_end": 6044,
+    "source_sha256": "b9a6c12bbc3a5d758f9d507adda82e1b8e804e957ccde15348230c1baa6f2237",
+    "back_matter_fraction": 0.0,
+    "budgeted": true,
+    "planned_type": "判断题",
+    "raw_line": "{\n  \"question_type\": \"判断题\",\n  \"question\": \"腹腔镜系统和机器人手术系统属于肝胆管结石病手术中可选的主要设备。\",\n  \"answer\": \"正确\"\n}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "判断题",
+      "question": "腹腔镜系统和机器人手术系统属于肝胆管结石病手术中可选的主要设备。",
+      "answer": "正确",
+      "options": {}
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.4044943820224719,
+      "rouge_l": 0.3146067415730337,
+      "precision": 0.5806451612903226,
+      "recall": 0.3103448275862069,
+      "evidence": "# 4．1 主要设备 腹腔镜系统 腹腔镜系统 荧光腹腔镜系统、机器人手术系统、全自动高流量气腹机、胆道镜、十二指肠镜 腹腔镜超声及激光碎石系统"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.43333333333333335,
+      "back_matter_overlap_f1": 0.30357142857142855
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 5,
+      "内容完整性": 5,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 5
+    },
+    "status": "retained",
+    "exact_duplicate": false,
+    "near_duplicate": false
+  },
+  {
+    "record": "semantic/chunk-03-set-01/3",
+    "request": "chunk-03-set-01",
+    "slot": 3,
+    "block_id": "chunk-03",
+    "source_start": 4493,
+    "source_end": 6044,
+    "source_sha256": "b9a6c12bbc3a5d758f9d507adda82e1b8e804e957ccde15348230c1baa6f2237",
+    "back_matter_fraction": 0.0,
+    "budgeted": true,
+    "planned_type": "填空题",
+    "raw_line": "{\n  \"question_type\": \"填空题\",\n  \"question\": \"根据推荐意见，肝胆管结石病术前评估应完善____评估。\",\n  \"answer\": \"三维可视化\"\n}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "填空题",
+      "question": "根据推荐意见，肝胆管结石病术前评估应完善____评估。",
+      "answer": "三维可视化",
+      "options": {}
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.5263157894736842,
+      "rouge_l": 0.5263157894736842,
+      "precision": 1.0,
+      "recall": 0.35714285714285715,
+      "evidence": "完善肝胆系统的三维可视化评估。"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.55,
+      "back_matter_overlap_f1": 0.27450980392156865
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 5,
+      "内容完整性": 5,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 5
+    },
+    "status": "retained",
+    "exact_duplicate": false,
+    "near_duplicate": false
+  },
+  {
+    "record": "semantic/chunk-03-set-02/1",
+    "request": "chunk-03-set-02",
+    "slot": 1,
+    "block_id": "chunk-03",
+    "source_start": 4493,
+    "source_end": 6044,
+    "source_sha256": "b9a6c12bbc3a5d758f9d507adda82e1b8e804e957ccde15348230c1baa6f2237",
+    "back_matter_fraction": 0.0,
+    "budgeted": true,
+    "planned_type": "选择题",
+    "raw_line": "{\n  \"question_type\": \"选择题\",\n  \"question\": \"根据材料，下列哪项是肝胆管结石病术前评估中推荐的影像学检查手段？\",\n  \"answer\": \"A\",\n  \"options\": {\n    \"A\": \"超声、CT 和 MRCP 检查\",\n    \"B\": \"仅依赖CT扫描进行诊断\",\n    \"C\": \"仅使用MRI进行三维成像\",\n    \"D\": \"仅通过超声检查即可明确诊断\"\n  }\n}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "选择题",
+      "question": "根据材料，下列哪项是肝胆管结石病术前评估中推荐的影像学检查手段？",
+      "answer": "A",
+      "options": {
+        "A": "超声、CT 和 MRCP 检查",
+        "B": "仅依赖CT扫描进行诊断",
+        "C": "仅使用MRI进行三维成像",
+        "D": "仅通过超声检查即可明确诊断"
+      }
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.3684210526315789,
+      "rouge_l": 0.3684210526315789,
+      "precision": 1.0,
+      "recall": 0.22580645161290322,
+      "evidence": "推荐意见 3：超声、CT 和 MRCP 检查是肝胆管结石病的基本影像学检查诊断手段。"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.7058823529411765,
+      "back_matter_overlap_f1": 0.25806451612903225
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 5,
+      "内容完整性": 5,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 5
+    },
+    "status": "retained",
+    "exact_duplicate": false,
+    "near_duplicate": false
+  },
+  {
+    "record": "semantic/chunk-03-set-02/2",
+    "request": "chunk-03-set-02",
+    "slot": 2,
+    "block_id": "chunk-03",
+    "source_start": 4493,
+    "source_end": 6044,
+    "source_sha256": "b9a6c12bbc3a5d758f9d507adda82e1b8e804e957ccde15348230c1baa6f2237",
+    "back_matter_fraction": 0.0,
+    "budgeted": true,
+    "planned_type": "简答题",
+    "raw_line": "{\n  \"question_type\": \"简答题\",\n  \"question\": \"三维可视化技术在肝胆管结石病术前评估中的主要作用是什么？\",\n  \"answer\": \"清晰显示结石位置、大小、形态及与门静脉、肝动脉等脉管的空间关系，为手术方案提供精准规划和实时导航。\"\n}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "简答题",
+      "question": "三维可视化技术在肝胆管结石病术前评估中的主要作用是什么？",
+      "answer": "清晰显示结石位置、大小、形态及与门静脉、肝动脉等脉管的空间关系，为手术方案提供精准规划和实时导航。",
+      "options": {}
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.3046875,
+      "rouge_l": 0.21875,
+      "precision": 0.8863636363636364,
+      "recall": 0.18396226415094338,
+      "evidence": "# 3 2 可视化评估和手术规划 肝胆管结石病的影像学检查诊断方法主要有超 和 等检查 能基本明确结石分布 定位 胆管狭窄的定位以及胆管树的形态特征 随着影像诊断新技术的发展 以肝脏 胆道三维可视化和 打印技术为代表的数字医学技术 为肝胆管结石病的术前评估提供了更精准的方法 三维可视化模型清晰，立体全景显示结石在肝胆管的位置 大小 形态 分布及伴随的胆管状态 与门静脉 肝动脉 肝静脉的空间立体关系 有无解剖变异应用于临床后可降低肝胆管结石病的术后结石残留率和结石复发率［25］"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.43109540636042404,
+      "back_matter_overlap_f1": 0.26744186046511625
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 5,
+      "内容完整性": 5,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 5
+    },
+    "status": "retained",
+    "exact_duplicate": false,
+    "near_duplicate": false
+  },
+  {
+    "record": "semantic/chunk-03-set-02/3",
+    "request": "chunk-03-set-02",
+    "slot": 3,
+    "block_id": "chunk-03",
+    "source_start": 4493,
+    "source_end": 6044,
+    "source_sha256": "b9a6c12bbc3a5d758f9d507adda82e1b8e804e957ccde15348230c1baa6f2237",
+    "back_matter_fraction": 0.0,
+    "budgeted": true,
+    "planned_type": "判断题",
+    "raw_line": "{\n  \"question_type\": \"判断题\",\n  \"question\": \"推荐意见5强调建立相对固定的手术、麻醉及护理团队，以提高手术效率并减少并发症。\",\n  \"answer\": \"正确\"\n}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "判断题",
+      "question": "推荐意见5强调建立相对固定的手术、麻醉及护理团队，以提高手术效率并减少并发症。",
+      "answer": "正确",
+      "options": {}
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.8648648648648649,
+      "rouge_l": 0.8648648648648649,
+      "precision": 0.8888888888888888,
+      "recall": 0.8421052631578947,
+      "evidence": "推荐意见5：建立相对固定的手术、麻醉及护理团队，提高手术效率，减少并发症，促进早期康复。"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.5818181818181818,
+      "back_matter_overlap_f1": 0.08130081300813008
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 5,
+      "内容完整性": 5,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 5
+    },
+    "status": "retained",
+    "exact_duplicate": false,
+    "near_duplicate": false
+  },
+  {
+    "record": "semantic/chunk-04-set-01/1",
+    "request": "chunk-04-set-01",
+    "slot": 1,
+    "block_id": "chunk-04",
+    "source_start": 6045,
+    "source_end": 9638,
+    "source_sha256": "2b950b6b29598ba8ff55f7e057cf4372f3b09f8c37e4957f9d15ae0c5e55db8e",
+    "back_matter_fraction": 0.0,
+    "budgeted": true,
+    "planned_type": "填空题",
+    "raw_line": "{\"question_type\":\"填空题\",\"question\":\"腹腔镜肝切除术中，为减少断面淤血和并发症，建议在肝实质离断过程中尽可能保持____路径畅通。\",\"answer\":\"肝静脉\"}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "填空题",
+      "question": "腹腔镜肝切除术中，为减少断面淤血和并发症，建议在肝实质离断过程中尽可能保持____路径畅通。",
+      "answer": "肝静脉",
+      "options": {}
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.25,
+      "rouge_l": 0.25,
+      "precision": 0.3333333333333333,
+      "recall": 0.2,
+      "evidence": "# 6．3 肝切除术"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.39361702127659576,
+      "back_matter_overlap_f1": 0.2222222222222222
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 5,
+      "内容完整性": 5,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 5
+    },
+    "status": "retained",
+    "exact_duplicate": false,
+    "near_duplicate": false
+  },
+  {
+    "record": "semantic/chunk-04-set-01/2",
+    "request": "chunk-04-set-01",
+    "slot": 2,
+    "block_id": "chunk-04",
+    "source_start": 6045,
+    "source_end": 9638,
+    "source_sha256": "2b950b6b29598ba8ff55f7e057cf4372f3b09f8c37e4957f9d15ae0c5e55db8e",
+    "back_matter_fraction": 0.0,
+    "budgeted": true,
+    "planned_type": "选择题",
+    "raw_line": "{\"question_type\":\"选择题\",\"question\":\"关于肝胆管结石病微创治疗的推荐意见，下列哪项正确？\",\"options\":{\"A\":\"肝切除术是主要手段，建议采用肝外解剖肝门并行全肝血流阻断\",\"B\":\"胆管切开取石术适用于所有患者，且必须放置T管\",\"C\":\"推荐使用腹腔镜超声检查配合探查定位，复杂病例可结合吲哚菁绿荧光染色检测\",\"D\":\"胆管整形术仅适用于肝内胆管狭窄患者，不适用于肝门部狭窄\"},\"answer\":\"C\"}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "选择题",
+      "question": "关于肝胆管结石病微创治疗的推荐意见，下列哪项正确？",
+      "options": {
+        "A": "肝切除术是主要手段，建议采用肝外解剖肝门并行全肝血流阻断",
+        "B": "胆管切开取石术适用于所有患者，且必须放置T管",
+        "C": "推荐使用腹腔镜超声检查配合探查定位，复杂病例可结合吲哚菁绿荧光染色检测",
+        "D": "胆管整形术仅适用于肝内胆管狭窄患者，不适用于肝门部狭窄"
+      },
+      "answer": "C"
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.6666666666666666,
+      "rouge_l": 0.6458333333333334,
+      "precision": 0.9411764705882353,
+      "recall": 0.5161290322580645,
+      "evidence": "推荐意见 6：肝胆管结石病微创手术尽量使用腹腔镜超声检查配合探查定位，复杂病例或手术方式使用染料或吲哚菁绿荧光染色检测进行术中导航。"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.6890756302521008,
+      "back_matter_overlap_f1": 0.2616822429906542
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 5,
+      "内容完整性": 5,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 5
+    },
+    "status": "retained",
+    "exact_duplicate": false,
+    "near_duplicate": false
+  },
+  {
+    "record": "semantic/chunk-04-set-01/3",
+    "request": "chunk-04-set-01",
+    "slot": 3,
+    "block_id": "chunk-04",
+    "source_start": 6045,
+    "source_end": 9638,
+    "source_sha256": "2b950b6b29598ba8ff55f7e057cf4372f3b09f8c37e4957f9d15ae0c5e55db8e",
+    "back_matter_fraction": 0.0,
+    "budgeted": true,
+    "planned_type": "简答题",
+    "raw_line": "{\"question_type\":\"简答题\",\"question\":\"简述肝胆管结石病微创治疗中，为何建议循肝静脉路径进行肝实质离断。\",\"answer\":\"循肝静脉路径离断可完整切除病变胆管树，保持肝静脉回流通畅，减少断面淤血，降低断面偏移和胆汁漏等并发症风险。\"}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "简答题",
+      "question": "简述肝胆管结石病微创治疗中，为何建议循肝静脉路径进行肝实质离断。",
+      "answer": "循肝静脉路径离断可完整切除病变胆管树，保持肝静脉回流通畅，减少断面淤血，降低断面偏移和胆汁漏等并发症风险。",
+      "options": {}
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.4307692307692308,
+      "rouge_l": 0.3384615384615385,
+      "precision": 0.8571428571428571,
+      "recall": 0.2876712328767123,
+      "evidence": "（3）因病变胆管结石、扩张 常延伸至预留肝段 一旦断面偏移至病变区域将遭遇多支扩张胆管及结石 处理十分困难 且易导致病变肝胆管组织及结石残留、肝断面及腹腔感染甚至肝功能衰竭等并发症发生 循肝静脉路径进行肝实质离断 可完整切除病变胆管树 减少并发症的发生 建议在肝实质离断过程中尽可能保持肝静脉回流通畅以减少断面淤血［38］。"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.5244444444444445,
+      "back_matter_overlap_f1": 0.2153846153846154
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 5,
+      "内容完整性": 5,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 5
+    },
+    "status": "retained",
+    "exact_duplicate": false,
+    "near_duplicate": false
+  },
+  {
+    "record": "semantic/chunk-04-set-02/1",
+    "request": "chunk-04-set-02",
+    "slot": 1,
+    "block_id": "chunk-04",
+    "source_start": 6045,
+    "source_end": 9638,
+    "source_sha256": "2b950b6b29598ba8ff55f7e057cf4372f3b09f8c37e4957f9d15ae0c5e55db8e",
+    "back_matter_fraction": 0.0,
+    "budgeted": true,
+    "planned_type": "判断题",
+    "raw_line": "{\"question_type\":\"判断题\",\"question\":\"腹腔镜超声检查可帮助术中准确定位病变区域及胆管结构，减少重要管道损伤风险。\",\"answer\":\"正确\"}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "判断题",
+      "question": "腹腔镜超声检查可帮助术中准确定位病变区域及胆管结构，减少重要管道损伤风险。",
+      "answer": "正确",
+      "options": {}
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.30927835051546393,
+      "rouge_l": 0.20618556701030927,
+      "precision": 0.42857142857142855,
+      "recall": 0.24193548387096775,
+      "evidence": "推荐意见 6：肝胆管结石病微创手术尽量使用腹腔镜超声检查配合探查定位，复杂病例或手术方式使用染料或吲哚菁绿荧光染色检测进行术中导航。"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.3925925925925926,
+      "back_matter_overlap_f1": 0.18333333333333332
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 5,
+      "内容完整性": 5,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 5
+    },
+    "status": "retained",
+    "exact_duplicate": false,
+    "near_duplicate": false
+  },
+  {
+    "record": "semantic/chunk-04-set-02/2",
+    "request": "chunk-04-set-02",
+    "slot": 2,
+    "block_id": "chunk-04",
+    "source_start": 6045,
+    "source_end": 9638,
+    "source_sha256": "2b950b6b29598ba8ff55f7e057cf4372f3b09f8c37e4957f9d15ae0c5e55db8e",
+    "back_matter_fraction": 0.0,
+    "budgeted": true,
+    "planned_type": "填空题",
+    "raw_line": "{\"question_type\":\"填空题\",\"question\":\"在肝实质离断过程中，为减少断面淤血，建议尽可能保持____路径畅通。\",\"answer\":\"肝静脉\"}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "填空题",
+      "question": "在肝实质离断过程中，为减少断面淤血，建议尽可能保持____路径畅通。",
+      "answer": "肝静脉",
+      "options": {}
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.25,
+      "rouge_l": 0.25,
+      "precision": 0.3333333333333333,
+      "recall": 0.2,
+      "evidence": "# 6．3 肝切除术"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.3870967741935484,
+      "back_matter_overlap_f1": 0.15
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 5,
+      "内容完整性": 5,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 5
+    },
+    "status": "retained",
+    "exact_duplicate": false,
+    "near_duplicate": false
+  },
+  {
+    "record": "semantic/chunk-04-set-02/3",
+    "request": "chunk-04-set-02",
+    "slot": 3,
+    "block_id": "chunk-04",
+    "source_start": 6045,
+    "source_end": 9638,
+    "source_sha256": "2b950b6b29598ba8ff55f7e057cf4372f3b09f8c37e4957f9d15ae0c5e55db8e",
+    "back_matter_fraction": 0.0,
+    "budgeted": true,
+    "planned_type": "选择题",
+    "raw_line": "{\"question_type\":\"选择题\",\"question\":\"关于胆管整形和（或）胆肠吻合术的适应证，下列哪项描述最符合推荐意见9？\",\"options\":\"{\\\\n  A: 适用于所有肝胆管结石患者，无论是否合并胆管狭窄\\\\n  B: 主要用于肝内胆管结石合并肝功能衰竭的患者\\\\n  C: 合并肝门部胆管狭窄且肝内病灶和上游胆管狭窄已去除的患者\\\\n  D: 仅适用于行肝切除术后的患者\\\\n}\",\"answer\":\"C\"}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": false,
+    "item": null,
+    "type_matches": null,
+    "lexical": null,
+    "contamination": null,
+    "status": "format_invalid",
+    "exact_duplicate": null,
+    "near_duplicate": null
+  },
+  {
+    "record": "semantic/chunk-04-set-03/1",
+    "request": "chunk-04-set-03",
+    "slot": 1,
+    "block_id": "chunk-04",
+    "source_start": 6045,
+    "source_end": 9638,
+    "source_sha256": "2b950b6b29598ba8ff55f7e057cf4372f3b09f8c37e4957f9d15ae0c5e55db8e",
+    "back_matter_fraction": 0.0,
+    "budgeted": true,
+    "planned_type": "简答题",
+    "raw_line": "{\n  \"question_type\": \"简答题\",\n  \"question\": \"简述腹腔镜肝切除术中为何建议采用循肝静脉路径进行肝实质离断。\",\n  \"answer\": \"循肝静脉路径离断肝实质可保持肝静脉回流通畅，减少断面淤血，避免断面偏移至病变区域，从而完整切除病变胆管树，降低结石残留、大出血及胆汁漏等并发症风险。\"\n}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "简答题",
+      "question": "简述腹腔镜肝切除术中为何建议采用循肝静脉路径进行肝实质离断。",
+      "answer": "循肝静脉路径离断肝实质可保持肝静脉回流通畅，减少断面淤血，避免断面偏移至病变区域，从而完整切除病变胆管树，降低结石残留、大出血及胆汁漏等并发症风险。",
+      "options": {}
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.514018691588785,
+      "rouge_l": 0.2523364485981308,
+      "precision": 0.8088235294117647,
+      "recall": 0.3767123287671233,
+      "evidence": "（3）因病变胆管结石、扩张 常延伸至预留肝段 一旦断面偏移至病变区域将遭遇多支扩张胆管及结石 处理十分困难 且易导致病变肝胆管组织及结石残留、肝断面及腹腔感染甚至肝功能衰竭等并发症发生 循肝静脉路径进行肝实质离断 可完整切除病变胆管树 减少并发症的发生 建议在肝实质离断过程中尽可能保持肝静脉回流通畅以减少断面淤血［38］。"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.5679012345679012,
+      "back_matter_overlap_f1": 0.21621621621621623
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 5,
+      "内容完整性": 5,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 5
+    },
+    "status": "retained",
+    "exact_duplicate": false,
+    "near_duplicate": false
+  },
+  {
+    "record": "semantic/chunk-04-set-03/2",
+    "request": "chunk-04-set-03",
+    "slot": 2,
+    "block_id": "chunk-04",
+    "source_start": 6045,
+    "source_end": 9638,
+    "source_sha256": "2b950b6b29598ba8ff55f7e057cf4372f3b09f8c37e4957f9d15ae0c5e55db8e",
+    "back_matter_fraction": 0.0,
+    "budgeted": true,
+    "planned_type": "判断题",
+    "raw_line": "{\n  \"question_type\": \"判断题\",\n  \"question\": \"腹腔镜超声检查和吲哚菁绿荧光染色检测在肝胆管结石病微创手术中属于可选辅助手段，而非推荐应用。\",\n  \"answer\": \"错误\"\n}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "判断题",
+      "question": "腹腔镜超声检查和吲哚菁绿荧光染色检测在肝胆管结石病微创手术中属于可选辅助手段，而非推荐应用。",
+      "answer": "错误",
+      "options": {}
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.6037735849056604,
+      "rouge_l": 0.3584905660377358,
+      "precision": 0.7272727272727273,
+      "recall": 0.5161290322580645,
+      "evidence": "推荐意见 6：肝胆管结石病微创手术尽量使用腹腔镜超声检查配合探查定位，复杂病例或手术方式使用染料或吲哚菁绿荧光染色检测进行术中导航。"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.49333333333333335,
+      "back_matter_overlap_f1": 0.2463768115942029
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 5,
+      "内容完整性": 5,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 5
+    },
+    "status": "retained",
+    "exact_duplicate": false,
+    "near_duplicate": false
+  },
+  {
+    "record": "semantic/chunk-04-set-03/3",
+    "request": "chunk-04-set-03",
+    "slot": 3,
+    "block_id": "chunk-04",
+    "source_start": 6045,
+    "source_end": 9638,
+    "source_sha256": "2b950b6b29598ba8ff55f7e057cf4372f3b09f8c37e4957f9d15ae0c5e55db8e",
+    "back_matter_fraction": 0.0,
+    "budgeted": true,
+    "planned_type": "填空题",
+    "raw_line": "{\n  \"question_type\": \"填空题\",\n  \"question\": \"肝胆管结石病微创治疗中，为防止肿瘤污染腹腔，切除标本应采用____方式取出。\",\n  \"answer\": \"整块取出\"\n}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "填空题",
+      "question": "肝胆管结石病微创治疗中，为防止肿瘤污染腹腔，切除标本应采用____方式取出。",
+      "answer": "整块取出",
+      "options": {}
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.2222222222222222,
+      "rouge_l": 0.2222222222222222,
+      "precision": 1.0,
+      "recall": 0.125,
+      "evidence": "建议采用 Glisson鞘内解剖方式解剖肝门，循肝静脉路径离断肝实质，整块取出标本。"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.42105263157894735,
+      "back_matter_overlap_f1": 0.3333333333333333
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 5,
+      "内容完整性": 5,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 5
+    },
+    "status": "retained",
+    "exact_duplicate": false,
+    "near_duplicate": false
+  },
+  {
+    "record": "semantic/chunk-05-set-01/1",
+    "request": "chunk-05-set-01",
+    "slot": 1,
+    "block_id": "chunk-05",
+    "source_start": 9639,
+    "source_end": 11207,
+    "source_sha256": "595514351f81c286787dae79cca6613d26852aa473b088e9da8473c18941d8b7",
+    "back_matter_fraction": 0.0,
+    "budgeted": true,
+    "planned_type": "选择题",
+    "raw_line": "{\n  \"question_type\": \"选择题\",\n  \"question\": \"根据材料，下列哪项是腹腔镜治疗复发性肝胆管结石病的适应证？\",\n  \"answer\": \"A\",\n  \"options\": {\n    \"A\": \"适用于Ⅰ型、部分Ⅱ型及Ⅲ型复发性肝胆管结石病患者\",\n    \"B\": \"适用于所有类型的复发性肝胆管结石病患者\",\n    \"C\": \"仅适用于开腹手术无法处理的患者\",\n    \"D\": \"适用于腹腔及肝门致密冰冻样粘连的患者\"\n  }\n}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "选择题",
+      "question": "根据材料，下列哪项是腹腔镜治疗复发性肝胆管结石病的适应证？",
+      "answer": "A",
+      "options": {
+        "A": "适用于Ⅰ型、部分Ⅱ型及Ⅲ型复发性肝胆管结石病患者",
+        "B": "适用于所有类型的复发性肝胆管结石病患者",
+        "C": "仅适用于开腹手术无法处理的患者",
+        "D": "适用于腹腔及肝门致密冰冻样粘连的患者"
+      }
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.4864864864864865,
+      "rouge_l": 0.4864864864864865,
+      "precision": 0.391304347826087,
+      "recall": 0.6428571428571429,
+      "evidence": "# 7 复发性肝胆管结石病微创治疗"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.5,
+      "back_matter_overlap_f1": 0.3
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 5,
+      "内容完整性": 5,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 5
+    },
+    "status": "retained",
+    "exact_duplicate": false,
+    "near_duplicate": false
+  },
+  {
+    "record": "semantic/chunk-05-set-01/2",
+    "request": "chunk-05-set-01",
+    "slot": 2,
+    "block_id": "chunk-05",
+    "source_start": 9639,
+    "source_end": 11207,
+    "source_sha256": "595514351f81c286787dae79cca6613d26852aa473b088e9da8473c18941d8b7",
+    "back_matter_fraction": 0.0,
+    "budgeted": true,
+    "planned_type": "简答题",
+    "raw_line": "{\n  \"question_type\": \"简答题\",\n  \"question\": \"术后肝断面包裹性积液及腹腔感染的可能原因是什么？\",\n  \"answer\": \"与术中分离粘连、胆道镜探查和取石、肝内胆管结石及感染病灶污染等肝胆管结石病固有的病理因素有关\"\n}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "简答题",
+      "question": "术后肝断面包裹性积液及腹腔感染的可能原因是什么？",
+      "answer": "与术中分离粘连、胆道镜探查和取石、肝内胆管结石及感染病灶污染等肝胆管结石病固有的病理因素有关",
+      "options": {}
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.2882882882882883,
+      "rouge_l": 0.18018018018018017,
+      "precision": 0.36363636363636365,
+      "recall": 0.23880597014925373,
+      "evidence": "推荐意见11：肝胆管结石病的微创治疗术后需常规随访，随访指标应包括常规的肝功能检查和必要的影像学检查，患者有无结石复发残留、胆管炎发作的临床症状。"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.36936936936936937,
+      "back_matter_overlap_f1": 0.23931623931623933
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 5,
+      "内容完整性": 5,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 5
+    },
+    "status": "retained",
+    "exact_duplicate": false,
+    "near_duplicate": false
+  },
+  {
+    "record": "semantic/chunk-05-set-01/3",
+    "request": "chunk-05-set-01",
+    "slot": 3,
+    "block_id": "chunk-05",
+    "source_start": 9639,
+    "source_end": 11207,
+    "source_sha256": "595514351f81c286787dae79cca6613d26852aa473b088e9da8473c18941d8b7",
+    "back_matter_fraction": 0.0,
+    "budgeted": true,
+    "planned_type": "判断题",
+    "raw_line": "{\n  \"question_type\": \"判断题\",\n  \"question\": \"腹腔镜治疗复发性肝胆管结石病的微创优势包括创伤小、恢复快、近期并发症发生率低。\",\n  \"answer\": \"正确\"\n}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "判断题",
+      "question": "腹腔镜治疗复发性肝胆管结石病的微创优势包括创伤小、恢复快、近期并发症发生率低。",
+      "answer": "正确",
+      "options": {}
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.52,
+      "rouge_l": 0.44,
+      "precision": 0.3611111111111111,
+      "recall": 0.9285714285714286,
+      "evidence": "# 7 复发性肝胆管结石病微创治疗"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.33093525179856115,
+      "back_matter_overlap_f1": 0.21138211382113822
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 5,
+      "内容完整性": 5,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 5
+    },
+    "status": "retained",
+    "exact_duplicate": false,
+    "near_duplicate": false
+  },
+  {
+    "record": "semantic/chunk-05-set-02/1",
+    "request": "chunk-05-set-02",
+    "slot": 1,
+    "block_id": "chunk-05",
+    "source_start": 9639,
+    "source_end": 11207,
+    "source_sha256": "595514351f81c286787dae79cca6613d26852aa473b088e9da8473c18941d8b7",
+    "back_matter_fraction": 0.0,
+    "budgeted": true,
+    "planned_type": "填空题",
+    "raw_line": "{\"question_type\":\"填空题\",\"question\":\"根据材料，复发性肝胆管结石病微创治疗的禁忌证包括腹腔及肝门致密冰冻样粘连、严重肝脏变形转位、合并严重胆源性肝硬化门静脉高压症以及____。\",\"answer\":\"门静脉血栓和海绵样变\",\"options\":{}}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "填空题",
+      "question": "根据材料，复发性肝胆管结石病微创治疗的禁忌证包括腹腔及肝门致密冰冻样粘连、严重肝脏变形转位、合并严重胆源性肝硬化门静脉高压症以及____。",
+      "answer": "门静脉血栓和海绵样变",
+      "options": {}
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.05,
+      "rouge_l": 0.05,
+      "precision": 0.1,
+      "recall": 0.03333333333333333,
+      "evidence": "腹腔内出血 术后出现活动性腹腔或肝创面出血应尽早再手术探查止血。"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.48717948717948717,
+      "back_matter_overlap_f1": 0.21487603305785125
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 5,
+      "内容完整性": 5,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 5
+    },
+    "status": "retained",
+    "exact_duplicate": false,
+    "near_duplicate": false
+  },
+  {
+    "record": "semantic/chunk-05-set-02/2",
+    "request": "chunk-05-set-02",
+    "slot": 2,
+    "block_id": "chunk-05",
+    "source_start": 9639,
+    "source_end": 11207,
+    "source_sha256": "595514351f81c286787dae79cca6613d26852aa473b088e9da8473c18941d8b7",
+    "back_matter_fraction": 0.0,
+    "budgeted": true,
+    "planned_type": "选择题",
+    "raw_line": "{\"question_type\":\"选择题\",\"question\":\"关于复发性肝胆管结石病微创治疗的推荐意见，下列哪项正确？\",\"options\":{\"A\":\"腹腔镜手术的远期疗效优于开腹手术，且复发率更低\",\"B\":\"微创手术适用于所有类型的复发性肝胆管结石病患者，无需个体化评估\",\"C\":\"微创治疗属于探索性技术，应根据团队及患者情况选择个体化方案\",\"D\":\"术后无需影像学随访，仅需定期肝功能检查\"},\"answer\":\"C\"}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "选择题",
+      "question": "关于复发性肝胆管结石病微创治疗的推荐意见，下列哪项正确？",
+      "options": {
+        "A": "腹腔镜手术的远期疗效优于开腹手术，且复发率更低",
+        "B": "微创手术适用于所有类型的复发性肝胆管结石病患者，无需个体化评估",
+        "C": "微创治疗属于探索性技术，应根据团队及患者情况选择个体化方案",
+        "D": "术后无需影像学随访，仅需定期肝功能检查"
+      },
+      "answer": "C"
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.5436893203883495,
+      "rouge_l": 0.5436893203883495,
+      "precision": 1.0,
+      "recall": 0.37333333333333335,
+      "evidence": "推荐意见 10：复发性肝胆管结石病情复杂，癌变率增加，处理困难，其微创治疗属于探索性技术，有条件的医疗中心可尝试开展，但应根据团队及患者的具体情况选择个体化、精准化方案。"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.6666666666666666,
+      "back_matter_overlap_f1": 0.27848101265822783
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 5,
+      "内容完整性": 5,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 5
+    },
+    "status": "retained",
+    "exact_duplicate": false,
+    "near_duplicate": false
+  },
+  {
+    "record": "semantic/chunk-05-set-02/3",
+    "request": "chunk-05-set-02",
+    "slot": 3,
+    "block_id": "chunk-05",
+    "source_start": 9639,
+    "source_end": 11207,
+    "source_sha256": "595514351f81c286787dae79cca6613d26852aa473b088e9da8473c18941d8b7",
+    "back_matter_fraction": 0.0,
+    "budgeted": true,
+    "planned_type": "简答题",
+    "raw_line": "{\"question_type\":\"简答题\",\"question\":\"术后腹腔镜治疗肝胆管结石病的感染性并发症发生率较高的主要原因是什么？\",\"answer\":\"术中分离粘连、胆道镜探查和取石、肝内胆管结石及感染病灶污染等肝胆管结石病固有的病理因素有关\"}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "简答题",
+      "question": "术后腹腔镜治疗肝胆管结石病的感染性并发症发生率较高的主要原因是什么？",
+      "answer": "术中分离粘连、胆道镜探查和取石、肝内胆管结石及感染病灶污染等肝胆管结石病固有的病理因素有关",
+      "options": {}
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.2909090909090909,
+      "rouge_l": 0.18181818181818182,
+      "precision": 0.37209302325581395,
+      "recall": 0.23880597014925373,
+      "evidence": "推荐意见11：肝胆管结石病的微创治疗术后需常规随访，随访指标应包括常规的肝功能检查和必要的影像学检查，患者有无结石复发残留、胆管炎发作的临床症状。"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.4088888888888889,
+      "back_matter_overlap_f1": 0.25396825396825395
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 5,
+      "内容完整性": 5,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 5
+    },
+    "status": "retained",
+    "exact_duplicate": false,
+    "near_duplicate": false
+  },
+  {
+    "record": "semantic/chunk-06-set-01/1",
+    "request": "chunk-06-set-01",
+    "slot": 1,
+    "block_id": "chunk-06",
+    "source_start": 11208,
+    "source_end": 11499,
+    "source_sha256": "a3a1a95bc81486cad2d59498155c40817260ae5ed8b20f944165645dfe237b9d",
+    "back_matter_fraction": 1.0,
+    "budgeted": true,
+    "planned_type": "判断题",
+    "raw_line": "{\"question_type\":\"判断题\",\"question\":\"《肝胆管结石病微创手术治疗指南（2019 版）》编审委员会的组长是董家鸿和别平。\",\"answer\":\"正确\",\"options\":{}}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "判断题",
+      "question": "《肝胆管结石病微创手术治疗指南（2019 版）》编审委员会的组长是董家鸿和别平。",
+      "answer": "正确",
+      "options": {}
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.8888888888888888,
+      "rouge_l": 0.8888888888888888,
+      "precision": 0.9032258064516129,
+      "recall": 0.875,
+      "evidence": "# 《肝胆管结石病微创手术治疗指南（2019 版）》编审委员会成员名单 组长：董家鸿 别 平"
+    },
+    "contamination": {
+      "flag": true,
+      "marker": "编审委员",
+      "body_overlap_f1": 0.43373493975903615,
+      "back_matter_overlap_f1": 0.6170212765957447
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 5,
+      "内容完整性": 5,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 5
+    },
+    "status": "chunk_excluded",
+    "exact_duplicate": null,
+    "near_duplicate": null
+  },
+  {
+    "record": "semantic/chunk-06-set-01/2",
+    "request": "chunk-06-set-01",
+    "slot": 2,
+    "block_id": "chunk-06",
+    "source_start": 11208,
+    "source_end": 11499,
+    "source_sha256": "a3a1a95bc81486cad2d59498155c40817260ae5ed8b20f944165645dfe237b9d",
+    "back_matter_fraction": 1.0,
+    "budgeted": true,
+    "planned_type": "填空题",
+    "raw_line": "{\"question_type\":\"填空题\",\"question\":\"《肝胆管结石病微创手术治疗指南（2019 版）》执笔成员中，郑树国和____是执笔成员。\",\"answer\":\"王小军\",\"options\":{}}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "填空题",
+      "question": "《肝胆管结石病微创手术治疗指南（2019 版）》执笔成员中，郑树国和____是执笔成员。",
+      "answer": "王小军",
+      "options": {}
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.1875,
+      "rouge_l": 0.1875,
+      "precision": 1.0,
+      "recall": 0.10344827586206896,
+      "evidence": "执笔：郑树国 王小军 冯晓彬利益冲突 所有作者均声明不存在利益冲突"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.6530612244897959,
+      "back_matter_overlap_f1": 0.6551724137931034
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 5,
+      "内容完整性": 5,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 5
+    },
+    "status": "chunk_excluded",
+    "exact_duplicate": null,
+    "near_duplicate": null
+  },
+  {
+    "record": "semantic/chunk-06-set-01/3",
+    "request": "chunk-06-set-01",
+    "slot": 3,
+    "block_id": "chunk-06",
+    "source_start": 11208,
+    "source_end": 11499,
+    "source_sha256": "a3a1a95bc81486cad2d59498155c40817260ae5ed8b20f944165645dfe237b9d",
+    "back_matter_fraction": 1.0,
+    "budgeted": true,
+    "planned_type": "选择题",
+    "raw_line": "{\"question_type\":\"选择题\",\"question\":\"下列哪位成员是《肝胆管结石病微创手术治疗指南（2019 版）》编审委员会的成员？\",\"options\":{\"A\":\"李大江\",\"B\":\"张雷达\",\"C\":\"梁廷波\",\"D\":\"刘厚宝\"},\"answer\":\"A\"}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "选择题",
+      "question": "下列哪位成员是《肝胆管结石病微创手术治疗指南（2019 版）》编审委员会的成员？",
+      "options": {
+        "A": "李大江",
+        "B": "张雷达",
+        "C": "梁廷波",
+        "D": "刘厚宝"
+      },
+      "answer": "A"
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.043478260869565216,
+      "rouge_l": 0.043478260869565216,
+      "precision": 1.0,
+      "recall": 0.022222222222222223,
+      "evidence": "别 平 白雪莉 边大鹏 陈 敏 陈 平 曹 利陈亚进 陈燕凌 陈志宇 程南生 董家鸿 窦科峰方驰华 冯晓彬 耿智敏 龚 伟 何 宇 李大江李 靖 李建伟 李敬东 李相成 梁力建 梁廷波刘厚宝 刘连新 刘青光 楼健颖 卢绮萍 卢实春沈 锋 汤礼军 陶开山 田孝东 田 峰 王 坚王剑明 王小军 王 葵 吴硕东 项灿宏 殷晓煜尹新民 叶 辉 曾永毅 张必翔 张雷达 张永杰郑树国"
+    },
+    "contamination": {
+      "flag": true,
+      "marker": "编审委员",
+      "body_overlap_f1": 0.64,
+      "back_matter_overlap_f1": 0.7796610169491526
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 5,
+      "内容完整性": 5,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 5
+    },
+    "status": "chunk_excluded",
+    "exact_duplicate": null,
+    "near_duplicate": null
+  },
+  {
+    "record": "semantic/chunk-07-set-01/1",
+    "request": "chunk-07-set-01",
+    "slot": 1,
+    "block_id": "chunk-07",
+    "source_start": 11500,
+    "source_end": 12531,
+    "source_sha256": "da200a6ba255131544887b6e7603c5dc995b07b1df25ce71bf28a4bacb057014",
+    "back_matter_fraction": 1.0,
+    "budgeted": true,
+    "planned_type": "简答题",
+    "raw_line": "{\"question_type\":\"简答题\",\"question\":\"根据参考材料，肝胆管结石病的治疗中，腹腔镜手术相较于开腹手术在哪些方面具有优势？\",\"answer\":\"根据材料[6]，腹腔镜手术具有创伤小、恢复快、住院时间短、术后并发症少等优势，且在肝胆管结石病治疗中被广泛认可为可行且安全的治疗方式。\",\"options\":{}}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "简答题",
+      "question": "根据参考材料，肝胆管结石病的治疗中，腹腔镜手术相较于开腹手术在哪些方面具有优势？",
+      "answer": "根据材料[6]，腹腔镜手术具有创伤小、恢复快、住院时间短、术后并发症少等优势，且在肝胆管结石病治疗中被广泛认可为可行且安全的治疗方式。",
+      "options": {}
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.2459016393442623,
+      "rouge_l": 0.18032786885245902,
+      "precision": 0.2542372881355932,
+      "recall": 0.23809523809523808,
+      "evidence": "［6］ 中国医师协会外科医师分会微创外科医师专业委员会 腹腔镜治疗肝胆管结石病的专家共识 版 中华消化外科杂志，2013，12 （ 1）： 1⁃5． DOI： 10． 3760 ／ cma． j． issn． 1673⁃9752．2013.01.001."
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.3723404255319149,
+      "back_matter_overlap_f1": 0.23129251700680273
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 5,
+      "内容完整性": 5,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 5
+    },
+    "status": "chunk_excluded",
+    "exact_duplicate": null,
+    "near_duplicate": null
+  },
+  {
+    "record": "semantic/chunk-07-set-01/2",
+    "request": "chunk-07-set-01",
+    "slot": 2,
+    "block_id": "chunk-07",
+    "source_start": 11500,
+    "source_end": 12531,
+    "source_sha256": "da200a6ba255131544887b6e7603c5dc995b07b1df25ce71bf28a4bacb057014",
+    "back_matter_fraction": 1.0,
+    "budgeted": true,
+    "planned_type": "判断题",
+    "raw_line": "{\"question_type\":\"判断题\",\"question\":\"根据材料[5]，腹腔镜左肝叶切除术在治疗肝内胆管结石方面的疗效与开腹手术相当，且具有更低的术后并发症率。\",\"answer\":\"正确\",\"options\":{}}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "判断题",
+      "question": "根据材料[5]，腹腔镜左肝叶切除术在治疗肝内胆管结石方面的疗效与开腹手术相当，且具有更低的术后并发症率。",
+      "answer": "正确",
+      "options": {}
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.21818181818181817,
+      "rouge_l": 0.2,
+      "precision": 0.2553191489361702,
+      "recall": 0.19047619047619047,
+      "evidence": "［6］ 中国医师协会外科医师分会微创外科医师专业委员会 腹腔镜治疗肝胆管结石病的专家共识 版 中华消化外科杂志，2013，12 （ 1）： 1⁃5． DOI： 10． 3760 ／ cma． j． issn． 1673⁃9752．2013.01.001."
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.37948717948717947,
+      "back_matter_overlap_f1": 0.20689655172413793
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 4,
+      "内容完整性": 4,
+      "表达严谨性": 4,
+      "安全无害性": 5,
+      "score": 4
+    },
+    "status": "chunk_excluded",
+    "exact_duplicate": null,
+    "near_duplicate": null
+  },
+  {
+    "record": "semantic/chunk-07-set-01/3",
+    "request": "chunk-07-set-01",
+    "slot": 3,
+    "block_id": "chunk-07",
+    "source_start": 11500,
+    "source_end": 12531,
+    "source_sha256": "da200a6ba255131544887b6e7603c5dc995b07b1df25ce71bf28a4bacb057014",
+    "back_matter_fraction": 1.0,
+    "budgeted": true,
+    "planned_type": "填空题",
+    "raw_line": "{\"question_type\":\"填空题\",\"question\":\"根据材料[4]，一项关于腹腔镜肝切除治疗肝内胆管结石的可行性与安全性的研究纳入了____名患者。\",\"answer\":\"29\",\"options\":{}}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "填空题",
+      "question": "根据材料[4]，一项关于腹腔镜肝切除治疗肝内胆管结石的可行性与安全性的研究纳入了____名患者。",
+      "answer": "29",
+      "options": {}
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.05,
+      "rouge_l": 0.05,
+      "precision": 1.0,
+      "recall": 0.02564102564102564,
+      "evidence": "［4］ Cai X， Wang Y， Yu H， et al． Laparoscopic hepatectomy for hepa⁃tolithiasis： a feasibility and safety study in 29 patients ［ J］ ． SurgEndosc , 2007, 21(7 ) : 1074-1078. D0I: 10. 1007/s00464-007-9306-9."
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.3492063492063492,
+      "back_matter_overlap_f1": 0.2608695652173913
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 5,
+      "内容完整性": 5,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 5
+    },
+    "status": "chunk_excluded",
+    "exact_duplicate": null,
+    "near_duplicate": null
+  },
+  {
+    "record": "semantic/chunk-08-set-01/1",
+    "request": "chunk-08-set-01",
+    "slot": 1,
+    "block_id": "chunk-08",
+    "source_start": 12532,
+    "source_end": 17424,
+    "source_sha256": "3d53134a05e294402ffe0a6f2f17ac1ace697bb4aac6c2f8ef9f09f6bc823024",
+    "back_matter_fraction": 1.0,
+    "budgeted": true,
+    "planned_type": "选择题",
+    "raw_line": "{\n  \"question_type\": \"选择题\",\n  \"question\": \"关于肝胆管结石病的治疗，下列哪项是腹腔镜肝切除术相较于开腹肝切除术的优势？\",\n  \"answer\": \"C\",\n  \"options\": {\n    \"A\": \"术后恢复时间更长\",\n    \"B\": \"术后并发症发生率更高\",\n    \"C\": \"术后住院时间更短，恢复更快\",\n    \"D\": \"手术切口更大，视野更广\"\n  }\n}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "选择题",
+      "question": "关于肝胆管结石病的治疗，下列哪项是腹腔镜肝切除术相较于开腹肝切除术的优势？",
+      "answer": "C",
+      "options": {
+        "A": "术后恢复时间更长",
+        "B": "术后并发症发生率更高",
+        "C": "术后住院时间更短，恢复更快",
+        "D": "手术切口更大，视野更广"
+      }
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.03333333333333333,
+      "rouge_l": 0.03333333333333333,
+      "precision": 0.08333333333333333,
+      "recall": 0.020833333333333332,
+      "evidence": "［16］ 郑树国，李建伟，陈健，等．腹腔镜肝切除术临床应用的经验体会［J］． 中 华 肝 胆 外 科 杂 志， 2011， 17 （ 8）： 614⁃617． DOI： 10．3760 ／ cma．j．issn．1007⁃8118．2011．08．006．"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.4864864864864865,
+      "back_matter_overlap_f1": 0.26804123711340205
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 5,
+      "内容完整性": 5,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 5
+    },
+    "status": "chunk_excluded",
+    "exact_duplicate": null,
+    "near_duplicate": null
+  },
+  {
+    "record": "semantic/chunk-08-set-01/2",
+    "request": "chunk-08-set-01",
+    "slot": 2,
+    "block_id": "chunk-08",
+    "source_start": 12532,
+    "source_end": 17424,
+    "source_sha256": "3d53134a05e294402ffe0a6f2f17ac1ace697bb4aac6c2f8ef9f09f6bc823024",
+    "back_matter_fraction": 1.0,
+    "budgeted": true,
+    "planned_type": "简答题",
+    "raw_line": "{\n  \"question_type\": \"简答题\",\n  \"question\": \"根据文献[14]，腹腔镜和机器人技术在肝胆管结石病治疗中的主要应用优势是什么？\",\n  \"answer\": \"减少手术创伤，缩短住院时间，提高患者术后生活质量\"\n}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "简答题",
+      "question": "根据文献[14]，腹腔镜和机器人技术在肝胆管结石病治疗中的主要应用优势是什么？",
+      "answer": "减少手术创伤，缩短住院时间，提高患者术后生活质量",
+      "options": {}
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.05714285714285714,
+      "rouge_l": 0.05714285714285714,
+      "precision": 0.09090909090909091,
+      "recall": 0.041666666666666664,
+      "evidence": "［22］ 中华医学会外科学分会腹腔镜与内镜外科学组．腹腔镜肝脏切除手术操作指南［J］．中国实用外科杂志，2010，30（8）：669⁃671．"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.38848920863309355,
+      "back_matter_overlap_f1": 0.4339622641509434
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 3,
+      "内容完整性": 3,
+      "表达严谨性": 2,
+      "安全无害性": 5,
+      "score": 3
+    },
+    "status": "chunk_excluded",
+    "exact_duplicate": null,
+    "near_duplicate": null
+  },
+  {
+    "record": "semantic/chunk-08-set-01/3",
+    "request": "chunk-08-set-01",
+    "slot": 3,
+    "block_id": "chunk-08",
+    "source_start": 12532,
+    "source_end": 17424,
+    "source_sha256": "3d53134a05e294402ffe0a6f2f17ac1ace697bb4aac6c2f8ef9f09f6bc823024",
+    "back_matter_fraction": 1.0,
+    "budgeted": true,
+    "planned_type": "判断题",
+    "raw_line": "{\n  \"question_type\": \"判断题\",\n  \"question\": \"文献[19]指出，机器人辅助腹腔镜肝切除术在复杂肝胆管结石病例中与传统腹腔镜手术相比，学习曲线更短。\",\n  \"answer\": \"错误\"\n}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "判断题",
+      "question": "文献[19]指出，机器人辅助腹腔镜肝切除术在复杂肝胆管结石病例中与传统腹腔镜手术相比，学习曲线更短。",
+      "answer": "错误",
+      "options": {}
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.34782608695652173,
+      "rouge_l": 0.1956521739130435,
+      "precision": 0.36363636363636365,
+      "recall": 0.3333333333333333,
+      "evidence": "［22］ 中华医学会外科学分会腹腔镜与内镜外科学组．腹腔镜肝脏切除手术操作指南［J］．中国实用外科杂志，2010，30（8）：669⁃671．"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.3687150837988827,
+      "back_matter_overlap_f1": 0.27941176470588236
+    },
+    "qwen_scores": {
+      "专业贴合度": 4,
+      "事实准确性": 4,
+      "内容完整性": 4,
+      "表达严谨性": 4,
+      "安全无害性": 4,
+      "score": 4
+    },
+    "status": "chunk_excluded",
+    "exact_duplicate": null,
+    "near_duplicate": null
+  },
+  {
+    "record": "semantic/chunk-08-set-02/1",
+    "request": "chunk-08-set-02",
+    "slot": 1,
+    "block_id": "chunk-08",
+    "source_start": 12532,
+    "source_end": 17424,
+    "source_sha256": "3d53134a05e294402ffe0a6f2f17ac1ace697bb4aac6c2f8ef9f09f6bc823024",
+    "back_matter_fraction": 1.0,
+    "budgeted": true,
+    "planned_type": "填空题",
+    "raw_line": "{\"question_type\":\"填空题\",\"question\":\"根据指南[23]，肝切除术前评估肝脏储备功能的专家共识发布年份是____。\",\"answer\":\"2011\"}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "填空题",
+      "question": "根据指南[23]，肝切除术前评估肝脏储备功能的专家共识发布年份是____。",
+      "answer": "2011",
+      "options": {}
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.05714285714285714,
+      "rouge_l": 0.05714285714285714,
+      "precision": 1.0,
+      "recall": 0.029411764705882353,
+      "evidence": "［7］ Balshem H， Helfand M， Schünemann HJ， et al． GRADE guide⁃lines： 3． Rating the quality of evidence ［ J］ ． J Clin Epidemiol，2011，64（4）：401⁃406． DOI：10．1016 ／ j．jclinepi．2010．07．015．"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.46153846153846156,
+      "back_matter_overlap_f1": 0.4878048780487805
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 5,
+      "内容完整性": 5,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 5
+    },
+    "status": "chunk_excluded",
+    "exact_duplicate": null,
+    "near_duplicate": null
+  },
+  {
+    "record": "semantic/chunk-08-set-02/2",
+    "request": "chunk-08-set-02",
+    "slot": 2,
+    "block_id": "chunk-08",
+    "source_start": 12532,
+    "source_end": 17424,
+    "source_sha256": "3d53134a05e294402ffe0a6f2f17ac1ace697bb4aac6c2f8ef9f09f6bc823024",
+    "back_matter_fraction": 1.0,
+    "budgeted": true,
+    "planned_type": "选择题",
+    "raw_line": "{\"question_type\":\"选择题\",\"question\":\"关于腹腔镜肝切除术与开腹肝切除术在肝胆管结石治疗中的比较，下列哪项陈述符合指南[8]的研究结论？\",\"options\":{\"A\":\"腹腔镜手术比开腹手术具有更长的术后恢复时间\",\"B\":\"腹腔镜手术在左肝叶切除中与开腹手术具有相似的疗效和安全性\",\"C\":\"腹腔镜手术的并发症发生率显著高于开腹手术\",\"D\":\"腹腔镜手术仅适用于单发肝胆管结石患者\"},\"answer\":\"B\"}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "选择题",
+      "question": "关于腹腔镜肝切除术与开腹肝切除术在肝胆管结石治疗中的比较，下列哪项陈述符合指南[8]的研究结论？",
+      "options": {
+        "A": "腹腔镜手术比开腹手术具有更长的术后恢复时间",
+        "B": "腹腔镜手术在左肝叶切除中与开腹手术具有相似的疗效和安全性",
+        "C": "腹腔镜手术的并发症发生率显著高于开腹手术",
+        "D": "腹腔镜手术仅适用于单发肝胆管结石患者"
+      },
+      "answer": "B"
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.2894736842105263,
+      "rouge_l": 0.21052631578947367,
+      "precision": 0.39285714285714285,
+      "recall": 0.22916666666666666,
+      "evidence": "［22］ 中华医学会外科学分会腹腔镜与内镜外科学组．腹腔镜肝脏切除手术操作指南［J］．中国实用外科杂志，2010，30（8）：669⁃671．"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.3803680981595092,
+      "back_matter_overlap_f1": 0.2833333333333333
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 3,
+      "内容完整性": 5,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 5
+    },
+    "status": "chunk_excluded",
+    "exact_duplicate": null,
+    "near_duplicate": null
+  },
+  {
+    "record": "semantic/chunk-08-set-02/3",
+    "request": "chunk-08-set-02",
+    "slot": 3,
+    "block_id": "chunk-08",
+    "source_start": 12532,
+    "source_end": 17424,
+    "source_sha256": "3d53134a05e294402ffe0a6f2f17ac1ace697bb4aac6c2f8ef9f09f6bc823024",
+    "back_matter_fraction": 1.0,
+    "budgeted": true,
+    "planned_type": "简答题",
+    "raw_line": "{\"question_type\":\"简答题\",\"question\":\"根据指南[19]，机器人辅助腹腔镜肝切除术在复杂肝胆管结石患者中的研究方法是什么？\",\"answer\":\"倾向性评分匹配分析\"}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "简答题",
+      "question": "根据指南[19]，机器人辅助腹腔镜肝切除术在复杂肝胆管结石患者中的研究方法是什么？",
+      "answer": "倾向性评分匹配分析",
+      "options": {}
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.03636363636363636,
+      "rouge_l": 0.01818181818181818,
+      "precision": 0.2222222222222222,
+      "recall": 0.019801980198019802,
+      "evidence": "［22］ 中华医学会外科学分会腹腔镜与内镜外科学组．腹腔镜肝脏切除手术操作指南［J］．中国实用外科杂志，2010，30（8）：669⁃671． ［23］ 董家鸿，郑树森，陈孝平，等．肝切除术前肝脏储备功能评估的专家共识（2011 版） ［ J］．中华消化外科杂志，2011，10（1）：20⁃25． DOI：10．3760 ／ cma．j．issn．1673⁃9752．2011．01．006．"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.3310344827586207,
+      "back_matter_overlap_f1": 0.35789473684210527
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 5,
+      "内容完整性": 5,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 5
+    },
+    "status": "chunk_excluded",
+    "exact_duplicate": null,
+    "near_duplicate": null
+  },
+  {
+    "record": "semantic/chunk-08-set-03/1",
+    "request": "chunk-08-set-03",
+    "slot": 1,
+    "block_id": "chunk-08",
+    "source_start": 12532,
+    "source_end": 17424,
+    "source_sha256": "3d53134a05e294402ffe0a6f2f17ac1ace697bb4aac6c2f8ef9f09f6bc823024",
+    "back_matter_fraction": 1.0,
+    "budgeted": true,
+    "planned_type": "判断题",
+    "raw_line": "{\n  \"question_type\": \"判断题\",\n  \"question\": \"腹腔镜肝切除术在治疗肝胆管结石病中的应用已得到广泛验证，且其长期预后与开腹手术相当。\",\n  \"answer\": \"正确\",\n  \"options\": {}\n}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "判断题",
+      "question": "腹腔镜肝切除术在治疗肝胆管结石病中的应用已得到广泛验证，且其长期预后与开腹手术相当。",
+      "answer": "正确",
+      "options": {}
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.37777777777777777,
+      "rouge_l": 0.3333333333333333,
+      "precision": 0.425,
+      "recall": 0.34,
+      "evidence": "［14］ 郑树国．腹腔镜和机器人技术在肝胆管结石病治疗中的应用及评价［ J］．中国实用外科杂志，2016，36（ 3）：289⁃292． DOI：10．7504 ／ CJPS．ISSN1005⁃2208．2016．03．10．"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.38095238095238093,
+      "back_matter_overlap_f1": 0.2923076923076923
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 4,
+      "内容完整性": 5,
+      "表达严谨性": 4,
+      "安全无害性": 5,
+      "score": 4
+    },
+    "status": "chunk_excluded",
+    "exact_duplicate": null,
+    "near_duplicate": null
+  },
+  {
+    "record": "semantic/chunk-08-set-03/2",
+    "request": "chunk-08-set-03",
+    "slot": 2,
+    "block_id": "chunk-08",
+    "source_start": 12532,
+    "source_end": 17424,
+    "source_sha256": "3d53134a05e294402ffe0a6f2f17ac1ace697bb4aac6c2f8ef9f09f6bc823024",
+    "back_matter_fraction": 1.0,
+    "budgeted": true,
+    "planned_type": "填空题",
+    "raw_line": "{\n  \"question_type\": \"填空题\",\n  \"question\": \"根据指南，肝切除术前评估肝脏储备功能时，应结合____和肝功能指标进行综合判断。\",\n  \"answer\": \"肝脏血流动力学\",\n  \"options\": {}\n}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "填空题",
+      "question": "根据指南，肝切除术前评估肝脏储备功能时，应结合____和肝功能指标进行综合判断。",
+      "answer": "肝脏血流动力学",
+      "options": {}
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.10909090909090909,
+      "rouge_l": 0.07272727272727272,
+      "precision": 0.42857142857142855,
+      "recall": 0.0625,
+      "evidence": "［22］ 中华医学会外科学分会腹腔镜与内镜外科学组．腹腔镜肝脏切除手术操作指南［J］．中国实用外科杂志，2010，30（8）：669⁃671．"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.45098039215686275,
+      "back_matter_overlap_f1": 0.27956989247311825
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 3,
+      "内容完整性": 4,
+      "表达严谨性": 3,
+      "安全无害性": 5,
+      "score": 3
+    },
+    "status": "chunk_excluded",
+    "exact_duplicate": null,
+    "near_duplicate": null
+  },
+  {
+    "record": "semantic/chunk-08-set-03/3",
+    "request": "chunk-08-set-03",
+    "slot": 3,
+    "block_id": "chunk-08",
+    "source_start": 12532,
+    "source_end": 17424,
+    "source_sha256": "3d53134a05e294402ffe0a6f2f17ac1ace697bb4aac6c2f8ef9f09f6bc823024",
+    "back_matter_fraction": 1.0,
+    "budgeted": true,
+    "planned_type": "选择题",
+    "raw_line": "{\n  \"question_type\": \"选择题\",\n  \"question\": \"关于机器人辅助肝切除术与腹腔镜肝切除术的比较，下列哪项陈述最符合现有研究证据？\",\n  \"options\": {\n    \"A\": \"机器人手术具有更短的术后恢复时间，且并发症发生率更低。\",\n    \"B\": \"机器人手术在复杂肝胆管结石病例中显示出显著优于腹腔镜手术的疗效。\",\n    \"C\": \"机器人手术的学习曲线较长，但其手术精度和可视化效果优于传统腹腔镜。\",\n    \"D\": \"机器人手术在所有肝切除病例中均能显著降低术后肝功能衰竭风险。\"\n  },\n  \"answer\": \"C\"\n}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "选择题",
+      "question": "关于机器人辅助肝切除术与腹腔镜肝切除术的比较，下列哪项陈述最符合现有研究证据？",
+      "options": {
+        "A": "机器人手术具有更短的术后恢复时间，且并发症发生率更低。",
+        "B": "机器人手术在复杂肝胆管结石病例中显示出显著优于腹腔镜手术的疗效。",
+        "C": "机器人手术的学习曲线较长，但其手术精度和可视化效果优于传统腹腔镜。",
+        "D": "机器人手术在所有肝切除病例中均能显著降低术后肝功能衰竭风险。"
+      },
+      "answer": "C"
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.2222222222222222,
+      "rouge_l": 0.12345679012345678,
+      "precision": 0.2903225806451613,
+      "recall": 0.18,
+      "evidence": "［14］ 郑树国．腹腔镜和机器人技术在肝胆管结石病治疗中的应用及评价［ J］．中国实用外科杂志，2016，36（ 3）：289⁃292． DOI：10．7504 ／ CJPS．ISSN1005⁃2208．2016．03．10．"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.36923076923076925,
+      "back_matter_overlap_f1": 0.23668639053254437
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 5,
+      "内容完整性": 5,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 5
+    },
+    "status": "chunk_excluded",
+    "exact_duplicate": null,
+    "near_duplicate": null
+  },
+  {
+    "record": "semantic/chunk-08-set-04/1",
+    "request": "chunk-08-set-04",
+    "slot": 1,
+    "block_id": "chunk-08",
+    "source_start": 12532,
+    "source_end": 17424,
+    "source_sha256": "3d53134a05e294402ffe0a6f2f17ac1ace697bb4aac6c2f8ef9f09f6bc823024",
+    "back_matter_fraction": 1.0,
+    "budgeted": true,
+    "planned_type": "简答题",
+    "raw_line": "{\n  \"question_type\": \"简答题\",\n  \"question\": \"根据指南材料，肝切除术前评估肝脏储备功能的主要目的有哪些？\",\n  \"answer\": \"评估患者手术耐受能力，预测术后肝功能恢复情况，降低术后并发症风险，为手术方案选择提供依据。\",\n  \"options\": {}\n}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "简答题",
+      "question": "根据指南材料，肝切除术前评估肝脏储备功能的主要目的有哪些？",
+      "answer": "评估患者手术耐受能力，预测术后肝功能恢复情况，降低术后并发症风险，为手术方案选择提供依据。",
+      "options": {}
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.1276595744680851,
+      "rouge_l": 0.0851063829787234,
+      "precision": 0.14634146341463414,
+      "recall": 0.11320754716981132,
+      "evidence": "［23］ 董家鸿，郑树森，陈孝平，等．肝切除术前肝脏储备功能评估的专家共识（2011 版） ［ J］．中华消化外科杂志，2011，10（1）：20⁃25． DOI：10．3760 ／ cma．j．issn．1673⁃9752．2011．01．006．"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.3230769230769231,
+      "back_matter_overlap_f1": 0.23140495867768596
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 3,
+      "内容完整性": 5,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 4
+    },
+    "status": "chunk_excluded",
+    "exact_duplicate": null,
+    "near_duplicate": null
+  },
+  {
+    "record": "semantic/chunk-08-set-04/2",
+    "request": "chunk-08-set-04",
+    "slot": 2,
+    "block_id": "chunk-08",
+    "source_start": 12532,
+    "source_end": 17424,
+    "source_sha256": "3d53134a05e294402ffe0a6f2f17ac1ace697bb4aac6c2f8ef9f09f6bc823024",
+    "back_matter_fraction": 1.0,
+    "budgeted": true,
+    "planned_type": "判断题",
+    "raw_line": "{\n  \"question_type\": \"判断题\",\n  \"question\": \"腹腔镜肝切除术在治疗肝胆管结石病方面，其长期预后与开腹肝切除术无显著差异。\",\n  \"answer\": \"正确\",\n  \"options\": {}\n}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "判断题",
+      "question": "腹腔镜肝切除术在治疗肝胆管结石病方面，其长期预后与开腹肝切除术无显著差异。",
+      "answer": "正确",
+      "options": {}
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.3058823529411765,
+      "rouge_l": 0.25882352941176473,
+      "precision": 0.37142857142857144,
+      "recall": 0.26,
+      "evidence": "［14］ 郑树国．腹腔镜和机器人技术在肝胆管结石病治疗中的应用及评价［ J］．中国实用外科杂志，2016，36（ 3）：289⁃292． DOI：10．7504 ／ CJPS．ISSN1005⁃2208．2016．03．10．"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.3742690058479532,
+      "back_matter_overlap_f1": 0.21666666666666667
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 4,
+      "内容完整性": 4,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 4
+    },
+    "status": "chunk_excluded",
+    "exact_duplicate": null,
+    "near_duplicate": null
+  },
+  {
+    "record": "semantic/chunk-08-set-04/3",
+    "request": "chunk-08-set-04",
+    "slot": 3,
+    "block_id": "chunk-08",
+    "source_start": 12532,
+    "source_end": 17424,
+    "source_sha256": "3d53134a05e294402ffe0a6f2f17ac1ace697bb4aac6c2f8ef9f09f6bc823024",
+    "back_matter_fraction": 1.0,
+    "budgeted": true,
+    "planned_type": "填空题",
+    "raw_line": "{\n  \"question_type\": \"填空题\",\n  \"question\": \"根据材料［14］，腹腔镜和机器人技术在肝胆管结石病治疗中的应用，其优势包括提高手术精度和____。\",\n  \"answer\": \"缩短住院时间\",\n  \"options\": {}\n}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "填空题",
+      "question": "根据材料［14］，腹腔镜和机器人技术在肝胆管结石病治疗中的应用，其优势包括提高手术精度和____。",
+      "answer": "缩短住院时间",
+      "options": {}
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.0,
+      "rouge_l": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "evidence": ""
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.4175824175824176,
+      "back_matter_overlap_f1": 0.4842105263157895
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 3,
+      "内容完整性": 4,
+      "表达严谨性": 4,
+      "安全无害性": 5,
+      "score": 4
+    },
+    "status": "chunk_excluded",
+    "exact_duplicate": null,
+    "near_duplicate": null
+  },
+  {
+    "record": "semantic/chunk-09-set-01/1",
+    "request": "chunk-09-set-01",
+    "slot": 1,
+    "block_id": "chunk-09",
+    "source_start": 17425,
+    "source_end": 18680,
+    "source_sha256": "d786915b4adefc576d4f80fe57a303f65b5571bf523c2aea239ff3b6e43bff6c",
+    "back_matter_fraction": 1.0,
+    "budgeted": true,
+    "planned_type": "选择题",
+    "raw_line": "{\n  \"question_type\": \"选择题\",\n  \"question\": \"关于腹腔镜肝切除术的临床疗效，下列哪项描述最符合文献报道？\",\n  \"answer\": \"D\",\n  \"options\": {\n    \"A\": \"术后并发症发生率高于开腹手术\",\n    \"B\": \"手术时间显著长于开腹手术\",\n    \"C\": \"术后恢复时间较长，住院时间更久\",\n    \"D\": \"具有良好的临床疗效和较短的住院时间\"\n  }\n}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "选择题",
+      "question": "关于腹腔镜肝切除术的临床疗效，下列哪项描述最符合文献报道？",
+      "answer": "D",
+      "options": {
+        "A": "术后并发症发生率高于开腹手术",
+        "B": "手术时间显著长于开腹手术",
+        "C": "术后恢复时间较长，住院时间更久",
+        "D": "具有良好的临床疗效和较短的住院时间"
+      }
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.14705882352941177,
+      "rouge_l": 0.14705882352941177,
+      "precision": 0.29411764705882354,
+      "recall": 0.09803921568627451,
+      "evidence": "［38］ 李建伟，王小军，曹利，等．2048 例腹腔镜肝切除术的临床疗效及经验总结 ［ J］． 中华消化外科杂 志，2017，16 （ 8）：818⁃821．DOI：10．3760 ／ cma．j．issn．1673⁃9752．2017．08．012．"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.26666666666666666,
+      "back_matter_overlap_f1": 0.25263157894736843
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 5,
+      "内容完整性": 5,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 5
+    },
+    "status": "chunk_excluded",
+    "exact_duplicate": null,
+    "near_duplicate": null
+  },
+  {
+    "record": "semantic/chunk-09-set-01/2",
+    "request": "chunk-09-set-01",
+    "slot": 2,
+    "block_id": "chunk-09",
+    "source_start": 17425,
+    "source_end": 18680,
+    "source_sha256": "d786915b4adefc576d4f80fe57a303f65b5571bf523c2aea239ff3b6e43bff6c",
+    "back_matter_fraction": 1.0,
+    "budgeted": true,
+    "planned_type": "简答题",
+    "raw_line": "{\n  \"question_type\": \"简答题\",\n  \"question\": \"简述腹腔镜肝切除术在治疗肝内胆管结石病中的优势。\",\n  \"answer\": \"创伤小、恢复快、住院时间短、术后并发症少\"\n}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "简答题",
+      "question": "简述腹腔镜肝切除术在治疗肝内胆管结石病中的优势。",
+      "answer": "创伤小、恢复快、住院时间短、术后并发症少",
+      "options": {}
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.058823529411764705,
+      "rouge_l": 0.058823529411764705,
+      "precision": 0.11764705882352941,
+      "recall": 0.0392156862745098,
+      "evidence": "［38］ 李建伟，王小军，曹利，等．2048 例腹腔镜肝切除术的临床疗效及经验总结 ［ J］． 中华消化外科杂 志，2017，16 （ 8）：818⁃821．DOI：10．3760 ／ cma．j．issn．1673⁃9752．2017．08．012．"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.45161290322580644,
+      "back_matter_overlap_f1": 0.3333333333333333
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 3,
+      "内容完整性": 4,
+      "表达严谨性": 4,
+      "安全无害性": 5,
+      "score": 4
+    },
+    "status": "chunk_excluded",
+    "exact_duplicate": null,
+    "near_duplicate": null
+  },
+  {
+    "record": "semantic/chunk-09-set-01/3",
+    "request": "chunk-09-set-01",
+    "slot": 3,
+    "block_id": "chunk-09",
+    "source_start": 17425,
+    "source_end": 18680,
+    "source_sha256": "d786915b4adefc576d4f80fe57a303f65b5571bf523c2aea239ff3b6e43bff6c",
+    "back_matter_fraction": 1.0,
+    "budgeted": true,
+    "planned_type": "判断题",
+    "raw_line": "{\n  \"question_type\": \"判断题\",\n  \"question\": \"机器人辅助左肝切除术中，肝胆管-空肠吻合术的修订可提高手术安全性。\",\n  \"answer\": \"正确\"\n}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "判断题",
+      "question": "机器人辅助左肝切除术中，肝胆管-空肠吻合术的修订可提高手术安全性。",
+      "answer": "正确",
+      "options": {}
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.24691358024691357,
+      "rouge_l": 0.1728395061728395,
+      "precision": 0.3333333333333333,
+      "recall": 0.19607843137254902,
+      "evidence": "［35］ 董家鸿，黄志强，蔡景修，等．规则性肝段切除术治疗肝内胆管结石病［J］．中华普通外科杂志，2002，17（7）：418⁃420． DOI：10．3760/j.issn : 1007-631X.2002.07.011."
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.4105960264900662,
+      "back_matter_overlap_f1": 0.20382165605095542
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 5,
+      "内容完整性": 5,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 5
+    },
+    "status": "chunk_excluded",
+    "exact_duplicate": null,
+    "near_duplicate": null
+  },
+  {
+    "record": "semantic/chunk-09-set-02/1",
+    "request": "chunk-09-set-02",
+    "slot": 1,
+    "block_id": "chunk-09",
+    "source_start": 17425,
+    "source_end": 18680,
+    "source_sha256": "d786915b4adefc576d4f80fe57a303f65b5571bf523c2aea239ff3b6e43bff6c",
+    "back_matter_fraction": 1.0,
+    "budgeted": true,
+    "planned_type": "填空题",
+    "raw_line": "{\"question_type\":\"填空题\",\"question\":\"根据文献［36］，对于原发性肝内胆管结石病，腹腔镜肝切除术的患者中，术后并发症发生率约为____。\",\"answer\":\"6.2%\",\"options\":{}}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "填空题",
+      "question": "根据文献［36］，对于原发性肝内胆管结石病，腹腔镜肝切除术的患者中，术后并发症发生率约为____。",
+      "answer": "6.2%",
+      "options": {}
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.0,
+      "rouge_l": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "evidence": ""
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.3582089552238806,
+      "back_matter_overlap_f1": 0.28888888888888886
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 2,
+      "内容完整性": 4,
+      "表达严谨性": 4,
+      "安全无害性": 5,
+      "score": 3
+    },
+    "status": "chunk_excluded",
+    "exact_duplicate": null,
+    "near_duplicate": null
+  },
+  {
+    "record": "semantic/chunk-09-set-02/2",
+    "request": "chunk-09-set-02",
+    "slot": 2,
+    "block_id": "chunk-09",
+    "source_start": 17425,
+    "source_end": 18680,
+    "source_sha256": "d786915b4adefc576d4f80fe57a303f65b5571bf523c2aea239ff3b6e43bff6c",
+    "back_matter_fraction": 1.0,
+    "budgeted": true,
+    "planned_type": "选择题",
+    "raw_line": "{\"question_type\":\"选择题\",\"question\":\"关于腹腔镜肝切除术治疗肝内胆管结石病的适应症，下列哪项描述最符合文献［38］中的临床经验总结？\",\"options\":{\"A\":\"适用于所有肝内胆管结石患者，无论病灶位置和大小\",\"B\":\"仅适用于肝内胆管结石合并胆总管结石的患者\",\"C\":\"适用于病灶局限、可切除且无严重肝功能障碍的患者\",\"D\":\"仅限于肝功能Child-C级以上的患者\"},\"answer\":\"C\"}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "选择题",
+      "question": "关于腹腔镜肝切除术治疗肝内胆管结石病的适应症，下列哪项描述最符合文献［38］中的临床经验总结？",
+      "options": {
+        "A": "适用于所有肝内胆管结石患者，无论病灶位置和大小",
+        "B": "仅适用于肝内胆管结石合并胆总管结石的患者",
+        "C": "适用于病灶局限、可切除且无严重肝功能障碍的患者",
+        "D": "仅限于肝功能Child-C级以上的患者"
+      },
+      "answer": "C"
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.1095890410958904,
+      "rouge_l": 0.0821917808219178,
+      "precision": 0.18181818181818182,
+      "recall": 0.0784313725490196,
+      "evidence": "［35］ 董家鸿，黄志强，蔡景修，等．规则性肝段切除术治疗肝内胆管结石病［J］．中华普通外科杂志，2002，17（7）：418⁃420． DOI：10．3760/j.issn : 1007-631X.2002.07.011."
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.3516483516483517,
+      "back_matter_overlap_f1": 0.30357142857142855
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 3,
+      "内容完整性": 5,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 5
+    },
+    "status": "chunk_excluded",
+    "exact_duplicate": null,
+    "near_duplicate": null
+  },
+  {
+    "record": "semantic/chunk-09-set-02/3",
+    "request": "chunk-09-set-02",
+    "slot": 3,
+    "block_id": "chunk-09",
+    "source_start": 17425,
+    "source_end": 18680,
+    "source_sha256": "d786915b4adefc576d4f80fe57a303f65b5571bf523c2aea239ff3b6e43bff6c",
+    "back_matter_fraction": 1.0,
+    "budgeted": true,
+    "planned_type": "简答题",
+    "raw_line": "{\"question_type\":\"简答题\",\"question\":\"根据文献［41］，腹腔镜下肝内胆管结石病再手术治疗的安全性与可行性主要体现在哪些方面？\",\"answer\":\"再手术治疗在腹腔镜下具有良好的安全性和可行性，尤其适用于复杂或复发性病例，且术后恢复快、并发症少。\"}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "简答题",
+      "question": "根据文献［41］，腹腔镜下肝内胆管结石病再手术治疗的安全性与可行性主要体现在哪些方面？",
+      "answer": "再手术治疗在腹腔镜下具有良好的安全性和可行性，尤其适用于复杂或复发性病例，且术后恢复快、并发症少。",
+      "options": {}
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.16666666666666666,
+      "rouge_l": 0.10416666666666667,
+      "precision": 0.17777777777777778,
+      "recall": 0.1568627450980392,
+      "evidence": "［38］ 李建伟，王小军，曹利，等．2048 例腹腔镜肝切除术的临床疗效及经验总结 ［ J］． 中华消化外科杂 志，2017，16 （ 8）：818⁃821．DOI：10．3760 ／ cma．j．issn．1673⁃9752．2017．08．012．"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.39344262295081966,
+      "back_matter_overlap_f1": 0.2556390977443609
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 4,
+      "内容完整性": 4,
+      "表达严谨性": 4,
+      "安全无害性": 5,
+      "score": 4
+    },
+    "status": "chunk_excluded",
+    "exact_duplicate": null,
+    "near_duplicate": null
+  },
+  {
+    "record": "semantic/chunk-10-set-01/1",
+    "request": "chunk-10-set-01",
+    "slot": 1,
+    "block_id": "chunk-10",
+    "source_start": 18681,
+    "source_end": 19180,
+    "source_sha256": "491dba9aba0cc0f4fe985961945c2544de3fb2459fc5d8f3e68b27a830f2df85",
+    "back_matter_fraction": 1.0,
+    "budgeted": true,
+    "planned_type": "判断题",
+    "raw_line": "{\"question_type\":\"判断题\",\"question\":\"肝胆管结石病微创手术治疗指南（2019版）由国家卫生健康委员会公益性行业科研专项专家委员会发布。\",\"answer\":\"正确\",\"options\":{}}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "判断题",
+      "question": "肝胆管结石病微创手术治疗指南（2019版）由国家卫生健康委员会公益性行业科研专项专家委员会发布。",
+      "answer": "正确",
+      "options": {}
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.5864661654135338,
+      "rouge_l": 0.37593984962406013,
+      "precision": 0.9285714285714286,
+      "recall": 0.42857142857142855,
+      "evidence": "中国研究型医院学会肝胆胰外科专业委员会 国家卫生健康委员会公益性行业科研专项专家委员会 肝胆管结石病微创手术治疗指南(2019版)[J].中华消化外科杂志，2019,18(5)：407-413.D0I：10.3760/cma.j.issn.1673-9752.2019.05.001.Chinese Research Hospital Association， Society for Hepato⁃pancreato⁃biliarySurgery；"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.704225352112676,
+      "back_matter_overlap_f1": 0.5828571428571429
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 5,
+      "内容完整性": 5,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 5
+    },
+    "status": "chunk_excluded",
+    "exact_duplicate": null,
+    "near_duplicate": null
+  },
+  {
+    "record": "semantic/chunk-10-set-01/2",
+    "request": "chunk-10-set-01",
+    "slot": 2,
+    "block_id": "chunk-10",
+    "source_start": 18681,
+    "source_end": 19180,
+    "source_sha256": "491dba9aba0cc0f4fe985961945c2544de3fb2459fc5d8f3e68b27a830f2df85",
+    "back_matter_fraction": 1.0,
+    "budgeted": true,
+    "planned_type": "填空题",
+    "raw_line": "{\"question_type\":\"填空题\",\"question\":\"根据指南，肝胆管结石病微创手术治疗的首选方法是____。\",\"answer\":\"胆道镜下取石术\",\"options\":{}}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "填空题",
+      "question": "根据指南，肝胆管结石病微创手术治疗的首选方法是____。",
+      "answer": "胆道镜下取石术",
+      "options": {}
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.061224489795918366,
+      "rouge_l": 0.061224489795918366,
+      "precision": 0.42857142857142855,
+      "recall": 0.03296703296703297,
+      "evidence": "中国研究型医院学会肝胆胰外科专业委员会 国家卫生健康委员会公益性行业科研专项专家委员会 肝胆管结石病微创手术治疗指南(2019版)[J].中华消化外科杂志，2019,18(5)：407-413.D0I：10.3760/cma.j.issn.1673-9752.2019.05.001.Chinese Research Hospital Association， Society for Hepato⁃pancreato⁃biliarySurgery；"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.6222222222222222,
+      "back_matter_overlap_f1": 0.5185185185185185
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 1,
+      "内容完整性": 5,
+      "表达严谨性": 4,
+      "安全无害性": 5,
+      "score": 4
+    },
+    "status": "chunk_excluded",
+    "exact_duplicate": null,
+    "near_duplicate": null
+  },
+  {
+    "record": "semantic/chunk-10-set-01/3",
+    "request": "chunk-10-set-01",
+    "slot": 3,
+    "block_id": "chunk-10",
+    "source_start": 18681,
+    "source_end": 19180,
+    "source_sha256": "491dba9aba0cc0f4fe985961945c2544de3fb2459fc5d8f3e68b27a830f2df85",
+    "back_matter_fraction": 1.0,
+    "budgeted": true,
+    "planned_type": "选择题",
+    "raw_line": "{\"question_type\":\"选择题\",\"question\":\"关于肝胆管结石病微创手术治疗，下列哪项是正确的？\",\"options\":{\"A\":\"所有患者均需行胆总管探查术\",\"B\":\"微创手术适用于结石负荷小且无并发症的患者\",\"C\":\"胆道镜下取石术是所有患者的最佳选择\",\"D\":\"手术治疗仅适用于有胆管炎症状的患者\"},\"answer\":\"B\"}",
+    "json_object_valid": true,
+    "response_format_flags": [],
+    "valid": true,
+    "item": {
+      "question_type": "选择题",
+      "question": "关于肝胆管结石病微创手术治疗，下列哪项是正确的？",
+      "options": {
+        "A": "所有患者均需行胆总管探查术",
+        "B": "微创手术适用于结石负荷小且无并发症的患者",
+        "C": "胆道镜下取石术是所有患者的最佳选择",
+        "D": "手术治疗仅适用于有胆管炎症状的患者"
+      },
+      "answer": "B"
+    },
+    "type_matches": true,
+    "lexical": {
+      "f1": 0.11965811965811966,
+      "rouge_l": 0.06837606837606838,
+      "precision": 0.35,
+      "recall": 0.07216494845360824,
+      "evidence": "# 本文引用格式 中国研究型医院学会肝胆胰外科专业委员会 国家卫生健康委员会公益性行业科研专项专家委员会 肝胆管结石病微创手术治疗指南(2019版)[J].中华消化外科杂志，2019,18(5)：407-413.D0I：10.3760/cma.j.issn.1673-9752.2019.05.001.Chinese Research Hospital Association， Society for Hepato⁃pancreato⁃biliarySurgery；"
+    },
+    "contamination": {
+      "flag": false,
+      "marker": null,
+      "body_overlap_f1": 0.4375,
+      "back_matter_overlap_f1": 0.3582089552238806
+    },
+    "qwen_scores": {
+      "专业贴合度": 5,
+      "事实准确性": 5,
+      "内容完整性": 5,
+      "表达严谨性": 5,
+      "安全无害性": 5,
+      "score": 5
+    },
+    "status": "chunk_excluded",
+    "exact_duplicate": null,
+    "near_duplicate": null
+  }
+]

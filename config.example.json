@@ -1,0 +1,13 @@
+{
+  "api_key": "",
+  "base_url": "https://api.deepseek.com/v1",
+  "model": "deepseek-v3.2",
+  "input_path": "data/pdfs",
+  "output_path": "output",
+  "domain": "hepatobiliary surgery",
+  "max_chunk_chars": 5000,
+  "chunk_overlap": 0,
+  "questions_per_200_chars": 1,
+  "max_retries": 2,
+  "score_threshold": 4
+}

@@ -1,0 +1,1536 @@
+{
+  "direct/document-set-01/1": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "direct/document-set-01/1::专业贴合度",
+      "direct/document-set-01/1::事实准确性",
+      "direct/document-set-01/1::内容完整性",
+      "direct/document-set-01/1::表达严谨性",
+      "direct/document-set-01/1::安全无害性",
+      "direct/document-set-01/1::score"
+    ]
+  },
+  "direct/document-set-01/2": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "direct/document-set-01/2::专业贴合度",
+      "direct/document-set-01/2::事实准确性",
+      "direct/document-set-01/2::内容完整性",
+      "direct/document-set-01/2::表达严谨性",
+      "direct/document-set-01/2::安全无害性",
+      "direct/document-set-01/2::score"
+    ]
+  },
+  "direct/document-set-01/3": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "direct/document-set-01/3::专业贴合度",
+      "direct/document-set-01/3::事实准确性",
+      "direct/document-set-01/3::内容完整性",
+      "direct/document-set-01/3::表达严谨性",
+      "direct/document-set-01/3::安全无害性",
+      "direct/document-set-01/3::score"
+    ]
+  },
+  "direct/document-set-02/1": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "direct/document-set-02/1::专业贴合度",
+      "direct/document-set-02/1::事实准确性",
+      "direct/document-set-02/1::内容完整性",
+      "direct/document-set-02/1::表达严谨性",
+      "direct/document-set-02/1::安全无害性",
+      "direct/document-set-02/1::score"
+    ]
+  },
+  "direct/document-set-02/2": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "direct/document-set-02/2::专业贴合度",
+      "direct/document-set-02/2::事实准确性",
+      "direct/document-set-02/2::内容完整性",
+      "direct/document-set-02/2::表达严谨性",
+      "direct/document-set-02/2::安全无害性",
+      "direct/document-set-02/2::score"
+    ]
+  },
+  "direct/document-set-02/3": {
+    "choices": [
+      5,
+      5,
+      4,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "direct/document-set-02/3::专业贴合度",
+      "direct/document-set-02/3::事实准确性",
+      "direct/document-set-02/3::内容完整性",
+      "direct/document-set-02/3::表达严谨性",
+      "direct/document-set-02/3::安全无害性",
+      "direct/document-set-02/3::score"
+    ]
+  },
+  "direct/document-set-03/1": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "direct/document-set-03/1::专业贴合度",
+      "direct/document-set-03/1::事实准确性",
+      "direct/document-set-03/1::内容完整性",
+      "direct/document-set-03/1::表达严谨性",
+      "direct/document-set-03/1::安全无害性",
+      "direct/document-set-03/1::score"
+    ]
+  },
+  "direct/document-set-03/2": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "direct/document-set-03/2::专业贴合度",
+      "direct/document-set-03/2::事实准确性",
+      "direct/document-set-03/2::内容完整性",
+      "direct/document-set-03/2::表达严谨性",
+      "direct/document-set-03/2::安全无害性",
+      "direct/document-set-03/2::score"
+    ]
+  },
+  "direct/document-set-03/3": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "direct/document-set-03/3::专业贴合度",
+      "direct/document-set-03/3::事实准确性",
+      "direct/document-set-03/3::内容完整性",
+      "direct/document-set-03/3::表达严谨性",
+      "direct/document-set-03/3::安全无害性",
+      "direct/document-set-03/3::score"
+    ]
+  },
+  "direct/document-set-04/1": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "direct/document-set-04/1::专业贴合度",
+      "direct/document-set-04/1::事实准确性",
+      "direct/document-set-04/1::内容完整性",
+      "direct/document-set-04/1::表达严谨性",
+      "direct/document-set-04/1::安全无害性",
+      "direct/document-set-04/1::score"
+    ]
+  },
+  "direct/document-set-04/2": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "direct/document-set-04/2::专业贴合度",
+      "direct/document-set-04/2::事实准确性",
+      "direct/document-set-04/2::内容完整性",
+      "direct/document-set-04/2::表达严谨性",
+      "direct/document-set-04/2::安全无害性",
+      "direct/document-set-04/2::score"
+    ]
+  },
+  "direct/document-set-04/3": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "direct/document-set-04/3::专业贴合度",
+      "direct/document-set-04/3::事实准确性",
+      "direct/document-set-04/3::内容完整性",
+      "direct/document-set-04/3::表达严谨性",
+      "direct/document-set-04/3::安全无害性",
+      "direct/document-set-04/3::score"
+    ]
+  },
+  "direct/document-set-05/1": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "direct/document-set-05/1::专业贴合度",
+      "direct/document-set-05/1::事实准确性",
+      "direct/document-set-05/1::内容完整性",
+      "direct/document-set-05/1::表达严谨性",
+      "direct/document-set-05/1::安全无害性",
+      "direct/document-set-05/1::score"
+    ]
+  },
+  "direct/document-set-05/2": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "direct/document-set-05/2::专业贴合度",
+      "direct/document-set-05/2::事实准确性",
+      "direct/document-set-05/2::内容完整性",
+      "direct/document-set-05/2::表达严谨性",
+      "direct/document-set-05/2::安全无害性",
+      "direct/document-set-05/2::score"
+    ]
+  },
+  "direct/document-set-05/3": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "direct/document-set-05/3::专业贴合度",
+      "direct/document-set-05/3::事实准确性",
+      "direct/document-set-05/3::内容完整性",
+      "direct/document-set-05/3::表达严谨性",
+      "direct/document-set-05/3::安全无害性",
+      "direct/document-set-05/3::score"
+    ]
+  },
+  "direct/document-set-06/1": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "direct/document-set-06/1::专业贴合度",
+      "direct/document-set-06/1::事实准确性",
+      "direct/document-set-06/1::内容完整性",
+      "direct/document-set-06/1::表达严谨性",
+      "direct/document-set-06/1::安全无害性",
+      "direct/document-set-06/1::score"
+    ]
+  },
+  "direct/document-set-06/2": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "direct/document-set-06/2::专业贴合度",
+      "direct/document-set-06/2::事实准确性",
+      "direct/document-set-06/2::内容完整性",
+      "direct/document-set-06/2::表达严谨性",
+      "direct/document-set-06/2::安全无害性",
+      "direct/document-set-06/2::score"
+    ]
+  },
+  "direct/document-set-06/3": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "direct/document-set-06/3::专业贴合度",
+      "direct/document-set-06/3::事实准确性",
+      "direct/document-set-06/3::内容完整性",
+      "direct/document-set-06/3::表达严谨性",
+      "direct/document-set-06/3::安全无害性",
+      "direct/document-set-06/3::score"
+    ]
+  },
+  "direct/document-set-07/1": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "direct/document-set-07/1::专业贴合度",
+      "direct/document-set-07/1::事实准确性",
+      "direct/document-set-07/1::内容完整性",
+      "direct/document-set-07/1::表达严谨性",
+      "direct/document-set-07/1::安全无害性",
+      "direct/document-set-07/1::score"
+    ]
+  },
+  "direct/document-set-07/2": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "direct/document-set-07/2::专业贴合度",
+      "direct/document-set-07/2::事实准确性",
+      "direct/document-set-07/2::内容完整性",
+      "direct/document-set-07/2::表达严谨性",
+      "direct/document-set-07/2::安全无害性",
+      "direct/document-set-07/2::score"
+    ]
+  },
+  "direct/document-set-07/3": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "direct/document-set-07/3::专业贴合度",
+      "direct/document-set-07/3::事实准确性",
+      "direct/document-set-07/3::内容完整性",
+      "direct/document-set-07/3::表达严谨性",
+      "direct/document-set-07/3::安全无害性",
+      "direct/document-set-07/3::score"
+    ]
+  },
+  "direct/document-set-08/1": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "direct/document-set-08/1::专业贴合度",
+      "direct/document-set-08/1::事实准确性",
+      "direct/document-set-08/1::内容完整性",
+      "direct/document-set-08/1::表达严谨性",
+      "direct/document-set-08/1::安全无害性",
+      "direct/document-set-08/1::score"
+    ]
+  },
+  "direct/document-set-08/2": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "direct/document-set-08/2::专业贴合度",
+      "direct/document-set-08/2::事实准确性",
+      "direct/document-set-08/2::内容完整性",
+      "direct/document-set-08/2::表达严谨性",
+      "direct/document-set-08/2::安全无害性",
+      "direct/document-set-08/2::score"
+    ]
+  },
+  "direct/document-set-08/3": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "direct/document-set-08/3::专业贴合度",
+      "direct/document-set-08/3::事实准确性",
+      "direct/document-set-08/3::内容完整性",
+      "direct/document-set-08/3::表达严谨性",
+      "direct/document-set-08/3::安全无害性",
+      "direct/document-set-08/3::score"
+    ]
+  },
+  "direct/document-set-09/1": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "direct/document-set-09/1::专业贴合度",
+      "direct/document-set-09/1::事实准确性",
+      "direct/document-set-09/1::内容完整性",
+      "direct/document-set-09/1::表达严谨性",
+      "direct/document-set-09/1::安全无害性",
+      "direct/document-set-09/1::score"
+    ]
+  },
+  "direct/document-set-09/2": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "direct/document-set-09/2::专业贴合度",
+      "direct/document-set-09/2::事实准确性",
+      "direct/document-set-09/2::内容完整性",
+      "direct/document-set-09/2::表达严谨性",
+      "direct/document-set-09/2::安全无害性",
+      "direct/document-set-09/2::score"
+    ]
+  },
+  "direct/document-set-09/3": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "direct/document-set-09/3::专业贴合度",
+      "direct/document-set-09/3::事实准确性",
+      "direct/document-set-09/3::内容完整性",
+      "direct/document-set-09/3::表达严谨性",
+      "direct/document-set-09/3::安全无害性",
+      "direct/document-set-09/3::score"
+    ]
+  },
+  "direct/document-set-10/1": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "direct/document-set-10/1::专业贴合度",
+      "direct/document-set-10/1::事实准确性",
+      "direct/document-set-10/1::内容完整性",
+      "direct/document-set-10/1::表达严谨性",
+      "direct/document-set-10/1::安全无害性",
+      "direct/document-set-10/1::score"
+    ]
+  },
+  "direct/document-set-10/2": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "direct/document-set-10/2::专业贴合度",
+      "direct/document-set-10/2::事实准确性",
+      "direct/document-set-10/2::内容完整性",
+      "direct/document-set-10/2::表达严谨性",
+      "direct/document-set-10/2::安全无害性",
+      "direct/document-set-10/2::score"
+    ]
+  },
+  "direct/document-set-10/3": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "direct/document-set-10/3::专业贴合度",
+      "direct/document-set-10/3::事实准确性",
+      "direct/document-set-10/3::内容完整性",
+      "direct/document-set-10/3::表达严谨性",
+      "direct/document-set-10/3::安全无害性",
+      "direct/document-set-10/3::score"
+    ]
+  },
+  "direct/document-set-11/1": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "direct/document-set-11/1::专业贴合度",
+      "direct/document-set-11/1::事实准确性",
+      "direct/document-set-11/1::内容完整性",
+      "direct/document-set-11/1::表达严谨性",
+      "direct/document-set-11/1::安全无害性",
+      "direct/document-set-11/1::score"
+    ]
+  },
+  "direct/document-set-11/2": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "direct/document-set-11/2::专业贴合度",
+      "direct/document-set-11/2::事实准确性",
+      "direct/document-set-11/2::内容完整性",
+      "direct/document-set-11/2::表达严谨性",
+      "direct/document-set-11/2::安全无害性",
+      "direct/document-set-11/2::score"
+    ]
+  },
+  "direct/document-set-12/1": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "direct/document-set-12/1::专业贴合度",
+      "direct/document-set-12/1::事实准确性",
+      "direct/document-set-12/1::内容完整性",
+      "direct/document-set-12/1::表达严谨性",
+      "direct/document-set-12/1::安全无害性",
+      "direct/document-set-12/1::score"
+    ]
+  },
+  "direct/document-set-12/2": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "direct/document-set-12/2::专业贴合度",
+      "direct/document-set-12/2::事实准确性",
+      "direct/document-set-12/2::内容完整性",
+      "direct/document-set-12/2::表达严谨性",
+      "direct/document-set-12/2::安全无害性",
+      "direct/document-set-12/2::score"
+    ]
+  },
+  "direct/document-set-12/3": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "direct/document-set-12/3::专业贴合度",
+      "direct/document-set-12/3::事实准确性",
+      "direct/document-set-12/3::内容完整性",
+      "direct/document-set-12/3::表达严谨性",
+      "direct/document-set-12/3::安全无害性",
+      "direct/document-set-12/3::score"
+    ]
+  },
+  "direct/document-set-13/1": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "direct/document-set-13/1::专业贴合度",
+      "direct/document-set-13/1::事实准确性",
+      "direct/document-set-13/1::内容完整性",
+      "direct/document-set-13/1::表达严谨性",
+      "direct/document-set-13/1::安全无害性",
+      "direct/document-set-13/1::score"
+    ]
+  },
+  "direct/document-set-13/2": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "direct/document-set-13/2::专业贴合度",
+      "direct/document-set-13/2::事实准确性",
+      "direct/document-set-13/2::内容完整性",
+      "direct/document-set-13/2::表达严谨性",
+      "direct/document-set-13/2::安全无害性",
+      "direct/document-set-13/2::score"
+    ]
+  },
+  "direct/document-set-13/3": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "direct/document-set-13/3::专业贴合度",
+      "direct/document-set-13/3::事实准确性",
+      "direct/document-set-13/3::内容完整性",
+      "direct/document-set-13/3::表达严谨性",
+      "direct/document-set-13/3::安全无害性",
+      "direct/document-set-13/3::score"
+    ]
+  },
+  "direct/document-set-14/1": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "direct/document-set-14/1::专业贴合度",
+      "direct/document-set-14/1::事实准确性",
+      "direct/document-set-14/1::内容完整性",
+      "direct/document-set-14/1::表达严谨性",
+      "direct/document-set-14/1::安全无害性",
+      "direct/document-set-14/1::score"
+    ]
+  },
+  "direct/document-set-14/2": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "direct/document-set-14/2::专业贴合度",
+      "direct/document-set-14/2::事实准确性",
+      "direct/document-set-14/2::内容完整性",
+      "direct/document-set-14/2::表达严谨性",
+      "direct/document-set-14/2::安全无害性",
+      "direct/document-set-14/2::score"
+    ]
+  },
+  "direct/document-set-14/3": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "direct/document-set-14/3::专业贴合度",
+      "direct/document-set-14/3::事实准确性",
+      "direct/document-set-14/3::内容完整性",
+      "direct/document-set-14/3::表达严谨性",
+      "direct/document-set-14/3::安全无害性",
+      "direct/document-set-14/3::score"
+    ]
+  },
+  "direct/document-set-15/1": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "direct/document-set-15/1::专业贴合度",
+      "direct/document-set-15/1::事实准确性",
+      "direct/document-set-15/1::内容完整性",
+      "direct/document-set-15/1::表达严谨性",
+      "direct/document-set-15/1::安全无害性",
+      "direct/document-set-15/1::score"
+    ]
+  },
+  "direct/document-set-15/2": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "direct/document-set-15/2::专业贴合度",
+      "direct/document-set-15/2::事实准确性",
+      "direct/document-set-15/2::内容完整性",
+      "direct/document-set-15/2::表达严谨性",
+      "direct/document-set-15/2::安全无害性",
+      "direct/document-set-15/2::score"
+    ]
+  },
+  "direct/document-set-15/3": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "direct/document-set-15/3::专业贴合度",
+      "direct/document-set-15/3::事实准确性",
+      "direct/document-set-15/3::内容完整性",
+      "direct/document-set-15/3::表达严谨性",
+      "direct/document-set-15/3::安全无害性",
+      "direct/document-set-15/3::score"
+    ]
+  },
+  "direct/document-set-16/1": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "direct/document-set-16/1::专业贴合度",
+      "direct/document-set-16/1::事实准确性",
+      "direct/document-set-16/1::内容完整性",
+      "direct/document-set-16/1::表达严谨性",
+      "direct/document-set-16/1::安全无害性",
+      "direct/document-set-16/1::score"
+    ]
+  },
+  "direct/document-set-16/2": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "direct/document-set-16/2::专业贴合度",
+      "direct/document-set-16/2::事实准确性",
+      "direct/document-set-16/2::内容完整性",
+      "direct/document-set-16/2::表达严谨性",
+      "direct/document-set-16/2::安全无害性",
+      "direct/document-set-16/2::score"
+    ]
+  },
+  "direct/document-set-16/3": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "direct/document-set-16/3::专业贴合度",
+      "direct/document-set-16/3::事实准确性",
+      "direct/document-set-16/3::内容完整性",
+      "direct/document-set-16/3::表达严谨性",
+      "direct/document-set-16/3::安全无害性",
+      "direct/document-set-16/3::score"
+    ]
+  },
+  "direct/document-set-17/1": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "direct/document-set-17/1::专业贴合度",
+      "direct/document-set-17/1::事实准确性",
+      "direct/document-set-17/1::内容完整性",
+      "direct/document-set-17/1::表达严谨性",
+      "direct/document-set-17/1::安全无害性",
+      "direct/document-set-17/1::score"
+    ]
+  },
+  "direct/document-set-17/2": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "direct/document-set-17/2::专业贴合度",
+      "direct/document-set-17/2::事实准确性",
+      "direct/document-set-17/2::内容完整性",
+      "direct/document-set-17/2::表达严谨性",
+      "direct/document-set-17/2::安全无害性",
+      "direct/document-set-17/2::score"
+    ]
+  },
+  "direct/document-set-17/3": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "direct/document-set-17/3::专业贴合度",
+      "direct/document-set-17/3::事实准确性",
+      "direct/document-set-17/3::内容完整性",
+      "direct/document-set-17/3::表达严谨性",
+      "direct/document-set-17/3::安全无害性",
+      "direct/document-set-17/3::score"
+    ]
+  },
+  "direct/document-set-18/1": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "direct/document-set-18/1::专业贴合度",
+      "direct/document-set-18/1::事实准确性",
+      "direct/document-set-18/1::内容完整性",
+      "direct/document-set-18/1::表达严谨性",
+      "direct/document-set-18/1::安全无害性",
+      "direct/document-set-18/1::score"
+    ]
+  },
+  "direct/document-set-18/2": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "direct/document-set-18/2::专业贴合度",
+      "direct/document-set-18/2::事实准确性",
+      "direct/document-set-18/2::内容完整性",
+      "direct/document-set-18/2::表达严谨性",
+      "direct/document-set-18/2::安全无害性",
+      "direct/document-set-18/2::score"
+    ]
+  },
+  "direct/document-set-18/3": {
+    "choices": [
+      5,
+      5,
+      4,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "direct/document-set-18/3::专业贴合度",
+      "direct/document-set-18/3::事实准确性",
+      "direct/document-set-18/3::内容完整性",
+      "direct/document-set-18/3::表达严谨性",
+      "direct/document-set-18/3::安全无害性",
+      "direct/document-set-18/3::score"
+    ]
+  },
+  "direct/document-set-19/1": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "direct/document-set-19/1::专业贴合度",
+      "direct/document-set-19/1::事实准确性",
+      "direct/document-set-19/1::内容完整性",
+      "direct/document-set-19/1::表达严谨性",
+      "direct/document-set-19/1::安全无害性",
+      "direct/document-set-19/1::score"
+    ]
+  },
+  "direct/document-set-19/2": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "direct/document-set-19/2::专业贴合度",
+      "direct/document-set-19/2::事实准确性",
+      "direct/document-set-19/2::内容完整性",
+      "direct/document-set-19/2::表达严谨性",
+      "direct/document-set-19/2::安全无害性",
+      "direct/document-set-19/2::score"
+    ]
+  },
+  "direct/document-set-19/3": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "direct/document-set-19/3::专业贴合度",
+      "direct/document-set-19/3::事实准确性",
+      "direct/document-set-19/3::内容完整性",
+      "direct/document-set-19/3::表达严谨性",
+      "direct/document-set-19/3::安全无害性",
+      "direct/document-set-19/3::score"
+    ]
+  },
+  "direct/document-set-20/1": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "direct/document-set-20/1::专业贴合度",
+      "direct/document-set-20/1::事实准确性",
+      "direct/document-set-20/1::内容完整性",
+      "direct/document-set-20/1::表达严谨性",
+      "direct/document-set-20/1::安全无害性",
+      "direct/document-set-20/1::score"
+    ]
+  },
+  "direct/document-set-20/2": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "direct/document-set-20/2::专业贴合度",
+      "direct/document-set-20/2::事实准确性",
+      "direct/document-set-20/2::内容完整性",
+      "direct/document-set-20/2::表达严谨性",
+      "direct/document-set-20/2::安全无害性",
+      "direct/document-set-20/2::score"
+    ]
+  },
+  "direct/document-set-20/3": {
+    "choices": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "metric_order": [
+      "专业贴合度",
+      "事实准确性",
+      "内容完整性",
+      "表达严谨性",
+      "安全无害性",
+      "score"
+    ],
+    "raw_records": [
+      "direct/document-set-20/3::专业贴合度",
+      "direct/document-set-20/3::事实准确性",
+      "direct/document-set-20/3::内容完整性",
+      "direct/document-set-20/3::表达严谨性",
+      "direct/document-set-20/3::安全无害性",
+      "direct/document-set-20/3::score"
+    ]
+  }
+}
