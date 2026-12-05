@@ -94,14 +94,6 @@ def heading(fig, x, y, letter, title):
     fig.text(x + 0.035, y, title, fontsize=10.5, weight="bold", va="center")
 
 
-def note(fig, x, y, words, **kwargs):
-    fig.text(x, y, words, fontsize=8, color=MUTED, va="top", linespacing=1.28, **kwargs)
-
-
-def rule(fig, y):
-    fig.add_artist(Line2D([0.043, 0.957], [y, y], transform=fig.transFigure, lw=0.65, color=GRID))
-
-
 def strip(ax, *, grid="x"):
     ax.spines["left"].set_visible(False)
     ax.tick_params(axis="both", length=0, pad=4)
@@ -129,23 +121,19 @@ def rounded(ax, x, y, w, h, fill, edge="none", radius=0.07):
                                ec=edge, fc=fill, lw=0.65))
 
 
-def architecture(results):
-    chunks = table(results, "chunk_funnel")
+def architecture():
     config_root = ROOT if (ROOT / "config.example.json").is_file() else ROOT.parent / "repo_release"
     release = read_json(config_root, "config.example.json")
-    if not any(row["group"] == "back_matter" and int(row["pre_n"]) for row in chunks):
-        raise ValueError("Pipeline history note requires archived pre-correction back matter")
-    if any(row["group"] == "back_matter" and int(row["post_n"]) for row in chunks):
-        raise ValueError("Pipeline history note requires a body-only post-correction archive")
 
-    fig = plt.figure(figsize=(WIDTH, 6.75))
+    y_min, y_max = 0.62, 6.66
+    fig = plt.figure(figsize=(WIDTH, y_max - y_min))
     ax = fig.add_axes((0, 0, 1, 1))
-    ax.set(xlim=(0, WIDTH), ylim=(0, 6.75))
+    ax.set(xlim=(0, WIDTH), ylim=(y_min, y_max))
     ax.set_axis_off()
     stages = (
         ("Medical PDF input", "Guidelines and other\nmedical documents"),
         ("Layout-aware\nparsing", "MinerU\nMarkdown + layout JSON"),
-        ("Semantic chunking\nand filtering", f"Chonkie · {release['max_chunk_chars']:,}-character cap\nChunk-level back-matter filter"),
+        ("Semantic chunking\nand filtering", f"Chonkie ({release['max_chunk_chars']:,}-character cap)\nChunk-level back-matter filter"),
         ("Multi-format\ngeneration", "Instructor + Pydantic\nSFT, RS, MT and PD"),
         ("Automated scoring\nand triage", "Five dimensions + holistic\nDeepSeek-V3.2\n+ cross-family judge"),
         ("Three-axis taxonomy\ntagging", "Content, system and disease"),
@@ -193,12 +181,6 @@ def architecture(results):
         ax.text(x + offset, (upper + lower) / 2, label, fontsize=7.5, color=MUTED,
                 va="center", ha="right" if offset < 0 else "left")
 
-    ax.text(0.25, 0.59, "Release vs historical archive", fontsize=8, weight="bold", color=CORAL, va="top")
-    ax.text(0.25, 0.43, "The release workflow filters back matter at Stage 3. The historical pre-correction\n"
-            "archive includes back matter. Post-correction items come from body chunks only.",
-            fontsize=8, color=MUTED, va="top", linespacing=1.15)
-    ax.text(0.25, 0.11, "SFT, supervised fine-tuning  ·  RS, reasoning sequences  ·  MT, multi-turn dialogues  ·  PD, preference data",
-            fontsize=7.5, color=MUTED, va="center")
     return fig
 
 
@@ -239,10 +221,9 @@ def ablation_panel(fig, results):
         for key in ("lexical_f1_retained", "rouge_l_retained", "contamination_retained", "retained", "slots_requested"):
             np.testing.assert_allclose(float(csv_arms[row["arm"]][key]), row[key], rtol=0, atol=1e-12)
 
-    heading(fig, 0.043, 0.332, "C", "Baseline and ablation across generation strategies")
-    note(fig, 0.079, 0.308, "Stage C · The shaded arms use the same chunk and score filters.")
+    heading(fig, 0.043, 0.364, "C", "Baseline and ablation across generation strategies")
     y_positions = np.arange(len(rows))[::-1]
-    left, bottom, height = 0.043, 0.084, 0.170
+    left, bottom, height = 0.043, 0.048, 0.239
     highlight = [y for y, row in zip(y_positions, rows) if row["arm"] in ("fixed_chunk_plus_filters", "full_framework")]
     band_bottom = bottom + height * min(highlight) / len(rows)
     fig.add_artist(Rectangle((left, band_bottom), 0.914, height * len(highlight) / len(rows),
@@ -262,7 +243,7 @@ def ablation_panel(fig, results):
     for i, (key, title, color, marker, limits, ticks) in enumerate(metrics):
         x = 0.301 + 0.165 * i
         ax = fig.add_axes((x, bottom, 0.092, height), facecolor="none")
-        fig.text(x, 0.273, title, fontsize=9.5, weight="bold", color=color)
+        fig.text(x, 0.308, title, fontsize=9.5, weight="bold", color=color)
         for y, row in zip(y_positions, rows):
             value = row[key] if key == "retained" else row[key] * 100
             label = f"{value}/{row['slots_requested']}" if key == "retained" else f"{value:.1f}%"
@@ -271,9 +252,6 @@ def ablation_panel(fig, results):
                     color=color, weight="bold" if y in highlight else "normal")
         ax.set(xlim=limits, ylim=(-0.5, 6.5), yticks=[], xticks=ticks)
         strip(ax)
-    rule(fig, 0.052)
-    note(fig, 0.043, 0.041, "CMB points show accuracy and whiskers show training-seed SD. The microbiology contrast uses a paired 95% item-bootstrap CI.\n"
-         "Ablation F1 and back-matter contamination are calculated over retained items. The retention denominator is requested slots.")
 
 
 def stage_e2_screen_overlap(results, summary):
@@ -298,31 +276,25 @@ def downstream(results):
     overlap = stage_e2_screen_overlap(results, summary_e2)
     if overlap:
         raise ValueError("Stage E2 leakage-screen exclusion appears in a selected arm")
-    model_e2 = summary_e2["model"]["id"].split("/")[-1]
-    model_e3 = summary_e3["model"]["id"].split("/")[-1]
     e3_counts = {r["benchmark"]: r["n"] for r in summary_e3["cmb_aggregates"] if r["arm"] == E3_ARMS[0]}
     clinical_n, = {r["n"] for r in summary_e3["clinical_qa"]}
     clinical_seed, = {r["seed"] for r in summary_e3["clinical_qa"] if r["seed"] is not None}
     e1_clinical = [r for r in summary_e1["results"] if r["benchmark"] == "clinical_qa"]
     if {r["n"] for r in e1_clinical} != {clinical_n} or {r["seed"] for r in e1_clinical} != {None, clinical_seed}:
         raise ValueError("Clinical QA cohorts or adapter seeds differ between Stages E1 and E3")
-    e2_seeds = {r["seed"] for r in summary_e2["accuracy"]["microbiology"][E2_ARMS[1]]["per_seed"]}
-    e3_seeds = summary_e3["config"]["training"]["seeds"]
-
-    fig = plt.figure(figsize=(WIDTH, 9.1))
+    fig = plt.figure(figsize=(WIDTH, 7.75))
     heading(fig, 0.043, 0.968, "A", "Hepatobiliary downstream evaluation")
-    note(fig, 0.079, 0.942, f"Stage E3 · CMB-Exam · {model_e3} · {len(e3_seeds)} training seeds")
-    legend(fig, 0.109, 0.917, [("Base (zero-shot)", *BASE_STYLE, True), ("Corrected QLoRA", *CORRECTED_STYLE, True)])
+    legend(fig, 0.109, 0.940, [("Base (zero-shot)", *BASE_STYLE, True), ("Corrected QLoRA", *CORRECTED_STYLE, True)])
     for i, (subset, title) in enumerate((("hepatobiliary", "Hepatobiliary"), ("biliary_focused", "Biliary subgroup"),
                                         ("general_regression", "General regression"))):
-        ax = fig.add_axes((0.106 + 0.295 * i, 0.750, 0.241, 0.106))
+        ax = fig.add_axes((0.106 + 0.295 * i, 0.763, 0.241, 0.121))
         data = [e3[subset, arm] for arm in (E3_ARMS[0], E3_ARMS[-1])]
         accuracy_axis(ax, data, (BASE_STYLE, CORRECTED_STYLE), (70, 84), [72, 76, 80, 84],
                       left=i == 0, title=f"{title} (n={e3_counts[subset]})")
     general_gain = e3["general_regression", E3_ARMS[-1]][0] - e3["general_regression", E3_ARMS[0]][0]
-    fig.text(0.935, 0.728, f"{signed(general_gain, 2)} pp vs base", color=NAVY, fontsize=8.5,
+    fig.text(0.935, 0.742, f"{signed(general_gain, 2)} pp vs base", color=NAVY, fontsize=8.5,
              weight="bold", ha="right")
-    callout = fig.add_axes((0.043, 0.652, 0.914, 0.059))
+    callout = fig.add_axes((0.043, 0.662, 0.914, 0.063))
     callout.set_axis_off()
     rounded(callout, 0, 0, 1, 1, BLUE_TINT, radius=0.045)
     callout.text(0.025, 0.68, f"Clinical QA (n={clinical_n}; adapter seed {clinical_seed})", color=NAVY,
@@ -330,25 +302,21 @@ def downstream(results):
     token_before, token_after = lexical[0]
     callout.text(0.025, 0.29, f"E3 token F1  {token_before:.2f}% → {token_after:.2f}%", color=NAVY, fontsize=8.5, va="center")
     callout.text(0.360, 0.29,
-                 f"E1 Instruct  ·  Completeness {rubric[0][0]:.2f} → {rubric[0][1]:.2f}  ·  Factuality {rubric[1][0]:.2f} → {rubric[1][1]:.2f}",
+                 f"E1 Instruct  |  Completeness {rubric[0][0]:.2f} → {rubric[0][1]:.2f}  |  Factuality {rubric[1][0]:.2f} → {rubric[1][1]:.2f}",
                  color=MUTED, fontsize=8.5, va="center")
-    rule(fig, 0.635)
-
-    heading(fig, 0.043, 0.612, "B", "Medical microbiology validation")
-    note(fig, 0.079, 0.589, f"Stage E2 · {model_e2} · {len(e2_seeds)} seeds · {overlap} overlaps detected by the pinned stem screen")
+    heading(fig, 0.043, 0.626, "B", "Medical microbiology validation")
     e2_styles = (BASE_STYLE, (TEAL, "s"), (INDIGO, "^"))
     names = ("Base (zero-shot)", "Curated textbook", "Textbook + workbook (score-blind)")
-    legend(fig, 0.104, 0.566, [(label, *style, True) for label, style in zip(names, e2_styles)])
+    legend(fig, 0.104, 0.598, [(label, *style, True) for label, style in zip(names, e2_styles)])
     for i, (subset, title) in enumerate((("microbiology", "Clinical microbiology"), ("general_regression", "General regression"))):
-        ax = fig.add_axes((0.106 + 0.445 * i, 0.420, 0.386, 0.100))
+        ax = fig.add_axes((0.106 + 0.445 * i, 0.437, 0.386, 0.108))
         accuracy_axis(ax, [e2[subset, arm] for arm in E2_ARMS], e2_styles, (67.5, 79.7), [68, 72, 76],
                       left=i == 0, title=f"{title} (n={summary_e2['benchmark_sizes'][subset]})")
     comparison = summary_e2["comparisons"]["microbiology"][f"{E2_ARMS[-1]}_vs_{E2_ARMS[0]}"]
     delta = comparison["mean_delta"] * 100
     low, high = [limit * 100 for limit in comparison["paired_delta_ci95"]]
-    fig.text(0.106, 0.391, f"Textbook + workbook vs base  {signed(delta, 2)} pp [{signed(low, 2)}, {signed(high, 2)}]",
+    fig.text(0.106, 0.411, f"Textbook + workbook vs base  {signed(delta, 2)} pp [{signed(low, 2)}, {signed(high, 2)}]",
              fontsize=8.5, color=INDIGO, weight="bold")
-    rule(fig, 0.356)
     ablation_panel(fig, results)
     return fig
 
@@ -365,8 +333,8 @@ def quality(results, report):
     if (decreases, len(contrasts)) != (provenance["llm_decreased_cells"], provenance["llm_total_grid_cells"]):
         raise ValueError("Stage A decrease counts disagree with the LLM score table")
 
-    fig = plt.figure(figsize=(WIDTH, 6.05))
-    summary = fig.add_axes((0.043, 0.849, 0.914, 0.114))
+    fig = plt.figure(figsize=(WIDTH, 5.15))
+    summary = fig.add_axes((0.043, 0.856, 0.914, 0.119))
     summary.set_axis_off()
     rounded(summary, 0, 0, 1, 1, BLUE_TINT, radius=0.035)
     summary.text(0.025, 0.72, "Overall holistic score", color=NAVY, weight="bold", fontsize=10)
@@ -374,9 +342,8 @@ def quality(results, report):
         mean, lo, hi = (float(row[k]) for k in ci_keys)
         summary.text(x, 0.20, f"{stage}  {mean:.2f} [{lo:.2f}–{hi:.2f}]", color=color, fontsize=11, weight="bold")
     summary.text(0.305, 0.20, "→", color=SLATE, fontsize=11, weight="bold")
-    summary.text(0.975, 0.69, f"{decreases}/{len(contrasts)} cells decreased", color=CORAL,
-                 fontsize=9.5, weight="bold", ha="right")
-    summary.text(0.975, 0.21, "LLM type-by-metric comparisons", color=MUTED, fontsize=8, ha="right")
+    summary.text(0.975, 0.50, f"{decreases}/{len(contrasts)} cells decreased", color=CORAL,
+                 fontsize=9.5, weight="bold", ha="right", va="center")
 
     legend(fig, 0.188, 0.833, [
         (f"Pre-correction (n={totals[0]['n']})", CORAL, "o", False),
@@ -386,11 +353,9 @@ def quality(results, report):
     y_positions = np.arange(len(METRICS))[::-1]
     for i, (kind, label) in enumerate(QUESTIONS.items()):
         col, row_index = i % 2, i // 2
-        x, bottom = (0.190, 0.608)[col], (0.506, 0.155)[row_index]
-        ax = fig.add_axes((x, bottom, 0.337, 0.220))
-        heading(fig, x - 0.007, bottom + 0.279, "ABCD"[i], label)
-        n_pre, n_post = [rows[stage, kind, "score"]["n"] for stage in ("pre", "post")]
-        fig.text(x + 0.027, bottom + 0.249, f"{n_pre} pre  /  {n_post} post", fontsize=8, color=MUTED)
+        x, bottom = (0.190, 0.608)[col], (0.500, 0.110)[row_index]
+        ax = fig.add_axes((x, bottom, 0.337, 0.246))
+        heading(fig, x - 0.007, bottom + 0.282, "ABCD"[i], label)
         for j, (y, metric) in enumerate(zip(y_positions, METRICS)):
             if j % 2 == 0:
                 ax.axhspan(y - 0.49, y + 0.49, fc=NEUTRAL, ec="none", zorder=0)
@@ -406,10 +371,7 @@ def quality(results, report):
         ax.set(xlim=(3, 5.05), ylim=(-0.55, 5.55), xticks=[3, 3.5, 4, 4.5, 5])
         ax.set_yticks(y_positions, METRICS.values() if col == 0 else [""] * len(METRICS))
         strip(ax)
-    fig.text(0.57, 0.092, "Mean LLM score (1–5 scale; detail shown)", ha="center", fontsize=8.5)
-    rule(fig, 0.071)
-    note(fig, 0.043, 0.053, "Points are item-weighted means. Whiskers show 95% source-chunk bootstrap intervals.\n"
-         "Lines connect group means. The pre- and post-correction pools differ in item composition.")
+    fig.text(0.57, 0.031, "Mean LLM score (1–5 scale; detail shown)", ha="center", fontsize=8.5)
     return fig
 
 
@@ -427,14 +389,11 @@ def composition(results, report):
     if post_n != sum(int(row["post_n"]) for row in chunks) or sum(counts[:-1]) != int(pair_map["all_matched"]["n_pairs"]):
         raise ValueError("Stage A linkage categories disagree with the post pool or paired table")
 
-    fig = plt.figure(figsize=(WIDTH, 4.65))
+    fig = plt.figure(figsize=(WIDTH, 3.95))
     heading(fig, 0.043, 0.946, "A", "Source-chunk composition")
     heading(fig, 0.536, 0.946, "B", "Item-level paired change")
-    note(fig, 0.079, 0.902, "Pre-correction holistic score")
-    note(fig, 0.571, 0.902, "Post minus pre holistic score")
-
-    a = fig.add_axes((0.045, 0.433, 0.414, 0.403))
-    b = fig.add_axes((0.537, 0.433, 0.414, 0.403))
+    a = fig.add_axes((0.045, 0.445, 0.414, 0.435))
+    b = fig.add_axes((0.537, 0.445, 0.414, 0.435))
     for ax, bounds, ticks in ((a, (-0.75, 1.68), [-0.5, 0, 0.5, 1, 1.5]),
                               (b, (-0.405, 0.205), [-0.4, -0.2, 0, 0.2])):
         ax.set(xlim=bounds, xticks=ticks, ylim=(-0.05, 4.10), yticks=[], xlabel="Difference (points)")
@@ -450,11 +409,9 @@ def composition(results, report):
         if lo * hi > 0:
             a.axhspan(y - 0.37, y + 1.12, fc=BLUE_TINT, ec="none", zorder=0)
         label_box = {"fc": BLUE_TINT if lo * hi > 0 else "white", "ec": "none", "pad": 1.0}
-        a.text(0.027, y + 0.81, label, transform=a.get_yaxis_transform(), va="center",
+        a.text(0.027, y + 0.65, label, transform=a.get_yaxis_transform(), va="center",
                fontsize=9, color=color, weight="bold" if color == NAVY else "normal", bbox=label_box)
-        a.text(0.027, y + 0.43, f"{row['left_chunks']} vs {row['right_chunks']} populated chunks",
-               transform=a.get_yaxis_transform(), va="center", fontsize=8, color=MUTED, bbox=label_box)
-        a.text(0.974, y + 0.43, f"{signed(mean, 2)} [{lo:.2f}, {hi:.2f}]".replace("-", "−"),
+        a.text(0.974, y + 0.65, f"{signed(mean, 2)} [{lo:.2f}, {hi:.2f}]".replace("-", "−"),
                transform=a.get_yaxis_transform(), va="center", ha="right", fontsize=8.5, color=color, bbox=label_box)
         whisker(a, y, mean, lo, hi, color, marker="D" if color == NAVY else "o", cap=0.11)
 
@@ -472,8 +429,8 @@ def composition(results, report):
                transform=b.get_yaxis_transform(), va="center", ha="right", fontsize=8, color=color, bbox=label_box)
         whisker(b, y, mean, lo, hi, color, marker="D" if i == 0 else "o", cap=0.085)
 
-    fig.text(0.045, 0.312, "Pre-correction means by chunk", fontsize=9.5, weight="bold")
-    chunk_ax = fig.add_axes((0.078, 0.159, 0.377, 0.108))
+    fig.text(0.045, 0.287, "Pre-correction means by chunk", fontsize=9.5, weight="bold")
+    chunk_ax = fig.add_axes((0.078, 0.078, 0.377, 0.150))
     for row in chunks:
         key = row["chunk_id"]
         x = int(key)
@@ -494,10 +451,8 @@ def composition(results, report):
     chunk_ax.set(xlim=(0.5, len(chunks) + 0.5), ylim=(2.7, 5.18),
                  xticks=[int(row["chunk_id"]) for row in chunks], yticks=[3, 4, 5])
     strip(chunk_ax, grid="y")
-    note(fig, 0.045, 0.090, "×  No scored pre-correction items in the chunk.")
-
-    fig.text(0.537, 0.312, f"Text linkage of {post_n} post-correction items", fontsize=9.5, weight="bold")
-    bar = fig.add_axes((0.537, 0.206, 0.414, 0.067))
+    fig.text(0.537, 0.287, f"Text linkage of {post_n} post-correction items", fontsize=9.5, weight="bold")
+    bar = fig.add_axes((0.537, 0.172, 0.414, 0.079))
     bar.set(xlim=(0, post_n), ylim=(0, 1))
     bar.set_axis_off()
     palette = (SLATE, TEAL, NAVY, CORAL)
@@ -508,11 +463,9 @@ def composition(results, report):
                  color="white", fontsize=9, weight="bold")
         offset += count
     for i, (label, color) in enumerate(zip(("Near-verbatim", "Cosmetic", "Substantive", "Unmatched"), palette)):
-        x, y = 0.541 + 0.205 * (i % 2), 0.178 - 0.043 * (i // 2)
+        x, y = 0.541 + 0.205 * (i % 2), 0.128 - 0.055 * (i // 2)
         fig.add_artist(Line2D([x], [y], transform=fig.transFigure, marker="s", ms=4, color=color))
         fig.text(x + 0.015, y, label, fontsize=8.5, va="center")
-    rule(fig, 0.059)
-    note(fig, 0.045, 0.043, "Whiskers show 95% source-chunk bootstrap intervals. Paired categories use one-to-one text matching.")
     return fig
 
 
@@ -521,16 +474,13 @@ def qwen_scale(results):
     total = [scores["total_5_25", model] for model in QWEN]
     tost = [r for r in table(results, "qwen3_tost") if r["metric"] == "total_5_25"]
     margin, = {float(r["margin"]) for r in tost}
-    n_shared, = {int(row["n_chunks"]) for row in total}
-    n_other, = {int(row["n"]) for row in total[1:]}
     n_unadjusted = sum(row["equivalent_at_0_05"] == "True" for row in tost)
     n_holm = sum(row["equivalent_holm_0_05"] == "True" for row in tost)
     y_positions = np.arange(len(QWEN))[::-1]
 
-    fig = plt.figure(figsize=(WIDTH, 6.8))
+    fig = plt.figure(figsize=(WIDTH, 5.80))
     heading(fig, 0.043, 0.962, "A", "Dimension scores across Qwen3 variants")
-    note(fig, 0.079, 0.931, f"Qwen3-4B  n={total[0]['n']}  ·  Other variants  n={n_other} each")
-    label_ax = fig.add_axes((0.047, 0.583, 0.154, 0.265))
+    label_ax = fig.add_axes((0.047, 0.596, 0.154, 0.280))
     label_ax.set(xlim=(0, 1), ylim=(-0.52, 7.52))
     label_ax.set_axis_off()
     for i, (y, (name, tag)) in enumerate(zip(y_positions, QWEN.values())):
@@ -541,7 +491,7 @@ def qwen_scale(results):
 
     titles = ("Domain\nrelevance", "Factual\naccuracy", "Completeness", "Expression\nrigor", "Harmlessness")
     for i, (metric, title) in enumerate(zip(DIMENSIONS, titles)):
-        ax = fig.add_axes((0.204 + i * 0.151, 0.583, 0.143, 0.265))
+        ax = fig.add_axes((0.204 + i * 0.151, 0.596, 0.143, 0.280))
         ax.set_title(title, fontsize=9.5, weight="bold", pad=8)
         for y, model in zip(y_positions, QWEN):
             if y % 2:
@@ -552,12 +502,11 @@ def qwen_scale(results):
                     marker="o" if row["model"] != "qwen3-4b" else "D", size=4.2, cap=0.10)
         ax.set(xlim=(3.70, 5.035), ylim=(-0.52, 7.52), xticks=[4, 4.5, 5], yticks=[])
         strip(ax)
-    fig.text(0.58, 0.519, "Mean dimension score (1–5 scale; detail shown)", ha="center", fontsize=8.5)
-    rule(fig, 0.501)
+    fig.text(0.58, 0.530, "Mean dimension score (1–5 scale; detail shown)", ha="center", fontsize=8.5)
 
-    heading(fig, 0.043, 0.466, "B", "Total score and pairwise equivalence")
-    full = fig.add_axes((0.152, 0.145, 0.222, 0.224))
-    zoom = fig.add_axes((0.447, 0.145, 0.413, 0.224))
+    heading(fig, 0.043, 0.475, "B", "Total score and pairwise equivalence")
+    full = fig.add_axes((0.152, 0.102, 0.222, 0.286))
+    zoom = fig.add_axes((0.447, 0.102, 0.413, 0.286))
     anchor = float(total[0]["mean"])
     zoom.axvspan(anchor - margin, anchor + margin, color=BLUE_TINT, lw=0, zorder=0)
     zoom.axvline(anchor, color=SLATE, lw=0.75, ls=(0, (2, 2)), zorder=1)
@@ -576,14 +525,10 @@ def qwen_scale(results):
         ax.set(xlim=limits, ylim=(-0.52, 7.52), xticks=ticks)
         ax.set_yticks(y_positions, [name for name, _ in QWEN.values()] if ax is full else [""] * len(QWEN))
         strip(ax)
-    fig.text(0.8745, 0.393, "Mean", fontsize=8, color=MUTED)
-    fig.text(0.955, 0.452, f"{n_unadjusted}/{len(tost)} unadjusted  |  {n_holm}/{len(tost)} Holm-adjusted",
-             color=NAVY, fontsize=9, weight="bold", ha="right", va="top")
-    fig.text(0.506, 0.087, "Mean total score (points)", ha="center", fontsize=8.5)
-    rule(fig, 0.074)
-    note(fig, 0.043, 0.062,
-         f"Whiskers show 95% bootstrap intervals over {n_shared} shared chunks. *Nominal active parameters for MoE families.\n"
-         f"Shading projects the ±{margin:.1f}-point margin around the displayed 4B mean. Pairwise TOST uses matched chunk means.")
+    fig.text(0.8745, 0.412, "Mean", fontsize=8, color=MUTED)
+    fig.text(0.955, 0.475, f"{n_unadjusted}/{len(tost)} unadjusted  |  {n_holm}/{len(tost)} Holm-adjusted",
+             color=NAVY, fontsize=9, weight="bold", ha="right", va="center")
+    fig.text(0.506, 0.035, "Mean total score (points)", ha="center", fontsize=8.5)
     return fig
 
 
@@ -600,8 +545,6 @@ def queue_triage(results):
     high = hypergeom.ppf(0.975, n, events, workload) / events
     efficiency = [row for row in table(results, "triage_efficiency") if row["endpoint"] == "discard_proxy"]
     quartiles = [row for row in table(results, "triage_quartiles") if row["endpoint"] == "discard_proxy"]
-    thresholds = {row["endpoint"]: row for row in table(results, "triage_thresholds") if row["rule"] == "fixed"}
-    full_auc, retained_auc = (thresholds[key] for key in ("discard_proxy", "discard_proxy_post_covered_chunks"))
     inspected = 0
     for row in quartiles:
         length = int(row["n"])
@@ -613,14 +556,11 @@ def queue_triage(results):
     if inspected != n:
         raise ValueError("Stage A queue quartiles do not cover the pre pool")
 
-    fig = plt.figure(figsize=(WIDTH, 4.52))
+    fig = plt.figure(figsize=(WIDTH, 3.60))
     heading(fig, 0.043, 0.945, "A", "TIGERUI queue capture")
     heading(fig, 0.573, 0.945, "B", "Discard-proxy rate by quartile")
-    note(fig, 0.079, 0.896, f"AUROC {float(full_auc['negative_score_auroc']):.3f} (all pre)  ·  "
-         f"{float(retained_auc['negative_score_auroc']):.3f} (retained chunks)")
-    note(fig, 0.608, 0.896, "Lowest to highest LLM score")
-    a = fig.add_axes((0.112, 0.285, 0.416, 0.53))
-    b = fig.add_axes((0.644, 0.285, 0.306, 0.53))
+    a = fig.add_axes((0.112, 0.245, 0.416, 0.630))
+    b = fig.add_axes((0.644, 0.245, 0.306, 0.630))
     shade = a.fill_between(workload / n, low, high, color=BLUE_TINT, step="mid", lw=0,
                            label="95% pointwise hypergeometric envelope")
     chance, = a.plot(workload / n, workload / n, color=SLATE, lw=1.0, ls=(0, (4, 3)), label="Random-order expectation")
@@ -631,15 +571,15 @@ def queue_triage(results):
                                                          "random_order_expected_capture_fraction")]
         np.testing.assert_allclose([reached, expected], [capture[k], k / n], atol=1e-12)
         a.plot(k / n, reached, "o", color=NAVY, ms=4.5, zorder=4)
-        a.annotate(f"Top {float(row['nominal_fraction']):.0%} · {k} items\n{reached:.1%} vs {expected:.1%} random",
+        a.annotate(f"Top {float(row['nominal_fraction']):.0%}, {k} items\n{reached:.1%} vs {expected:.1%} random",
                    xy=(k / n, reached), xytext=label_position, fontsize=8.5, color=NAVY,
                    ha="left", va="center", arrowprops={"color": SLATE, "arrowstyle": "-", "lw": 0.8},
                    bbox={"fc": "white", "ec": "none", "pad": 1.6})
     a.set(xlim=(0, 1), ylim=(0, 1.015), xticks=np.linspace(0, 1, 5), yticks=np.linspace(0, 1, 5),
           ylabel="Discard-proxy items captured", xlabel="Pre-correction items inspected")
     a.xaxis.set_major_formatter(PercentFormatter(1, decimals=0))
-    a.legend(handles=[queue, chance, shade], loc="upper left", bbox_to_anchor=(-0.015, -0.19),
-             borderaxespad=0, fontsize=8, labelspacing=0.25, handlelength=1.6)
+    fig.legend(handles=[queue, chance, shade], loc="lower center", bbox_to_anchor=(0.5, 0.035),
+               ncol=3, borderaxespad=0, fontsize=8, columnspacing=1.25, handlelength=1.6)
 
     q = [int(row["quartile"]) for row in quartiles]
     rates = [float(row["rate_random_within_ties"]) for row in quartiles]
@@ -656,12 +596,6 @@ def queue_triage(results):
         ax.yaxis.set_major_formatter(PercentFormatter(1, decimals=0))
         ax.tick_params(axis="both", length=0, pad=5)
         ax.grid(axis="y")
-    observed = ", ".join(row["events_stable_tie_order"] for row in quartiles)
-    tied_score, = {row["score_min"] for row in quartiles[1:] if row["score_min"] == row["score_max"]}
-    note(fig, 0.644, 0.173, f"Q2–Q4 are tied at score {tied_score}. Counts inside\nbars are tie-averaged.\n"
-         f"Observed in archive order: {observed}.")
-    rule(fig, 0.066)
-    note(fig, 0.043, 0.051, "The discard proxy counts pre-correction items without a post-correction link, including exclusions from scope.")
     return fig
 
 
@@ -705,19 +639,16 @@ def verified_stage_b(results, summary):
 def instruct_sensitivity(results):
     summary = read_json(results, "downstream/downstream_summary.json")
     accuracy = verified_stage_b(results, summary)
-    training = summary["config"]["training"]
-    model = summary["model"]["id"].split("/")[-1]
     styles = (BASE_STYLE, (INDIGO, "^"), (CORAL, "s"), CORRECTED_STYLE)
     names = ("Base", "Naive", "Uncorrected", "Corrected")
 
-    fig = plt.figure(figsize=(WIDTH, 4.05))
-    note(fig, 0.043, 0.951, f"Stage B · {model} · SFT learning rate {training['lr']:.0e} · {len(training['seeds'])} training seeds")
+    fig = plt.figure(figsize=(WIDTH, 3.15))
     ax_left = None
     for i, (subset, label) in enumerate((("hepatobiliary", "CMB hepatobiliary"), ("general_regression", "General regression"))):
         x = (0.113, 0.587)[i]
         n = accuracy[B_ARMS[0]][subset]["n"]
-        heading(fig, x - 0.035, 0.849, "AB"[i], f"{label} (n={n})")
-        ax = fig.add_axes((x, 0.285, 0.365, 0.505))
+        heading(fig, x - 0.035, 0.939, "AB"[i], f"{label} (n={n})")
+        ax = fig.add_axes((x, 0.277, 0.365, 0.590))
         data = [(100 * accuracy[arm][subset]["mean_accuracy"], 100 * (accuracy[arm][subset]["seed_sd"] or 0))
                 for arm in B_ARMS]
         accuracy_axis(ax, data, styles, (68, 87), [68, 72, 76, 80, 84], left=i == 0)
@@ -736,15 +667,13 @@ def instruct_sensitivity(results):
     ax_left.plot([2, 2, 3, 3], [83.3, 83.9, 83.9, 83.3], lw=0.85, color=NAVY)
     ax_left.text(2.5, 84.4, f"{signed(recovery, 2)} pp", ha="center", va="bottom", color=NAVY, fontsize=9, weight="bold")
 
-    banner = fig.add_axes((0.043, 0.105, 0.914, 0.096))
+    banner = fig.add_axes((0.043, 0.047, 0.914, 0.112))
     banner.set_axis_off()
     rounded(banner, 0, 0, 1, 1, WARM_TINT, radius=0.045)
     banner.text(0.025, 0.50, f"Uncorrected vs base  {signed(loss, 2)} pp", color=CORAL,
                 fontsize=9, va="center", weight="bold")
     banner.text(0.450, 0.50, f"Corrected vs uncorrected  {signed(recovery, 2)} pp [{low:.2f}, {high:.2f}]",
                 color=NAVY, fontsize=9, va="center", weight="bold")
-    note(fig, 0.043, 0.076, "Whiskers show training-seed SD. Dashes mark base accuracy.\n"
-         "Brackets in the callout give the paired item-bootstrap 95% interval for the recovery.")
     return fig
 
 
@@ -764,7 +693,7 @@ def main():
     output.mkdir(parents=True, exist_ok=True)
     report = read_json(results, "real_reanalysis_report.json")
     figures = (
-        ("fig1_pipeline_architecture", architecture, (results,)),
+        ("fig1_pipeline_architecture", architecture, ()),
         ("fig2_pre_post_quality_ci", quality, (results, report)),
         ("fig3_composition_vs_paired_decomposition", composition, (results, report)),
         ("fig4_qwen3_scale_analysis", qwen_scale, (results,)),
