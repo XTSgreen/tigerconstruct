@@ -1,19 +1,17 @@
 # StrongConstruct revision 2 release inventory
 # Commands run from the repository root with the environment described in README.md.
 # Stage A (CPU): python analysis/real_reanalysis.py --guideline-only --output-dir results
-# Figures 1?5 (CPU): python analysis/generate_figures.py --results-dir results
+# Main Figures 1–5 and Supplementary Figures S1–S2 (CPU): python analysis/generate_all_figures_v2.py --results-dir results --output-dir results/figures
 # Stage B (saved prediction verification): python analysis/generate_fig6.py --verify-stage-b
 # Stage B (CUDA, fresh downstream outputs): python analysis/run_downstream_lora.py
 # Stage C (saved inference report): python analysis/run_stageC_experiments.py --only report
 # Stage C (CUDA): python analysis/run_stageC_experiments.py --results-dir rerun_stageC
-# Figure 6: python analysis/generate_fig6.py
 # Stage E1 (archive audit): python analysis/run_stageE1_hepatobiliary_opt.py --audit-only
 # Stage E1 (CUDA): python analysis/run_stageE1_hepatobiliary_opt.py
 # Stage E2 (archive and benchmark preparation): python analysis/run_stageE2_microbiology_cmb.py --prepare-only
 # Stage E2 (CUDA): python analysis/run_stageE2_microbiology_cmb.py
 # Stage E3 (after Stage E1 audit): python analysis/run_stageE3_qwen3base_hepatobiliary.py --audit-only
 # Stage E3 (CUDA): python analysis/run_stageE3_qwen3base_hepatobiliary.py
-# Figure 7 (CPU): python analysis/generate_fig7.py
 # README.md specifies archive paths, pinned snapshots and fresh-output requirements.
 # Files below are relative to the release root.
 
@@ -21,6 +19,7 @@
 LICENSE
 MANIFEST.txt
 README.md
+analysis/generate_all_figures_v2.py
 analysis/generate_fig6.py
 analysis/generate_fig7.py
 analysis/generate_figures.py
@@ -153,10 +152,20 @@ results/downstream/predictions/naive_data_lora/seed_44.json
 results/downstream/predictions/uncorrected_pre_lora/seed_42.json
 results/downstream/predictions/uncorrected_pre_lora/seed_43.json
 results/downstream/predictions/uncorrected_pre_lora/seed_44.json
-results/figures/fig6_downstream_and_ablations.pdf
-results/figures/fig6_downstream_and_ablations.png
-results/figures/fig7_multispecialty_downstream.pdf
-results/figures/fig7_multispecialty_downstream.png
+results/figures/fig1_pipeline_architecture.pdf
+results/figures/fig1_pipeline_architecture.png
+results/figures/fig2_pre_post_quality_ci.pdf
+results/figures/fig2_pre_post_quality_ci.png
+results/figures/fig3_composition_vs_paired_decomposition.pdf
+results/figures/fig3_composition_vs_paired_decomposition.png
+results/figures/fig4_qwen3_scale_analysis.pdf
+results/figures/fig4_qwen3_scale_analysis.png
+results/figures/fig5_multispecialty_downstream_and_ablations.pdf
+results/figures/fig5_multispecialty_downstream_and_ablations.png
+results/figures/figS1_tigerui_queue_triage.pdf
+results/figures/figS1_tigerui_queue_triage.png
+results/figures/figS2_stageB_instruct_sensitivity.pdf
+results/figures/figS2_stageB_instruct_sensitivity.png
 results/stageC/ablation_pool_direct.json
 results/stageC/ablation_pool_fixed.json
 results/stageC/ablation_pool_semantic.json
@@ -197,6 +206,7 @@ results/stageC/sensitivity_paraphrase_2_single_metric_raw.json
 results/stageC/sensitivity_sample.json
 results/stageC_summary.md
 results/stageE1/summary.json
+results/stageE2/figure5_screen_summary.json
 results/stageE2/summary.json
 results/stageE3/summary.json
 results/tables/downstream_objective_benchmarks.csv
